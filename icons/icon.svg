@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ec8f2"/><stop offset="1" stop-color="#b8ecff"/></linearGradient>
+    <clipPath id="r"><rect x="4" y="4" width="120" height="120" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect x="0" y="0" width="128" height="128" fill="url(#sky)"/>
+    <!-- smiling sun -->
+    <circle cx="96" cy="30" r="15" fill="#ffd23f"/>
+    <g stroke="#ffd23f" stroke-width="4" stroke-linecap="round">
+      <line x1="96" y1="7" x2="96" y2="11"/><line x1="119" y1="30" x2="115" y2="30"/><line x1="112" y1="14" x2="109" y2="17"/><line x1="80" y1="14" x2="83" y2="17"/><line x1="112" y1="46" x2="109" y2="43"/>
+    </g>
+    <circle cx="91" cy="27" r="1.8" fill="#5b3a00"/><circle cx="101" cy="27" r="1.8" fill="#5b3a00"/>
+    <path d="M90 33 Q96 38 102 33" stroke="#5b3a00" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- houses: different heights and colours -->
+    <rect x="10" y="58" width="26" height="60" fill="#ff6b6b"/><path d="M8 60 L23 44 L38 60 Z" fill="#c0392b"/>
+    <rect x="36" y="42" width="24" height="76" fill="#ffb347"/><rect x="34" y="38" width="28" height="6" fill="#d9822b"/>
+    <rect x="60" y="62" width="24" height="56" fill="#7bd389"/><path d="M58 64 L72 50 L86 64 Z" fill="#3c9d55"/>
+    <rect x="84" y="52" width="30" height="66" fill="#a78bfa"/><rect x="82" y="48" width="34" height="6" fill="#7c5cd6"/>
+    <!-- windows -->
+    <g fill="#fff8e1">
+      <rect x="15" y="66" width="7" height="8" rx="1.5"/><rect x="25" y="66" width="7" height="8" rx="1.5"/>
+      <rect x="41" y="50" width="6" height="8" rx="1.5"/><rect x="50" y="50" width="6" height="8" rx="1.5"/>
+      <rect x="41" y="64" width="6" height="8" rx="1.5"/><rect x="50" y="64" width="6" height="8" rx="1.5"/>
+      <rect x="65" y="70" width="6" height="8" rx="1.5"/><rect x="74" y="70" width="6" height="8" rx="1.5"/>
+      <rect x="89" y="60" width="7" height="8" rx="1.5"/><rect x="101" y="60" width="7" height="8" rx="1.5"/>
+      <rect x="89" y="74" width="7" height="8" rx="1.5"/><rect x="101" y="74" width="7" height="8" rx="1.5"/>
+    </g>
+    <!-- doors + shop awning -->
+    <rect x="20" y="96" width="8" height="14" rx="4" fill="#7a2e2e"/>
+    <path d="M36 84 h24 v6 q-3 4 -6 0 q-3 4 -6 0 q-3 4 -6 0 q-3 4 -6 0 Z" fill="#e63946"/>
+    <rect x="68" y="96" width="8" height="14" rx="4" fill="#245c34"/>
+    <!-- trees -->
+    <rect x="31" y="98" width="3" height="14" fill="#6b4226"/><circle cx="32.5" cy="96" r="8" fill="#2ecc71"/>
+    <rect x="83" y="98" width="3" height="14" fill="#6b4226"/><circle cx="84.5" cy="96" r="8" fill="#27ae60"/>
+    <!-- street with bike lane -->
+    <rect x="0" y="110" width="128" height="18" fill="#4a4e57"/>
+    <rect x="0" y="110" width="128" height="4" fill="#d8d2c4"/>
+    <rect x="0" y="114" width="128" height="5" fill="#2fbf71"/>
+    <!-- bike -->
+    <g stroke="#ffffff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="50" cy="121" r="4.5"/><circle cx="66" cy="121" r="4.5"/>
+      <path d="M50 121 L56 113 L63 113 L66 121 M56 113 L59 121 L63 113 M55 110 h4 M63 113 l1 -3 h3"/>
+    </g>
+  </g>
+</svg>

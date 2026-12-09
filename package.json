@@ -1,0 +1,22 @@
+{
+  "name": "walkable-town-preview",
+  "private": true,
+  "version": "0.3.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/run.js && node test/content-smoke.js && node test/camera3d.mjs",
+    "render": "node test/render3d.js && node test/integration.js",
+    "check": "node test/holes.js && node test/release.js && node test/smooth.js && node test/align.js && node test/models.js && node test/perf.js && node test/seethrough.js"
+  },
+  "dependencies": {
+    "n8ao": "^1.10.3",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "0.24.0",
+    "meshoptimizer": "^1.3.0"
+  }
+}

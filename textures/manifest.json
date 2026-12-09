@@ -1,0 +1,258 @@
+{
+  "brick_red": {
+    "id": "red_brick",
+    "size": [
+      1.4,
+      1.4
+    ]
+  },
+  "brick_flemish": {
+    "id": "large_red_bricks",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "brick_brown": {
+    "id": "brick_wall_09",
+    "size": [
+      2.01,
+      2.01
+    ]
+  },
+  "brick_stock": {
+    "id": "yellow_brick",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "brick_dark": {
+    "id": "brick_wall_10",
+    "size": [
+      1.9,
+      1.9
+    ]
+  },
+  "brick_orange": {
+    "id": "brick_wall_006",
+    "size": [
+      3.0,
+      3.0
+    ]
+  },
+  "brick_white": {
+    "id": "whitewashed_brick",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "stucco": {
+    "id": "white_stucco_02",
+    "size": [
+      1.8,
+      1.8
+    ]
+  },
+  "stucco_smooth": {
+    "id": "white_stucco",
+    "size": [
+      1.998,
+      1.998
+    ]
+  },
+  "adobe": {
+    "id": "clay_plaster",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "limestone": {
+    "id": "sandstone_blocks_08",
+    "size": [
+      3.0,
+      3.0
+    ]
+  },
+  "brownstone": {
+    "id": "stone_block_wall",
+    "size": [
+      2.1,
+      2.1
+    ]
+  },
+  "rustic": {
+    "id": "stone_wall",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "clapboard": {
+    "id": "white_planks_clean",
+    "size": [
+      1.8,
+      1.8
+    ],
+    "note": "boards run vertically in the source image; rotate 90 degrees for horizontal clapboard"
+  },
+  "siding_wide": {
+    "id": "wooden_planks",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "cedar": {
+    "id": "hinoki_planks",
+    "size": [
+      1.89,
+      1.89
+    ]
+  },
+  "panel": {
+    "id": "concrete_wall_004",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "metal": {
+    "id": "corrugated_iron_02",
+    "size": [
+      2.7,
+      2.7
+    ]
+  },
+  "terracotta": {
+    "id": "terracotta_floor_tiles",
+    "size": [
+      2.08,
+      2.08
+    ]
+  },
+  "slate": {
+    "id": "roof_slates_02",
+    "size": [
+      3.0,
+      3.0
+    ]
+  },
+  "slate_dark": {
+    "id": "grey_roof_tiles_02",
+    "size": [
+      1.5,
+      1.5
+    ]
+  },
+  "clay": {
+    "id": "clay_roof_tiles_02",
+    "size": [
+      2.5,
+      2.5
+    ]
+  },
+  "clay_dark": {
+    "id": "clay_roof_tiles",
+    "size": [
+      4.0,
+      4.0
+    ]
+  },
+  "shingle": {
+    "id": "roof_slates_02",
+    "size": [
+      3.0,
+      3.0
+    ],
+    "note": "Poly Haven has no asphalt shingle texture; uses flat slate tiles (roof_slates_02)"
+  },
+  "shingle_red": {
+    "id": "clay_roof_tiles_03",
+    "size": [
+      2.6,
+      2.6
+    ]
+  },
+  "zinc": {
+    "id": "corrugated_iron_03",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "copper": {
+    "id": "corrugated_iron_03",
+    "size": [
+      2.0,
+      2.0
+    ],
+    "note": "no green copper/patina texture on Poly Haven; reuses zinc (corrugated_iron_03), tint it in code"
+  },
+  "gravel": {
+    "id": "gravel_floor_02",
+    "size": [
+      2.0,
+      2.0
+    ]
+  },
+  "asphalt": {
+    "id": "clean_asphalt",
+    "size": [
+      2.1,
+      2.1
+    ]
+  },
+  "concrete": {
+    "id": "concrete_pavement",
+    "size": [
+      1.8,
+      1.8
+    ]
+  },
+  "brickpave": {
+    "id": "red_brick_pavers",
+    "size": [
+      1.8,
+      1.8
+    ]
+  },
+  "setts": {
+    "id": "cobblestone_floor_01",
+    "size": [
+      1.0,
+      1.0
+    ]
+  },
+  "plaza_stone": {
+    "id": "precast_stone_paving",
+    "size": [
+      2.24,
+      2.24
+    ]
+  },
+  "path_gravel": {
+    "id": "sandy_gravel",
+    "size": [
+      2.1,
+      2.1
+    ]
+  },
+  "mulch": {
+    "id": "wood_chip_path",
+    "size": [
+      2.1,
+      2.1
+    ]
+  },
+  "sky": {
+    "id": "urban_street_04",
+    "file": "sky_1k.hdr"
+  },
+  "hedge": {
+    "skipped": true,
+    "note": "no foliage/hedge texture on Poly Haven"
+  }
+}

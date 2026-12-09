@@ -1,0 +1,51 @@
+#wn-overlay { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 2147483000; transition: opacity .15s; }
+#wn-overlay .wn-core { fill: rgba(232,116,59,.06); stroke: #e8743b; stroke-width: 2; stroke-dasharray: 8 6; }
+#wn-overlay .wn-street { fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: .8; }
+#wn-overlay .wn-lot polygon { stroke: rgba(0,0,0,.25); stroke-width: .6; }
+#wn-overlay .wn-keep polygon { opacity: .55; }
+#wn-overlay .wn-missing_middle polygon { opacity: .8; }
+#wn-overlay .wn-mixed_use .wn-roof { opacity: .95; }
+#wn-overlay .wn-label { font: 600 11px/1 Roboto, Arial, sans-serif; fill: #fff; text-anchor: middle; dominant-baseline: middle; paint-order: stroke; stroke: rgba(0,0,0,.45); stroke-width: 2px; }
+#wn-panel { position: fixed; top: 76px; right: 16px; width: 300px; max-height: calc(100vh - 180px); overflow: auto; z-index: 2147483001;
+  background: #fff; color: #202124; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.25); font: 13px/1.45 Roboto, Arial, sans-serif; }
+#wn-panel .wn-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; font-weight: 600; border-bottom: 1px solid #eee; }
+#wn-panel .wn-head button { border: 0; background: none; cursor: pointer; font-size: 14px; }
+#wn-panel .wn-body { padding: 8px 12px; }
+#wn-panel h3 { margin: 4px 0 6px; font-size: 15px; }
+#wn-panel p { margin: 0 0 8px; }
+#wn-panel .wn-good { color: #c2410c; }
+#wn-panel .wn-bad { color: #b91c1c; }
+#wn-panel .wn-muted { color: #5f6368; }
+#wn-panel .wn-small { font-size: 12px; }
+#wn-panel .wn-stats { margin: 0 0 6px; padding-left: 18px; }
+#wn-panel .wn-legend div { display: flex; align-items: center; gap: 6px; font-size: 12px; margin: 2px 0; }
+#wn-panel .wn-legend i { width: 14px; height: 10px; border-radius: 2px; flex: none; }
+#wn-panel .wn-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px 12px; border-top: 1px solid #eee; }
+#wn-panel .wn-controls button { margin-left: auto; }
+#wn-panel button[data-act="analyze"], #wn-panel button[data-act="scope"] { background: #e8743b; color: #fff; border: 0; border-radius: 16px; padding: 5px 12px; cursor: pointer; }
+#wn-sv, #wn-3d { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 2147482999; transition: opacity .15s; }
+#wn-overlay .wn-plaza { opacity: .9; stroke: #b9a888; stroke-width: 1; }
+#wn-panel .wn-controls select { font: inherit; padding: 2px 4px; max-width: 150px; }
+#wn-panel .wn-controls button { background: #f1f3f4; color: #202124; border: 0; border-radius: 16px; padding: 5px 10px; cursor: pointer; }
+#wn-panel button[data-act="before"] { user-select: none; }
+#wn-panel .wn-loading { display: flex; gap: 10px; align-items: center; padding: 4px 0 8px; }
+#wn-panel .wn-spin, #wn-panel .wn-head .wn-spin { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 3px solid #f3d3c2; border-top-color: #e8743b; animation: wn-spin .8s linear infinite; }
+#wn-panel .wn-head .wn-spin { width: 12px; height: 12px; border-width: 2px; display: inline-block; margin-left: 8px; vertical-align: -2px; }
+@keyframes wn-spin { to { transform: rotate(360deg); } }
+#wn-sel { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 2147483000; overflow: visible; }
+#wn-sel .wn-selc { fill: rgba(232,116,59,.07); stroke: #e8743b; stroke-width: 3; stroke-dasharray: 10 6; }
+#wn-sel .wn-selgrab { fill: none; stroke: rgba(0,0,0,.001); stroke-width: 18; pointer-events: stroke; cursor: move; }
+#wn-sel .wn-selmid { fill: #e8743b; stroke: #fff; stroke-width: 2; pointer-events: all; cursor: move; }
+#wn-sel .wn-selh { fill: #fff; stroke: #e8743b; stroke-width: 3; pointer-events: all; cursor: ew-resize; }
+#wn-sel .wn-sell { font: 600 12px/1 Roboto, Arial, sans-serif; fill: #b9531f; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+
+/* walk mode: the 3D scene takes the mouse */
+#wn-3d.wn-walking { pointer-events: auto; cursor: grab; }
+.wn-walkhint { background: #fff4e8; border-radius: 6px; padding: 6px 8px; }
+
+#wn-panel .wn-density { display: flex; align-items: center; gap: 6px; flex-basis: 100%; }
+#wn-panel .wn-density input { flex: 1; min-width: 80px; }
+#wn-panel .wn-density small { color: #666; min-width: 54px; }
+/* inside Google's Street View, right above the photo and below Google's own controls */
+#wn-3d.wn-embedded { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; transform: translateZ(0); }
+#wn-panel .wn-note { background: #eef6ef; border-left: 3px solid #3d8b4f; padding: 6px 8px; border-radius: 4px; }

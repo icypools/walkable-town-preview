@@ -1,0 +1,5586 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-07T16:45:38Z",
+    "timestamp_areas_base": "2026-12-07T14:10:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368165640,
+  "lat": 30.7450328,
+  "lon": -99.2329906,
+  "tags": {
+    "addr:city": "Mason",
+    "addr:housenumber": "505",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Moody Street",
+    "ele": "468",
+    "gnis:feature_id": "2014576",
+    "museum": "local",
+    "name": "Mason County Museum",
+    "opening_hours": "Th-Sa 11:00-16:00",
+    "source": "USGS Geonames",
+    "tourism": "museum",
+    "website": "https://www.masonmuseums.org/mason_county_museum_contact.html"
+  }
+},
+{
+  "type": "node",
+  "id": 13639836948,
+  "lat": 30.7491275,
+  "lon": -99.2311260,
+  "tags": {
+    "addr:city": "Mason",
+    "addr:housenumber": "106",
+    "addr:postcode": "79856",
+    "addr:state": "TX",
+    "addr:street": "Fort McKavitt Street",
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Willow Creek Cafe & Club",
+    "phone": "+1-325-347-6124",
+    "website": "https://willowcreekcafeandclub.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 15347428,
+  "bounds": {
+    "minlat": 30.7453646,
+    "minlon": -99.2352520,
+    "maxlat": 30.7458955,
+    "maxlon": -99.2346422
+  },
+  "nodes": [
+    152046005,
+    152046007,
+    152046009,
+    6981637452
+  ],
+  "geometry": [
+    { "lat": 30.7453725, "lon": -99.2352520 },
+    { "lat": 30.7453646, "lon": -99.2348697 },
+    { "lat": 30.7455794, "lon": -99.2347009 },
+    { "lat": 30.7458955, "lon": -99.2346422 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Creek Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Creek",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347612,
+  "bounds": {
+    "minlat": 30.7414309,
+    "minlon": -99.2350627,
+    "maxlat": 30.7447152,
+    "maxlon": -99.2350120
+  },
+  "nodes": [
+    152044233,
+    152047014,
+    152047615,
+    151984367
+  ],
+  "geometry": [
+    { "lat": 30.7447152, "lon": -99.2350135 },
+    { "lat": 30.7439310, "lon": -99.2350120 },
+    { "lat": 30.7427073, "lon": -99.2350627 },
+    { "lat": 30.7414309, "lon": -99.2350455 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Elm Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Elm",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186199580:186198900:186199578",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 746003640,
+  "bounds": {
+    "minlat": 30.7459720,
+    "minlon": -99.2348660,
+    "maxlat": 30.7461420,
+    "maxlon": -99.2346590
+  },
+  "nodes": [
+    6981637457,
+    6981637458,
+    6981637459,
+    6981637460,
+    6981637457
+  ],
+  "geometry": [
+    { "lat": 30.7461420, "lon": -99.2347290 },
+    { "lat": 30.7460470, "lon": -99.2348660 },
+    { "lat": 30.7459720, "lon": -99.2347950 },
+    { "lat": 30.7460670, "lon": -99.2346590 },
+    { "lat": 30.7461420, "lon": -99.2347290 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003641,
+  "bounds": {
+    "minlat": 30.7457450,
+    "minlon": -99.2348720,
+    "maxlat": 30.7459040,
+    "maxlon": -99.2347490
+  },
+  "nodes": [
+    6981637461,
+    6981637462,
+    6981637463,
+    6981637464,
+    6981637461
+  ],
+  "geometry": [
+    { "lat": 30.7457450, "lon": -99.2348720 },
+    { "lat": 30.7457450, "lon": -99.2347490 },
+    { "lat": 30.7459040, "lon": -99.2347490 },
+    { "lat": 30.7459040, "lon": -99.2348720 },
+    { "lat": 30.7457450, "lon": -99.2348720 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003642,
+  "bounds": {
+    "minlat": 30.7457730,
+    "minlon": -99.2351270,
+    "maxlat": 30.7459460,
+    "maxlon": -99.2350090
+  },
+  "nodes": [
+    6981637465,
+    6981637466,
+    6981637467,
+    6981637468,
+    6981637465
+  ],
+  "geometry": [
+    { "lat": 30.7457730, "lon": -99.2351270 },
+    { "lat": 30.7457730, "lon": -99.2350090 },
+    { "lat": 30.7459460, "lon": -99.2350090 },
+    { "lat": 30.7459460, "lon": -99.2351270 },
+    { "lat": 30.7457730, "lon": -99.2351270 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003643,
+  "bounds": {
+    "minlat": 30.7459820,
+    "minlon": -99.2351190,
+    "maxlat": 30.7461560,
+    "maxlon": -99.2350060
+  },
+  "nodes": [
+    6981637469,
+    6981637470,
+    6981637471,
+    6981637472,
+    6981637469
+  ],
+  "geometry": [
+    { "lat": 30.7461550, "lon": -99.2350060 },
+    { "lat": 30.7461560, "lon": -99.2351160 },
+    { "lat": 30.7459830, "lon": -99.2351190 },
+    { "lat": 30.7459820, "lon": -99.2350090 },
+    { "lat": 30.7461550, "lon": -99.2350060 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003644,
+  "bounds": {
+    "minlat": 30.7454670,
+    "minlon": -99.2351000,
+    "maxlat": 30.7455700,
+    "maxlon": -99.2348990
+  },
+  "nodes": [
+    6981637473,
+    6981637474,
+    6981637475,
+    6981637476,
+    6981637473
+  ],
+  "geometry": [
+    { "lat": 30.7454670, "lon": -99.2348990 },
+    { "lat": 30.7455700, "lon": -99.2348990 },
+    { "lat": 30.7455700, "lon": -99.2351000 },
+    { "lat": 30.7454670, "lon": -99.2351000 },
+    { "lat": 30.7454670, "lon": -99.2348990 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003646,
+  "bounds": {
+    "minlat": 30.7451570,
+    "minlon": -99.2348940,
+    "maxlat": 30.7453130,
+    "maxlon": -99.2346820
+  },
+  "nodes": [
+    6981637481,
+    6981637482,
+    6981637483,
+    6981637484,
+    6981637481
+  ],
+  "geometry": [
+    { "lat": 30.7452180, "lon": -99.2346820 },
+    { "lat": 30.7453130, "lon": -99.2347290 },
+    { "lat": 30.7452530, "lon": -99.2348940 },
+    { "lat": 30.7451570, "lon": -99.2348470 },
+    { "lat": 30.7452180, "lon": -99.2346820 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 15347127,
+  "bounds": {
+    "minlat": 30.7489647,
+    "minlon": -99.2416948,
+    "maxlat": 30.7491015,
+    "maxlon": -99.2331321
+  },
+  "nodes": [
+    577203466,
+    1640197773,
+    9467659646,
+    1640197774,
+    11404340259,
+    152043699,
+    152043700,
+    152043701,
+    152043702,
+    152043703,
+    152043704,
+    10728486570,
+    10728486569,
+    151964176
+  ],
+  "geometry": [
+    { "lat": 30.7491015, "lon": -99.2331321 },
+    { "lat": 30.7490087, "lon": -99.2331737 },
+    { "lat": 30.7489692, "lon": -99.2332216 },
+    { "lat": 30.7489647, "lon": -99.2333666 },
+    { "lat": 30.7489818, "lon": -99.2339526 },
+    { "lat": 30.7490188, "lon": -99.2352193 },
+    { "lat": 30.7490503, "lon": -99.2365170 },
+    { "lat": 30.7490492, "lon": -99.2373620 },
+    { "lat": 30.7490575, "lon": -99.2381725 },
+    { "lat": 30.7490607, "lon": -99.2393227 },
+    { "lat": 30.7490668, "lon": -99.2404508 },
+    { "lat": 30.7490810, "lon": -99.2413393 },
+    { "lat": 30.7490672, "lon": -99.2415378 },
+    { "lat": 30.7490411, "lon": -99.2416948 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "secondary",
+    "name": "El Paso Street",
+    "ref": "RM 1871",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 15347132,
+  "bounds": {
+    "minlat": 30.7504484,
+    "minlon": -99.2364294,
+    "maxlat": 30.7534292,
+    "maxlon": -99.2355451
+  },
+  "nodes": [
+    151963795,
+    152043716,
+    2652752936,
+    152043718,
+    2652752934,
+    152043721,
+    152043725,
+    152043728
+  ],
+  "geometry": [
+    { "lat": 30.7504484, "lon": -99.2355994 },
+    { "lat": 30.7511029, "lon": -99.2355547 },
+    { "lat": 30.7521581, "lon": -99.2355451 },
+    { "lat": 30.7525681, "lon": -99.2355833 },
+    { "lat": 30.7527868, "lon": -99.2357932 },
+    { "lat": 30.7529890, "lon": -99.2360210 },
+    { "lat": 30.7532050, "lon": -99.2362900 },
+    { "lat": 30.7534292, "lon": -99.2364294 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Robin Avenue",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Robin",
+    "tiger:name_type": "Ave",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347198,
+  "bounds": {
+    "minlat": 30.7446391,
+    "minlon": -99.2369567,
+    "maxlat": 30.7447652,
+    "maxlon": -99.2320533
+  },
+  "nodes": [
+    152044219,
+    152044223,
+    152044233,
+    152044240,
+    152044253,
+    151963687
+  ],
+  "geometry": [
+    { "lat": 30.7446391, "lon": -99.2320533 },
+    { "lat": 30.7446774, "lon": -99.2335428 },
+    { "lat": 30.7447152, "lon": -99.2350135 },
+    { "lat": 30.7447217, "lon": -99.2352659 },
+    { "lat": 30.7447538, "lon": -99.2365129 },
+    { "lat": 30.7447652, "lon": -99.2369567 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Bryan Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Bryan",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347526,
+  "bounds": {
+    "minlat": 30.7438047,
+    "minlon": -99.2373505,
+    "maxlat": 30.7441034,
+    "maxlon": -99.2307088
+  },
+  "nodes": [
+    152046360,
+    152047012,
+    152045941,
+    152047014,
+    152047016,
+    152047019,
+    12577070068,
+    151963685,
+    12577070067,
+    152047021
+  ],
+  "geometry": [
+    { "lat": 30.7438047, "lon": -99.2307088 },
+    { "lat": 30.7438206, "lon": -99.2320641 },
+    { "lat": 30.7438488, "lon": -99.2336029 },
+    { "lat": 30.7439310, "lon": -99.2350120 },
+    { "lat": 30.7439782, "lon": -99.2362723 },
+    { "lat": 30.7439984, "lon": -99.2365550 },
+    { "lat": 30.7440502, "lon": -99.2368898 },
+    { "lat": 30.7440591, "lon": -99.2369605 },
+    { "lat": 30.7440668, "lon": -99.2370297 },
+    { "lat": 30.7441034, "lon": -99.2373505 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "West College Avenue",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "College",
+    "tiger:name_direction_prefix": "E",
+    "tiger:name_type": "Ave",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347576,
+  "bounds": {
+    "minlat": 30.7439984,
+    "minlon": -99.2365550,
+    "maxlat": 30.7480560,
+    "maxlon": -99.2365010
+  },
+  "nodes": [
+    152047019,
+    152044253,
+    152047370,
+    152047372
+  ],
+  "geometry": [
+    { "lat": 30.7439984, "lon": -99.2365550 },
+    { "lat": 30.7447538, "lon": -99.2365129 },
+    { "lat": 30.7465470, "lon": -99.2365260 },
+    { "lat": 30.7480560, "lon": -99.2365010 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Pecan Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Pecan",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186198897:186199248",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347611,
+  "bounds": {
+    "minlat": 30.7447217,
+    "minlon": -99.2352659,
+    "maxlat": 30.7462363,
+    "maxlon": -99.2352225
+  },
+  "nodes": [
+    152044240,
+    152046005,
+    10728481432,
+    151967221
+  ],
+  "geometry": [
+    { "lat": 30.7447217, "lon": -99.2352659 },
+    { "lat": 30.7453725, "lon": -99.2352520 },
+    { "lat": 30.7461800, "lon": -99.2352507 },
+    { "lat": 30.7462363, "lon": -99.2352225 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Elm Street",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 15347960,
+  "bounds": {
+    "minlat": 30.7426604,
+    "minlon": -99.2369860,
+    "maxlat": 30.7427184,
+    "maxlon": -99.2320720
+  },
+  "nodes": [
+    152050550,
+    152045939,
+    152047615,
+    152047483,
+    151963682
+  ],
+  "geometry": [
+    { "lat": 30.7426604, "lon": -99.2320720 },
+    { "lat": 30.7426850, "lon": -99.2336153 },
+    { "lat": 30.7427073, "lon": -99.2350627 },
+    { "lat": 30.7427184, "lon": -99.2362927 },
+    { "lat": 30.7427092, "lon": -99.2369860 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Coolidge Avenue",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Coolidge",
+    "tiger:name_type": "Ave",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186199584"
+  }
+},
+{
+  "type": "way",
+  "id": 15348623,
+  "bounds": {
+    "minlat": 30.7462363,
+    "minlon": -99.2352225,
+    "maxlat": 30.7462569,
+    "maxlon": -99.2334940
+  },
+  "nodes": [
+    152045944,
+    152046011,
+    151967221
+  ],
+  "geometry": [
+    { "lat": 30.7462423, "lon": -99.2334940 },
+    { "lat": 30.7462569, "lon": -99.2351517 },
+    { "lat": 30.7462363, "lon": -99.2352225 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Short Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Short",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186199530:186199531"
+  }
+},
+{
+  "type": "way",
+  "id": 15348676,
+  "bounds": {
+    "minlat": 30.7479661,
+    "minlon": -99.2458015,
+    "maxlat": 30.7481220,
+    "maxlon": -99.2330977
+  },
+  "nodes": [
+    9467659643,
+    151972785,
+    11404340260,
+    152043711,
+    152047372,
+    152050404,
+    152050542,
+    152044027,
+    152050852,
+    152051058,
+    151964179,
+    152018635,
+    152056229,
+    152055614,
+    152056231,
+    152004364,
+    152056233,
+    152052872
+  ],
+  "geometry": [
+    { "lat": 30.7479708, "lon": -99.2330977 },
+    { "lat": 30.7480180, "lon": -99.2337400 },
+    { "lat": 30.7480203, "lon": -99.2339525 },
+    { "lat": 30.7480340, "lon": -99.2352000 },
+    { "lat": 30.7480560, "lon": -99.2365010 },
+    { "lat": 30.7480560, "lon": -99.2373230 },
+    { "lat": 30.7480560, "lon": -99.2381460 },
+    { "lat": 30.7480550, "lon": -99.2384640 },
+    { "lat": 30.7480780, "lon": -99.2393130 },
+    { "lat": 30.7480850, "lon": -99.2404640 },
+    { "lat": 30.7480920, "lon": -99.2415750 },
+    { "lat": 30.7480559, "lon": -99.2426504 },
+    { "lat": 30.7481220, "lon": -99.2441160 },
+    { "lat": 30.7481210, "lon": -99.2447540 },
+    { "lat": 30.7481210, "lon": -99.2450450 },
+    { "lat": 30.7480650, "lon": -99.2452060 },
+    { "lat": 30.7480650, "lon": -99.2453990 },
+    { "lat": 30.7479661, "lon": -99.2458015 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Westmoreland Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Westmoreland",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348806,
+  "bounds": {
+    "minlat": 30.7500414,
+    "minlon": -99.2426237,
+    "maxlat": 30.7500679,
+    "maxlon": -99.2373557
+  },
+  "nodes": [
+    152057176,
+    152057179,
+    13141891049,
+    152057181,
+    152057186,
+    152057190
+  ],
+  "geometry": [
+    { "lat": 30.7500414, "lon": -99.2373557 },
+    { "lat": 30.7500455, "lon": -99.2381651 },
+    { "lat": 30.7500466, "lon": -99.2383891 },
+    { "lat": 30.7500511, "lon": -99.2392907 },
+    { "lat": 30.7500569, "lon": -99.2404420 },
+    { "lat": 30.7500679, "lon": -99.2426237 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Doole Street",
+    "tiger:county": "Mason, TX",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 366768842,
+  "bounds": {
+    "minlat": 30.7493839,
+    "minlon": -99.2385516,
+    "maxlat": 30.7515793,
+    "maxlon": -99.2336340
+  },
+  "nodes": [
+    151963784,
+    151963788,
+    151963790,
+    151963793,
+    151963795,
+    151963800,
+    151963802,
+    10213862160,
+    10213862165,
+    151963805,
+    151963807
+  ],
+  "geometry": [
+    { "lat": 30.7493839, "lon": -99.2336340 },
+    { "lat": 30.7497656, "lon": -99.2342458 },
+    { "lat": 30.7500821, "lon": -99.2347746 },
+    { "lat": 30.7503139, "lon": -99.2351930 },
+    { "lat": 30.7504484, "lon": -99.2355994 },
+    { "lat": 30.7506830, "lon": -99.2365010 },
+    { "lat": 30.7508830, "lon": -99.2373051 },
+    { "lat": 30.7510173, "lon": -99.2375854 },
+    { "lat": 30.7510653, "lon": -99.2376812 },
+    { "lat": 30.7512387, "lon": -99.2380280 },
+    { "lat": 30.7515793, "lon": -99.2385516 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Fort McKavitt Street",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 746003630,
+  "bounds": {
+    "minlat": 30.7506030,
+    "minlon": -99.2347100,
+    "maxlat": 30.7507390,
+    "maxlon": -99.2345810
+  },
+  "nodes": [
+    6981637386,
+    6981637387,
+    6981637388,
+    6981637389,
+    6981637386
+  ],
+  "geometry": [
+    { "lat": 30.7506030, "lon": -99.2346780 },
+    { "lat": 30.7506230, "lon": -99.2345810 },
+    { "lat": 30.7507390, "lon": -99.2346140 },
+    { "lat": 30.7507180, "lon": -99.2347100 },
+    { "lat": 30.7506030, "lon": -99.2346780 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003639,
+  "bounds": {
+    "minlat": 30.7459750,
+    "minlon": -99.2346430,
+    "maxlat": 30.7461490,
+    "maxlon": -99.2344190
+  },
+  "nodes": [
+    6981637453,
+    6981637454,
+    6981637455,
+    6981637456,
+    6981637453
+  ],
+  "geometry": [
+    { "lat": 30.7459750, "lon": -99.2344830 },
+    { "lat": 30.7460670, "lon": -99.2344190 },
+    { "lat": 30.7461490, "lon": -99.2345800 },
+    { "lat": 30.7460580, "lon": -99.2346430 },
+    { "lat": 30.7459750, "lon": -99.2344830 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003645,
+  "bounds": {
+    "minlat": 30.7453250,
+    "minlon": -99.2346730,
+    "maxlat": 30.7454980,
+    "maxlon": -99.2344780
+  },
+  "nodes": [
+    6981637477,
+    6981637478,
+    6981637479,
+    6981637480,
+    6981637477
+  ],
+  "geometry": [
+    { "lat": 30.7454980, "lon": -99.2345720 },
+    { "lat": 30.7453900, "lon": -99.2346730 },
+    { "lat": 30.7453250, "lon": -99.2345790 },
+    { "lat": 30.7454330, "lon": -99.2344780 },
+    { "lat": 30.7454980, "lon": -99.2345720 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003651,
+  "bounds": {
+    "minlat": 30.7463730,
+    "minlon": -99.2346150,
+    "maxlat": 30.7465490,
+    "maxlon": -99.2344090
+  },
+  "nodes": [
+    6981637507,
+    6981637508,
+    6981637509,
+    6981637510,
+    6981637507
+  ],
+  "geometry": [
+    { "lat": 30.7463730, "lon": -99.2344130 },
+    { "lat": 30.7465460, "lon": -99.2344090 },
+    { "lat": 30.7465490, "lon": -99.2346110 },
+    { "lat": 30.7463770, "lon": -99.2346150 },
+    { "lat": 30.7463730, "lon": -99.2344130 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003655,
+  "bounds": {
+    "minlat": 30.7431770,
+    "minlon": -99.2346580,
+    "maxlat": 30.7437040,
+    "maxlon": -99.2339530
+  },
+  "nodes": [
+    6981637531,
+    6981637532,
+    6981637533,
+    6981637534,
+    6981637535,
+    6981637536,
+    6981637537,
+    6981637538,
+    6981637539,
+    6981637540,
+    6981637541,
+    6981637542,
+    6981637543,
+    6981637544,
+    6981637545,
+    6981637546,
+    6981637531
+  ],
+  "geometry": [
+    { "lat": 30.7431770, "lon": -99.2342590 },
+    { "lat": 30.7434020, "lon": -99.2342530 },
+    { "lat": 30.7433970, "lon": -99.2339560 },
+    { "lat": 30.7435000, "lon": -99.2339530 },
+    { "lat": 30.7435040, "lon": -99.2341400 },
+    { "lat": 30.7435990, "lon": -99.2341380 },
+    { "lat": 30.7436010, "lon": -99.2342220 },
+    { "lat": 30.7437010, "lon": -99.2342200 },
+    { "lat": 30.7437040, "lon": -99.2343820 },
+    { "lat": 30.7435100, "lon": -99.2343870 },
+    { "lat": 30.7435150, "lon": -99.2346560 },
+    { "lat": 30.7434090, "lon": -99.2346580 },
+    { "lat": 30.7434030, "lon": -99.2343450 },
+    { "lat": 30.7432930, "lon": -99.2343470 },
+    { "lat": 30.7432970, "lon": -99.2346020 },
+    { "lat": 30.7431830, "lon": -99.2346050 },
+    { "lat": 30.7431770, "lon": -99.2342590 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 15347129,
+  "bounds": {
+    "minlat": 30.7480340,
+    "minlon": -99.2352193,
+    "maxlat": 30.7503139,
+    "maxlon": -99.2351930
+  },
+  "nodes": [
+    152043711,
+    152043699,
+    151963793
+  ],
+  "geometry": [
+    { "lat": 30.7480340, "lon": -99.2352000 },
+    { "lat": 30.7490188, "lon": -99.2352193 },
+    { "lat": 30.7503139, "lon": -99.2351930 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Robin Avenue",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Robin",
+    "tiger:name_type": "Ave",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186203984"
+  }
+},
+{
+  "type": "way",
+  "id": 15347592,
+  "bounds": {
+    "minlat": 30.7480560,
+    "minlon": -99.2365170,
+    "maxlat": 30.7490503,
+    "maxlon": -99.2365010
+  },
+  "nodes": [
+    152047372,
+    152043700
+  ],
+  "geometry": [
+    { "lat": 30.7480560, "lon": -99.2365010 },
+    { "lat": 30.7490503, "lon": -99.2365170 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Pecan Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Pecan",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186198822",
+    "tiger:zip_left": "76856",
+    "tiger:zip_left_1": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347943,
+  "bounds": {
+    "minlat": 30.7480560,
+    "minlon": -99.2373620,
+    "maxlat": 30.7490492,
+    "maxlon": -99.2373230
+  },
+  "nodes": [
+    152050404,
+    11404350891,
+    152043701
+  ],
+  "geometry": [
+    { "lat": 30.7480560, "lon": -99.2373230 },
+    { "lat": 30.7485651, "lon": -99.2373430 },
+    { "lat": 30.7490492, "lon": -99.2373620 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Avenue A",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Avenue A",
+    "tiger:name_direction_prefix": "S",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347959,
+  "bounds": {
+    "minlat": 30.7480560,
+    "minlon": -99.2381725,
+    "maxlat": 30.7490575,
+    "maxlon": -99.2381460
+  },
+  "nodes": [
+    152050542,
+    11404350893,
+    152043702
+  ],
+  "geometry": [
+    { "lat": 30.7480560, "lon": -99.2381460 },
+    { "lat": 30.7485666, "lon": -99.2381595 },
+    { "lat": 30.7490575, "lon": -99.2381725 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Avenue B",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Avenue B",
+    "tiger:name_direction_prefix": "S",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348721,
+  "bounds": {
+    "minlat": 30.7490503,
+    "minlon": -99.2365170,
+    "maxlat": 30.7506830,
+    "maxlon": -99.2365010
+  },
+  "nodes": [
+    152043700,
+    152056564,
+    151963800
+  ],
+  "geometry": [
+    { "lat": 30.7490503, "lon": -99.2365170 },
+    { "lat": 30.7501770, "lon": -99.2365020 },
+    { "lat": 30.7506830, "lon": -99.2365010 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "North Pecan Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Pecan",
+    "tiger:name_direction_prefix": "N",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186203983"
+  }
+},
+{
+  "type": "way",
+  "id": 15348813,
+  "bounds": {
+    "minlat": 30.7490492,
+    "minlon": -99.2373620,
+    "maxlat": 30.7508830,
+    "maxlon": -99.2373051
+  },
+  "nodes": [
+    152043701,
+    11404350894,
+    152057176,
+    152057215,
+    151963802
+  ],
+  "geometry": [
+    { "lat": 30.7490492, "lon": -99.2373620 },
+    { "lat": 30.7495648, "lon": -99.2373587 },
+    { "lat": 30.7500414, "lon": -99.2373557 },
+    { "lat": 30.7506980, "lon": -99.2373539 },
+    { "lat": 30.7508830, "lon": -99.2373051 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "North Avenue A",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Avenue A",
+    "tiger:name_direction_prefix": "N",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348833,
+  "bounds": {
+    "minlat": 30.7490575,
+    "minlon": -99.2381888,
+    "maxlat": 30.7512387,
+    "maxlon": -99.2380280
+  },
+  "nodes": [
+    152043702,
+    11404350896,
+    152057179,
+    152049153,
+    10213862161,
+    151963805
+  ],
+  "geometry": [
+    { "lat": 30.7490575, "lon": -99.2381725 },
+    { "lat": 30.7495606, "lon": -99.2381687 },
+    { "lat": 30.7500455, "lon": -99.2381651 },
+    { "lat": 30.7510098, "lon": -99.2381888 },
+    { "lat": 30.7510582, "lon": -99.2381549 },
+    { "lat": 30.7512387, "lon": -99.2380280 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "North Avenue B",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Avenue B",
+    "tiger:name_direction_prefix": "N",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 746003628,
+  "bounds": {
+    "minlat": 30.7504870,
+    "minlon": -99.2352300,
+    "maxlat": 30.7512780,
+    "maxlon": -99.2350230
+  },
+  "nodes": [
+    6981637374,
+    6981637375,
+    6981637376,
+    6981637377,
+    6981637378,
+    6981637379,
+    6981637380,
+    6981637381,
+    6981637374
+  ],
+  "geometry": [
+    { "lat": 30.7512770, "lon": -99.2351320 },
+    { "lat": 30.7512780, "lon": -99.2352240 },
+    { "lat": 30.7504880, "lon": -99.2352300 },
+    { "lat": 30.7504870, "lon": -99.2350230 },
+    { "lat": 30.7505570, "lon": -99.2350230 },
+    { "lat": 30.7505580, "lon": -99.2351080 },
+    { "lat": 30.7507240, "lon": -99.2351070 },
+    { "lat": 30.7507240, "lon": -99.2351370 },
+    { "lat": 30.7512770, "lon": -99.2351320 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003629,
+  "bounds": {
+    "minlat": 30.7505850,
+    "minlon": -99.2349440,
+    "maxlat": 30.7511100,
+    "maxlon": -99.2346990
+  },
+  "nodes": [
+    6981637382,
+    6981637383,
+    6981637384,
+    6981637385,
+    6981637382
+  ],
+  "geometry": [
+    { "lat": 30.7511100, "lon": -99.2348540 },
+    { "lat": 30.7510890, "lon": -99.2349440 },
+    { "lat": 30.7505850, "lon": -99.2347890 },
+    { "lat": 30.7506060, "lon": -99.2346990 },
+    { "lat": 30.7511100, "lon": -99.2348540 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003687,
+  "bounds": {
+    "minlat": 30.7510803,
+    "minlon": -99.2373382,
+    "maxlat": 30.7513177,
+    "maxlon": -99.2369648
+  },
+  "nodes": [
+    6981637718,
+    6981637719,
+    6981637720,
+    6981637721,
+    6981637718
+  ],
+  "geometry": [
+    { "lat": 30.7513177, "lon": -99.2372779 },
+    { "lat": 30.7511899, "lon": -99.2373382 },
+    { "lat": 30.7510803, "lon": -99.2370251 },
+    { "lat": 30.7512081, "lon": -99.2369648 },
+    { "lat": 30.7513177, "lon": -99.2372779 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003688,
+  "bounds": {
+    "minlat": 30.7513850,
+    "minlon": -99.2372350,
+    "maxlat": 30.7516090,
+    "maxlon": -99.2369160
+  },
+  "nodes": [
+    6981637722,
+    6981637723,
+    6981637724,
+    6981637725,
+    6981637722
+  ],
+  "geometry": [
+    { "lat": 30.7514650, "lon": -99.2372350 },
+    { "lat": 30.7513850, "lon": -99.2369760 },
+    { "lat": 30.7515290, "lon": -99.2369160 },
+    { "lat": 30.7516090, "lon": -99.2371740 },
+    { "lat": 30.7514650, "lon": -99.2372350 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003690,
+  "bounds": {
+    "minlat": 30.7501130,
+    "minlon": -99.2380680,
+    "maxlat": 30.7505360,
+    "maxlon": -99.2374420
+  },
+  "nodes": [
+    6981637732,
+    6981637733,
+    6981637734,
+    6981637735,
+    6981637736,
+    6981637737,
+    6981637738,
+    6981637739,
+    6981637740,
+    6981637741,
+    6981637732
+  ],
+  "geometry": [
+    { "lat": 30.7503140, "lon": -99.2374420 },
+    { "lat": 30.7503130, "lon": -99.2375760 },
+    { "lat": 30.7502780, "lon": -99.2375760 },
+    { "lat": 30.7502780, "lon": -99.2377620 },
+    { "lat": 30.7503200, "lon": -99.2377620 },
+    { "lat": 30.7503200, "lon": -99.2378980 },
+    { "lat": 30.7505360, "lon": -99.2378990 },
+    { "lat": 30.7505360, "lon": -99.2380680 },
+    { "lat": 30.7501130, "lon": -99.2380670 },
+    { "lat": 30.7501140, "lon": -99.2374420 },
+    { "lat": 30.7503140, "lon": -99.2374420 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 15338589,
+  "bounds": {
+    "minlat": 30.7451668,
+    "minlon": -99.2320568,
+    "maxlat": 30.7452173,
+    "maxlon": -99.2306906
+  },
+  "nodes": [
+    151964196,
+    151964201
+  ],
+  "geometry": [
+    { "lat": 30.7451668, "lon": -99.2306906 },
+    { "lat": 30.7452173, "lon": -99.2320568 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "West Schmidt Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Schmidt",
+    "tiger:name_direction_prefix": "W",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186198871",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 746003647,
+  "bounds": {
+    "minlat": 30.7454740,
+    "minlon": -99.2339970,
+    "maxlat": 30.7456030,
+    "maxlon": -99.2337220
+  },
+  "nodes": [
+    6981637485,
+    6981637486,
+    6981637487,
+    6981637488,
+    6981637489,
+    6981637490,
+    6981637491,
+    6981637492,
+    6981637485
+  ],
+  "geometry": [
+    { "lat": 30.7455180, "lon": -99.2338180 },
+    { "lat": 30.7454740, "lon": -99.2338180 },
+    { "lat": 30.7454740, "lon": -99.2337220 },
+    { "lat": 30.7456030, "lon": -99.2337230 },
+    { "lat": 30.7456030, "lon": -99.2339970 },
+    { "lat": 30.7454780, "lon": -99.2339960 },
+    { "lat": 30.7454780, "lon": -99.2339070 },
+    { "lat": 30.7455180, "lon": -99.2339080 },
+    { "lat": 30.7455180, "lon": -99.2338180 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003653,
+  "bounds": {
+    "minlat": 30.7456960,
+    "minlon": -99.2326430,
+    "maxlat": 30.7460050,
+    "maxlon": -99.2324540
+  },
+  "nodes": [
+    6981637517,
+    6981637518,
+    6981637519,
+    6981637520,
+    6981637517
+  ],
+  "geometry": [
+    { "lat": 30.7456960, "lon": -99.2326370 },
+    { "lat": 30.7456980, "lon": -99.2324540 },
+    { "lat": 30.7460050, "lon": -99.2324590 },
+    { "lat": 30.7460020, "lon": -99.2326430 },
+    { "lat": 30.7456960, "lon": -99.2326370 }
+  ],
+  "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "M. Beven Eckert Memorial Library"
+  }
+},
+{
+  "type": "way",
+  "id": 746003654,
+  "bounds": {
+    "minlat": 30.7449120,
+    "minlon": -99.2331360,
+    "maxlat": 30.7451700,
+    "maxlon": -99.2327680
+  },
+  "nodes": [
+    6981637521,
+    6981637522,
+    6981637523,
+    6981637524,
+    6981637525,
+    6981637526,
+    6981637527,
+    6981637528,
+    6981637529,
+    6981637530,
+    6981637521
+  ],
+  "geometry": [
+    { "lat": 30.7449130, "lon": -99.2330370 },
+    { "lat": 30.7449120, "lon": -99.2329240 },
+    { "lat": 30.7449910, "lon": -99.2329240 },
+    { "lat": 30.7449900, "lon": -99.2327690 },
+    { "lat": 30.7451680, "lon": -99.2327680 },
+    { "lat": 30.7451700, "lon": -99.2330980 },
+    { "lat": 30.7450770, "lon": -99.2330990 },
+    { "lat": 30.7450770, "lon": -99.2331350 },
+    { "lat": 30.7449950, "lon": -99.2331360 },
+    { "lat": 30.7449950, "lon": -99.2330360 },
+    { "lat": 30.7449130, "lon": -99.2330370 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1171215330,
+  "bounds": {
+    "minlat": 30.7406014,
+    "minlon": -99.2307486,
+    "maxlat": 30.7438047,
+    "maxlon": -99.2307088
+  },
+  "nodes": [
+    152046357,
+    152046358,
+    152046360
+  ],
+  "geometry": [
+    { "lat": 30.7406014, "lon": -99.2307486 },
+    { "lat": 30.7417794, "lon": -99.2307343 },
+    { "lat": 30.7438047, "lon": -99.2307088 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Liveoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Liveoak",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348549,
+  "bounds": {
+    "minlat": 30.7417425,
+    "minlon": -99.2272650,
+    "maxlat": 30.7439336,
+    "maxlon": -99.2271993
+  },
+  "nodes": [
+    152047519,
+    6128122250,
+    152047007
+  ],
+  "geometry": [
+    { "lat": 30.7417425, "lon": -99.2271993 },
+    { "lat": 30.7435099, "lon": -99.2272523 },
+    { "lat": 30.7439336, "lon": -99.2272650 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Wren Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Wren",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_left_1": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15338551,
+  "bounds": {
+    "minlat": 30.7523569,
+    "minlon": -99.2305214,
+    "maxlat": 30.7525756,
+    "maxlon": -99.2265767
+  },
+  "nodes": [
+    151963932,
+    151963935,
+    151963936,
+    151963940
+  ],
+  "geometry": [
+    { "lat": 30.7523569, "lon": -99.2265767 },
+    { "lat": 30.7524445, "lon": -99.2279178 },
+    { "lat": 30.7525009, "lon": -99.2292161 },
+    { "lat": 30.7525756, "lon": -99.2305214 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Comanche",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Comanche",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186197186:186197189",
+    "tiger:upload_uuid": "bulk_upload.pl-7c2c3222-6850-49d7-a4ca-e3394bcbfdd3"
+  }
+},
+{
+  "type": "way",
+  "id": 15346949,
+  "bounds": {
+    "minlat": 30.7505267,
+    "minlon": -99.2280573,
+    "maxlat": 30.7555031,
+    "maxlon": -99.2276849
+  },
+  "nodes": [
+    152041981,
+    152041984,
+    151963935,
+    152041986,
+    152041988
+  ],
+  "geometry": [
+    { "lat": 30.7505267, "lon": -99.2280573 },
+    { "lat": 30.7519835, "lon": -99.2279500 },
+    { "lat": 30.7524445, "lon": -99.2279178 },
+    { "lat": 30.7539855, "lon": -99.2277903 },
+    { "lat": 30.7555031, "lon": -99.2276849 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Sabine Avenue",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 15346964,
+  "bounds": {
+    "minlat": 30.7515901,
+    "minlon": -99.2293040,
+    "maxlat": 30.7570839,
+    "maxlon": -99.2288402
+  },
+  "nodes": [
+    152042069,
+    151963936,
+    152042071,
+    152041390,
+    10728486561,
+    10728486559,
+    152042073
+  ],
+  "geometry": [
+    { "lat": 30.7515901, "lon": -99.2293040 },
+    { "lat": 30.7525009, "lon": -99.2292161 },
+    { "lat": 30.7540583, "lon": -99.2290987 },
+    { "lat": 30.7555793, "lon": -99.2289799 },
+    { "lat": 30.7569297, "lon": -99.2288402 },
+    { "lat": 30.7570172, "lon": -99.2288509 },
+    { "lat": 30.7570839, "lon": -99.2288852 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Brazos Avenue",
+    "tiger:county": "Mason, TX",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347411,
+  "bounds": {
+    "minlat": 30.7525756,
+    "minlon": -99.2311832,
+    "maxlat": 30.7556674,
+    "maxlon": -99.2305214
+  },
+  "nodes": [
+    151963940,
+    2054272185,
+    2054272186,
+    152045890,
+    2652752926,
+    2054272187,
+    152045892,
+    152041393
+  ],
+  "geometry": [
+    { "lat": 30.7525756, "lon": -99.2305214 },
+    { "lat": 30.7528233, "lon": -99.2306122 },
+    { "lat": 30.7529089, "lon": -99.2308077 },
+    { "lat": 30.7529450, "lon": -99.2309747 },
+    { "lat": 30.7530094, "lon": -99.2311077 },
+    { "lat": 30.7530809, "lon": -99.2311832 },
+    { "lat": 30.7541697, "lon": -99.2311005 },
+    { "lat": 30.7556674, "lon": -99.2310046 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Starling Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Starling",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347413,
+  "bounds": {
+    "minlat": 30.7520138,
+    "minlon": -99.2306271,
+    "maxlat": 30.7556334,
+    "maxlon": -99.2302905
+  },
+  "nodes": [
+    152045910,
+    151963940,
+    152045914,
+    152045917,
+    152041392
+  ],
+  "geometry": [
+    { "lat": 30.7520138, "lon": -99.2306271 },
+    { "lat": 30.7525756, "lon": -99.2305214 },
+    { "lat": 30.7532887, "lon": -99.2304564 },
+    { "lat": 30.7541309, "lon": -99.2304045 },
+    { "lat": 30.7556334, "lon": -99.2302905 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "North Live Oak Street",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 15347422,
+  "bounds": {
+    "minlat": 30.7414172,
+    "minlon": -99.2337055,
+    "maxlat": 30.7466235,
+    "maxlon": -99.2333374
+  },
+  "nodes": [
+    152043013,
+    152045939,
+    152045941,
+    152044223,
+    152045944,
+    152045945,
+    152045948
+  ],
+  "geometry": [
+    { "lat": 30.7414172, "lon": -99.2337055 },
+    { "lat": 30.7426850, "lon": -99.2336153 },
+    { "lat": 30.7438488, "lon": -99.2336029 },
+    { "lat": 30.7446774, "lon": -99.2335428 },
+    { "lat": 30.7462423, "lon": -99.2334940 },
+    { "lat": 30.7464851, "lon": -99.2334160 },
+    { "lat": 30.7466235, "lon": -99.2333374 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Moody Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Moody",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347462,
+  "bounds": {
+    "minlat": 30.7438047,
+    "minlon": -99.2307088,
+    "maxlat": 30.7470939,
+    "maxlon": -99.2306617
+  },
+  "nodes": [
+    152046360,
+    151964196,
+    12577086183
+  ],
+  "geometry": [
+    { "lat": 30.7438047, "lon": -99.2307088 },
+    { "lat": 30.7451668, "lon": -99.2306906 },
+    { "lat": 30.7470939, "lon": -99.2306617 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Liveoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Liveoak",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347705,
+  "bounds": {
+    "minlat": 30.7456175,
+    "minlon": -99.2282812,
+    "maxlat": 30.7483099,
+    "maxlon": -99.2279858
+  },
+  "nodes": [
+    152048356,
+    12577086188,
+    12577086189,
+    152048358,
+    12577086192,
+    152048361,
+    12577086190,
+    12577086191,
+    152048363
+  ],
+  "geometry": [
+    { "lat": 30.7456175, "lon": -99.2282812 },
+    { "lat": 30.7457001, "lon": -99.2281790 },
+    { "lat": 30.7458100, "lon": -99.2281613 },
+    { "lat": 30.7464909, "lon": -99.2281441 },
+    { "lat": 30.7467425, "lon": -99.2281203 },
+    { "lat": 30.7467652, "lon": -99.2281182 },
+    { "lat": 30.7474434, "lon": -99.2280431 },
+    { "lat": 30.7478758, "lon": -99.2280039 },
+    { "lat": 30.7483099, "lon": -99.2279858 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Magnolia Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Magnolia",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348393,
+  "bounds": {
+    "minlat": 30.7405876,
+    "minlon": -99.2293223,
+    "maxlat": 30.7470012,
+    "maxlon": -99.2291470
+  },
+  "nodes": [
+    152054327,
+    152047521,
+    152047009,
+    152054328,
+    13868288814,
+    152053535,
+    13868288813,
+    152054330,
+    12577086185,
+    12577086187
+  ],
+  "geometry": [
+    { "lat": 30.7405876, "lon": -99.2291984 },
+    { "lat": 30.7417330, "lon": -99.2291470 },
+    { "lat": 30.7438640, "lon": -99.2292540 },
+    { "lat": 30.7451350, "lon": -99.2292540 },
+    { "lat": 30.7465063, "lon": -99.2293159 },
+    { "lat": 30.7466473, "lon": -99.2293223 },
+    { "lat": 30.7467661, "lon": -99.2292132 },
+    { "lat": 30.7467826, "lon": -99.2291980 },
+    { "lat": 30.7469556, "lon": -99.2291611 },
+    { "lat": 30.7470012, "lon": -99.2291565 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Postoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Postoak",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15348395,
+  "bounds": {
+    "minlat": 30.7491015,
+    "minlon": -99.2331321,
+    "maxlat": 30.7556226,
+    "maxlon": -99.2329438
+  },
+  "nodes": [
+    577203466,
+    11404350889,
+    152053085,
+    152054349,
+    152042062,
+    152049644,
+    152054350,
+    151987675,
+    152049085
+  ],
+  "geometry": [
+    { "lat": 30.7491015, "lon": -99.2331321 },
+    { "lat": 30.7494147, "lon": -99.2331170 },
+    { "lat": 30.7497921, "lon": -99.2330989 },
+    { "lat": 30.7505602, "lon": -99.2330859 },
+    { "lat": 30.7513357, "lon": -99.2330583 },
+    { "lat": 30.7521083, "lon": -99.2330465 },
+    { "lat": 30.7537308, "lon": -99.2329811 },
+    { "lat": 30.7543209, "lon": -99.2329438 },
+    { "lat": 30.7556226, "lon": -99.2329641 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "North Spring Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Spring",
+    "tiger:name_direction_prefix": "N",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15348438,
+  "bounds": {
+    "minlat": 30.7432774,
+    "minlon": -99.2258821,
+    "maxlat": 30.7479231,
+    "maxlon": -99.2243030
+  },
+  "nodes": [
+    152053528,
+    13868288815,
+    152054587,
+    152054591,
+    152054594,
+    12577086199,
+    12577086198,
+    12577086197,
+    152054596,
+    152054598,
+    12577086196,
+    152041381,
+    6059292625,
+    13868084486,
+    152054601
+  ],
+  "geometry": [
+    { "lat": 30.7432774, "lon": -99.2258821 },
+    { "lat": 30.7433710, "lon": -99.2257558 },
+    { "lat": 30.7441410, "lon": -99.2247160 },
+    { "lat": 30.7446890, "lon": -99.2243990 },
+    { "lat": 30.7451127, "lon": -99.2243117 },
+    { "lat": 30.7452297, "lon": -99.2243030 },
+    { "lat": 30.7453237, "lon": -99.2243083 },
+    { "lat": 30.7456180, "lon": -99.2243615 },
+    { "lat": 30.7457813, "lon": -99.2244001 },
+    { "lat": 30.7459331, "lon": -99.2244170 },
+    { "lat": 30.7461127, "lon": -99.2244360 },
+    { "lat": 30.7462901, "lon": -99.2244516 },
+    { "lat": 30.7471386, "lon": -99.2244296 },
+    { "lat": 30.7478275, "lon": -99.2244195 },
+    { "lat": 30.7479231, "lon": -99.2244181 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Smith Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Smith",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15348586,
+  "bounds": {
+    "minlat": 30.7477942,
+    "minlon": -99.2301750,
+    "maxlat": 30.7488439,
+    "maxlon": -99.2209945
+  },
+  "nodes": [
+    10912836105,
+    152054453,
+    152054601,
+    152041366,
+    152054906,
+    152055604,
+    152054918,
+    6059292614,
+    152048363,
+    152054333,
+    1263483325,
+    9467659644,
+    152055606
+  ],
+  "geometry": [
+    { "lat": 30.7477942, "lon": -99.2209945 },
+    { "lat": 30.7478187, "lon": -99.2217302 },
+    { "lat": 30.7479231, "lon": -99.2244181 },
+    { "lat": 30.7479368, "lon": -99.2249535 },
+    { "lat": 30.7479693, "lon": -99.2258310 },
+    { "lat": 30.7480168, "lon": -99.2268558 },
+    { "lat": 30.7480406, "lon": -99.2269948 },
+    { "lat": 30.7480901, "lon": -99.2272830 },
+    { "lat": 30.7483099, "lon": -99.2279858 },
+    { "lat": 30.7486760, "lon": -99.2290919 },
+    { "lat": 30.7488011, "lon": -99.2295691 },
+    { "lat": 30.7488251, "lon": -99.2298165 },
+    { "lat": 30.7488439, "lon": -99.2301750 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "primary",
+    "name": "Austin Street",
+    "ref": "TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "tiger:cfcc": "A31",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Austin",
+    "tiger:name_base_1": "State Highway 29",
+    "tiger:name_type": "St"
+  }
+},
+{
+  "type": "way",
+  "id": 117808992,
+  "bounds": {
+    "minlat": 30.7432774,
+    "minlon": -99.2299869,
+    "maxlat": 30.7470271,
+    "maxlon": -99.2258821
+  },
+  "nodes": [
+    152053528,
+    152047004,
+    152053532,
+    152048356,
+    152053535,
+    152053538,
+    2652780031
+  ],
+  "geometry": [
+    { "lat": 30.7432774, "lon": -99.2258821 },
+    { "lat": 30.7440474, "lon": -99.2266763 },
+    { "lat": 30.7455074, "lon": -99.2281820 },
+    { "lat": 30.7456175, "lon": -99.2282812 },
+    { "lat": 30.7466473, "lon": -99.2293223 },
+    { "lat": 30.7468485, "lon": -99.2296128 },
+    { "lat": 30.7470271, "lon": -99.2299869 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "San Antonio Street",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 644143030,
+  "bounds": {
+    "minlat": 30.7399374,
+    "minlon": -99.2322335,
+    "maxlat": 30.7467348,
+    "maxlon": -99.2320533
+  },
+  "nodes": [
+    152045930,
+    152050875,
+    152043011,
+    152047524,
+    152050550,
+    152047012,
+    152044219,
+    151964201,
+    12577086180,
+    12577086179
+  ],
+  "geometry": [
+    { "lat": 30.7399374, "lon": -99.2322335 },
+    { "lat": 30.7406241, "lon": -99.2321172 },
+    { "lat": 30.7413650, "lon": -99.2321190 },
+    { "lat": 30.7417780, "lon": -99.2320930 },
+    { "lat": 30.7426604, "lon": -99.2320720 },
+    { "lat": 30.7438206, "lon": -99.2320641 },
+    { "lat": 30.7446391, "lon": -99.2320533 },
+    { "lat": 30.7452173, "lon": -99.2320568 },
+    { "lat": 30.7463201, "lon": -99.2320940 },
+    { "lat": 30.7467348, "lon": -99.2321693 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Post Hill Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Post Hill",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1171215331,
+  "bounds": {
+    "minlat": 30.7438047,
+    "minlon": -99.2307088,
+    "maxlat": 30.7440474,
+    "maxlon": -99.2266763
+  },
+  "nodes": [
+    152047004,
+    2652780032,
+    152047007,
+    6128122252,
+    6128122248,
+    152047009,
+    152046360
+  ],
+  "geometry": [
+    { "lat": 30.7440474, "lon": -99.2266763 },
+    { "lat": 30.7439844, "lon": -99.2267685 },
+    { "lat": 30.7439336, "lon": -99.2272650 },
+    { "lat": 30.7439221, "lon": -99.2275949 },
+    { "lat": 30.7439008, "lon": -99.2282024 },
+    { "lat": 30.7438640, "lon": -99.2292540 },
+    { "lat": 30.7438047, "lon": -99.2307088 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "East College Avenue",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "College",
+    "tiger:name_direction_prefix": "E",
+    "tiger:name_type": "Ave",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15338535,
+  "bounds": {
+    "minlat": 30.7489026,
+    "minlon": -99.2328958,
+    "maxlat": 30.7489717,
+    "maxlon": -99.2308015
+  },
+  "nodes": [
+    151963776,
+    9467659626,
+    151963778,
+    3707494758,
+    151963782
+  ],
+  "geometry": [
+    { "lat": 30.7489026, "lon": -99.2308015 },
+    { "lat": 30.7489052, "lon": -99.2309073 },
+    { "lat": 30.7489297, "lon": -99.2319399 },
+    { "lat": 30.7489327, "lon": -99.2326477 },
+    { "lat": 30.7489717, "lon": -99.2328958 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Fort McKavitt Street",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "diagonal",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 15346962,
+  "bounds": {
+    "minlat": 30.7513281,
+    "minlon": -99.2330583,
+    "maxlat": 30.7513357,
+    "maxlon": -99.2319155
+  },
+  "nodes": [
+    152042059,
+    152042062
+  ],
+  "geometry": [
+    { "lat": 30.7513281, "lon": -99.2319155 },
+    { "lat": 30.7513357, "lon": -99.2330583 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Lotus Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Lotus",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347857,
+  "bounds": {
+    "minlat": 30.7521004,
+    "minlon": -99.2330465,
+    "maxlat": 30.7521083,
+    "maxlon": -99.2318953
+  },
+  "nodes": [
+    152049642,
+    152049644
+  ],
+  "geometry": [
+    { "lat": 30.7521004, "lon": -99.2318953 },
+    { "lat": 30.7521083, "lon": -99.2330465 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Bluebird Street",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 15348143,
+  "bounds": {
+    "minlat": 30.7505461,
+    "minlon": -99.2330859,
+    "maxlat": 30.7505602,
+    "maxlon": -99.2307823
+  },
+  "nodes": [
+    152045904,
+    152052340,
+    152054349
+  ],
+  "geometry": [
+    { "lat": 30.7505461, "lon": -99.2307823 },
+    { "lat": 30.7505530, "lon": -99.2319203 },
+    { "lat": 30.7505602, "lon": -99.2330859 }
+  ],
+  "tags": {
+    "alt_name": "Olmas Street",
+    "highway": "residential",
+    "name": "Olmos Street",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 15348243,
+  "bounds": {
+    "minlat": 30.7497736,
+    "minlon": -99.2330989,
+    "maxlat": 30.7497921,
+    "maxlon": -99.2307874
+  },
+  "nodes": [
+    152045899,
+    152053081,
+    152053085
+  ],
+  "geometry": [
+    { "lat": 30.7497736, "lon": -99.2307874 },
+    { "lat": 30.7497827, "lon": -99.2319279 },
+    { "lat": 30.7497921, "lon": -99.2330989 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Fulton Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Fulton",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186198774:186198776"
+  }
+},
+{
+  "type": "way",
+  "id": 15348812,
+  "bounds": {
+    "minlat": 30.7488238,
+    "minlon": -99.2319413,
+    "maxlat": 30.7525313,
+    "maxlon": -99.2316026
+  },
+  "nodes": [
+    9467659623,
+    151963778,
+    11404350890,
+    152053081,
+    152052340,
+    152042059,
+    152049642,
+    2054272184,
+    10728486558,
+    10728486557,
+    152057197
+  ],
+  "geometry": [
+    { "lat": 30.7488238, "lon": -99.2319413 },
+    { "lat": 30.7489297, "lon": -99.2319399 },
+    { "lat": 30.7493975, "lon": -99.2319333 },
+    { "lat": 30.7497827, "lon": -99.2319279 },
+    { "lat": 30.7505530, "lon": -99.2319203 },
+    { "lat": 30.7513281, "lon": -99.2319155 },
+    { "lat": 30.7521004, "lon": -99.2318953 },
+    { "lat": 30.7522323, "lon": -99.2318613 },
+    { "lat": 30.7523635, "lon": -99.2317826 },
+    { "lat": 30.7524464, "lon": -99.2317088 },
+    { "lat": 30.7525313, "lon": -99.2316026 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Broad Street",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 746003618,
+  "bounds": {
+    "minlat": 30.7482315,
+    "minlon": -99.2338197,
+    "maxlat": 30.7488781,
+    "maxlon": -99.2332182
+  },
+  "nodes": [
+    6981608778,
+    6981608779,
+    6981608780,
+    6981608781,
+    6981608782,
+    6981608783,
+    6981608784,
+    6981637285,
+    6981637286,
+    6981637287,
+    6981637288,
+    6981637289,
+    6981637290,
+    6981637291,
+    6981637292,
+    6981637293,
+    6981608778
+  ],
+  "geometry": [
+    { "lat": 30.7482315, "lon": -99.2332282 },
+    { "lat": 30.7488775, "lon": -99.2332182 },
+    { "lat": 30.7488781, "lon": -99.2333576 },
+    { "lat": 30.7487517, "lon": -99.2333583 },
+    { "lat": 30.7487520, "lon": -99.2334287 },
+    { "lat": 30.7487048, "lon": -99.2334289 },
+    { "lat": 30.7487046, "lon": -99.2333782 },
+    { "lat": 30.7486218, "lon": -99.2333786 },
+    { "lat": 30.7486222, "lon": -99.2334891 },
+    { "lat": 30.7484570, "lon": -99.2334900 },
+    { "lat": 30.7484582, "lon": -99.2338194 },
+    { "lat": 30.7484086, "lon": -99.2338197 },
+    { "lat": 30.7484083, "lon": -99.2337470 },
+    { "lat": 30.7483088, "lon": -99.2337476 },
+    { "lat": 30.7483078, "lon": -99.2335157 },
+    { "lat": 30.7482368, "lon": -99.2335149 },
+    { "lat": 30.7482315, "lon": -99.2332282 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003619,
+  "bounds": {
+    "minlat": 30.7485330,
+    "minlon": -99.2343750,
+    "maxlat": 30.7488730,
+    "maxlon": -99.2341660
+  },
+  "nodes": [
+    6981637296,
+    6981637297,
+    6981637298,
+    6981637299,
+    6981637296
+  ],
+  "geometry": [
+    { "lat": 30.7485340, "lon": -99.2343750 },
+    { "lat": 30.7485330, "lon": -99.2341680 },
+    { "lat": 30.7488720, "lon": -99.2341660 },
+    { "lat": 30.7488730, "lon": -99.2343730 },
+    { "lat": 30.7485340, "lon": -99.2343750 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003620,
+  "bounds": {
+    "minlat": 30.7494866,
+    "minlon": -99.2338934,
+    "maxlat": 30.7498634,
+    "maxlon": -99.2334660
+  },
+  "nodes": [
+    6981637300,
+    6981637301,
+    6981637309,
+    6981637308,
+    6981637307,
+    6981637302,
+    6981637303,
+    6981637304,
+    6981637305,
+    6981637306,
+    6981637300
+  ],
+  "geometry": [
+    { "lat": 30.7498511, "lon": -99.2335759 },
+    { "lat": 30.7498634, "lon": -99.2338845 },
+    { "lat": 30.7496986, "lon": -99.2338934 },
+    { "lat": 30.7494866, "lon": -99.2335385 },
+    { "lat": 30.7495279, "lon": -99.2335362 },
+    { "lat": 30.7495253, "lon": -99.2334715 },
+    { "lat": 30.7496256, "lon": -99.2334660 },
+    { "lat": 30.7496288, "lon": -99.2335458 },
+    { "lat": 30.7497701, "lon": -99.2335381 },
+    { "lat": 30.7497718, "lon": -99.2335802 },
+    { "lat": 30.7498511, "lon": -99.2335759 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003621,
+  "bounds": {
+    "minlat": 30.7490558,
+    "minlon": -99.2330589,
+    "maxlat": 30.7493810,
+    "maxlon": -99.2320195
+  },
+  "nodes": [
+    6981637310,
+    6981637311,
+    6981637312,
+    6981637313,
+    6981637314,
+    6981637315,
+    6981637316,
+    6981637317,
+    6981637318,
+    6981637319,
+    6981637320,
+    6981637321,
+    6981637322,
+    6981637323,
+    6981637310
+  ],
+  "geometry": [
+    { "lat": 30.7490633, "lon": -99.2330147 },
+    { "lat": 30.7490558, "lon": -99.2320228 },
+    { "lat": 30.7493734, "lon": -99.2320195 },
+    { "lat": 30.7493743, "lon": -99.2321384 },
+    { "lat": 30.7492378, "lon": -99.2321398 },
+    { "lat": 30.7492393, "lon": -99.2323247 },
+    { "lat": 30.7493768, "lon": -99.2323232 },
+    { "lat": 30.7493798, "lon": -99.2327148 },
+    { "lat": 30.7493056, "lon": -99.2327156 },
+    { "lat": 30.7493069, "lon": -99.2328851 },
+    { "lat": 30.7493797, "lon": -99.2328843 },
+    { "lat": 30.7493810, "lon": -99.2330580 },
+    { "lat": 30.7492901, "lon": -99.2330589 },
+    { "lat": 30.7492897, "lon": -99.2330123 },
+    { "lat": 30.7490633, "lon": -99.2330147 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003622,
+  "bounds": {
+    "minlat": 30.7490400,
+    "minlon": -99.2315379,
+    "maxlat": 30.7493617,
+    "maxlon": -99.2309102
+  },
+  "nodes": [
+    6981637324,
+    6981637325,
+    6981637326,
+    6981637327,
+    6981637328,
+    6981637329,
+    6981637330,
+    6981637331,
+    6981637332,
+    6981637333,
+    6981637334,
+    6981637335,
+    6981637336,
+    6981637337,
+    6981637324
+  ],
+  "geometry": [
+    { "lat": 30.7492635, "lon": -99.2309102 },
+    { "lat": 30.7492680, "lon": -99.2310779 },
+    { "lat": 30.7493578, "lon": -99.2310746 },
+    { "lat": 30.7493617, "lon": -99.2312165 },
+    { "lat": 30.7492642, "lon": -99.2312200 },
+    { "lat": 30.7492658, "lon": -99.2312819 },
+    { "lat": 30.7493405, "lon": -99.2312792 },
+    { "lat": 30.7493425, "lon": -99.2313539 },
+    { "lat": 30.7492745, "lon": -99.2313564 },
+    { "lat": 30.7492768, "lon": -99.2314393 },
+    { "lat": 30.7492510, "lon": -99.2314402 },
+    { "lat": 30.7492535, "lon": -99.2315307 },
+    { "lat": 30.7490566, "lon": -99.2315379 },
+    { "lat": 30.7490400, "lon": -99.2309183 },
+    { "lat": 30.7492635, "lon": -99.2309102 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003623,
+  "bounds": {
+    "minlat": 30.7490460,
+    "minlon": -99.2318937,
+    "maxlat": 30.7493744,
+    "maxlon": -99.2315521
+  },
+  "nodes": [
+    6981637342,
+    6981637343,
+    6981637344,
+    6981637345,
+    6981637346,
+    6981637347,
+    6981637348,
+    6981637349,
+    6981637342
+  ],
+  "geometry": [
+    { "lat": 30.7490464, "lon": -99.2318937 },
+    { "lat": 30.7490460, "lon": -99.2315521 },
+    { "lat": 30.7493744, "lon": -99.2315526 },
+    { "lat": 30.7493743, "lon": -99.2316377 },
+    { "lat": 30.7492601, "lon": -99.2316383 },
+    { "lat": 30.7492601, "lon": -99.2317214 },
+    { "lat": 30.7493633, "lon": -99.2317211 },
+    { "lat": 30.7493640, "lon": -99.2318935 },
+    { "lat": 30.7490464, "lon": -99.2318937 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003624,
+  "bounds": {
+    "minlat": 30.7494200,
+    "minlon": -99.2318620,
+    "maxlat": 30.7497210,
+    "maxlon": -99.2315420
+  },
+  "nodes": [
+    6981637350,
+    6981637351,
+    6981637352,
+    6981637353,
+    6981637350
+  ],
+  "geometry": [
+    { "lat": 30.7494200, "lon": -99.2315420 },
+    { "lat": 30.7497210, "lon": -99.2315430 },
+    { "lat": 30.7497210, "lon": -99.2318620 },
+    { "lat": 30.7494200, "lon": -99.2318620 },
+    { "lat": 30.7494200, "lon": -99.2315420 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003625,
+  "bounds": {
+    "minlat": 30.7494387,
+    "minlon": -99.2330392,
+    "maxlat": 30.7497358,
+    "maxlon": -99.2328362
+  },
+  "nodes": [
+    6981637354,
+    6981637355,
+    6981637356,
+    6981637357,
+    6981637354
+  ],
+  "geometry": [
+    { "lat": 30.7494387, "lon": -99.2328364 },
+    { "lat": 30.7497357, "lon": -99.2328362 },
+    { "lat": 30.7497358, "lon": -99.2330389 },
+    { "lat": 30.7494388, "lon": -99.2330392 },
+    { "lat": 30.7494387, "lon": -99.2328364 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003626,
+  "bounds": {
+    "minlat": 30.7499960,
+    "minlon": -99.2335370,
+    "maxlat": 30.7501090,
+    "maxlon": -99.2332630
+  },
+  "nodes": [
+    6981637358,
+    6981637359,
+    6981637360,
+    6981637361,
+    6981637358
+  ],
+  "geometry": [
+    { "lat": 30.7499960, "lon": -99.2335370 },
+    { "lat": 30.7499960, "lon": -99.2332630 },
+    { "lat": 30.7501090, "lon": -99.2332630 },
+    { "lat": 30.7501090, "lon": -99.2335370 },
+    { "lat": 30.7499960, "lon": -99.2335370 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003627,
+  "bounds": {
+    "minlat": 30.7499060,
+    "minlon": -99.2325960,
+    "maxlat": 30.7503450,
+    "maxlon": -99.2321260
+  },
+  "nodes": [
+    6981637362,
+    6981637363,
+    6981637364,
+    6981637365,
+    6981637366,
+    6981637367,
+    6981637368,
+    6981637369,
+    6981637370,
+    6981637371,
+    6981637372,
+    6981637373,
+    6981637362
+  ],
+  "geometry": [
+    { "lat": 30.7503450, "lon": -99.2325590 },
+    { "lat": 30.7501100, "lon": -99.2325650 },
+    { "lat": 30.7501100, "lon": -99.2325910 },
+    { "lat": 30.7499140, "lon": -99.2325960 },
+    { "lat": 30.7499060, "lon": -99.2321290 },
+    { "lat": 30.7500250, "lon": -99.2321260 },
+    { "lat": 30.7500290, "lon": -99.2323440 },
+    { "lat": 30.7501120, "lon": -99.2323420 },
+    { "lat": 30.7501120, "lon": -99.2323660 },
+    { "lat": 30.7501830, "lon": -99.2323640 },
+    { "lat": 30.7501800, "lon": -99.2321970 },
+    { "lat": 30.7503380, "lon": -99.2321930 },
+    { "lat": 30.7503450, "lon": -99.2325590 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003631,
+  "bounds": {
+    "minlat": 30.7489870,
+    "minlon": -99.2298000,
+    "maxlat": 30.7495000,
+    "maxlon": -99.2292230
+  },
+  "nodes": [
+    6981637390,
+    6981637391,
+    6981637392,
+    6981637393,
+    6981637394,
+    6981637395,
+    6981637396,
+    6981637397,
+    6981637398,
+    6981637399,
+    6981637390
+  ],
+  "geometry": [
+    { "lat": 30.7490570, "lon": -99.2292340 },
+    { "lat": 30.7492910, "lon": -99.2292230 },
+    { "lat": 30.7493000, "lon": -99.2294810 },
+    { "lat": 30.7494850, "lon": -99.2294730 },
+    { "lat": 30.7494930, "lon": -99.2296960 },
+    { "lat": 30.7494970, "lon": -99.2296960 },
+    { "lat": 30.7495000, "lon": -99.2297760 },
+    { "lat": 30.7489910, "lon": -99.2298000 },
+    { "lat": 30.7489870, "lon": -99.2296660 },
+    { "lat": 30.7490720, "lon": -99.2296620 },
+    { "lat": 30.7490570, "lon": -99.2292340 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003632,
+  "bounds": {
+    "minlat": 30.7475220,
+    "minlon": -99.2296770,
+    "maxlat": 30.7478970,
+    "maxlon": -99.2293190
+  },
+  "nodes": [
+    6981637400,
+    6981637401,
+    6981637402,
+    6981637403,
+    6981637404,
+    6981637405,
+    6981637406,
+    6981637407,
+    6981637400
+  ],
+  "geometry": [
+    { "lat": 30.7478930, "lon": -99.2293190 },
+    { "lat": 30.7478970, "lon": -99.2296760 },
+    { "lat": 30.7478110, "lon": -99.2296770 },
+    { "lat": 30.7478090, "lon": -99.2294960 },
+    { "lat": 30.7476820, "lon": -99.2294980 },
+    { "lat": 30.7476830, "lon": -99.2295420 },
+    { "lat": 30.7475250, "lon": -99.2295450 },
+    { "lat": 30.7475220, "lon": -99.2293250 },
+    { "lat": 30.7478930, "lon": -99.2293190 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003633,
+  "bounds": {
+    "minlat": 30.7484260,
+    "minlon": -99.2298300,
+    "maxlat": 30.7486820,
+    "maxlon": -99.2297410
+  },
+  "nodes": [
+    6981637408,
+    6981637409,
+    6981637410,
+    6981637411,
+    6981637408
+  ],
+  "geometry": [
+    { "lat": 30.7486820, "lon": -99.2298300 },
+    { "lat": 30.7484260, "lon": -99.2298300 },
+    { "lat": 30.7484260, "lon": -99.2297410 },
+    { "lat": 30.7486820, "lon": -99.2297410 },
+    { "lat": 30.7486820, "lon": -99.2298300 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003634,
+  "bounds": {
+    "minlat": 30.7482410,
+    "minlon": -99.2303770,
+    "maxlat": 30.7487170,
+    "maxlon": -99.2300460
+  },
+  "nodes": [
+    6981637412,
+    6981637413,
+    6981637414,
+    6981637415,
+    6981637416,
+    6981637417,
+    6981637418,
+    6981637419,
+    6981637420,
+    6981637421,
+    6981637422,
+    6981637423,
+    6981637412
+  ],
+  "geometry": [
+    { "lat": 30.7482410, "lon": -99.2303720 },
+    { "lat": 30.7482420, "lon": -99.2302450 },
+    { "lat": 30.7482750, "lon": -99.2302450 },
+    { "lat": 30.7482750, "lon": -99.2301790 },
+    { "lat": 30.7483860, "lon": -99.2301800 },
+    { "lat": 30.7483850, "lon": -99.2302180 },
+    { "lat": 30.7485080, "lon": -99.2302190 },
+    { "lat": 30.7485090, "lon": -99.2300460 },
+    { "lat": 30.7486520, "lon": -99.2300470 },
+    { "lat": 30.7486500, "lon": -99.2302310 },
+    { "lat": 30.7487170, "lon": -99.2302320 },
+    { "lat": 30.7487160, "lon": -99.2303770 },
+    { "lat": 30.7482410, "lon": -99.2303720 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003635,
+  "bounds": {
+    "minlat": 30.7480190,
+    "minlon": -99.2307610,
+    "maxlat": 30.7487120,
+    "maxlon": -99.2300870
+  },
+  "nodes": [
+    6981637424,
+    6981637425,
+    6981637426,
+    6981637427,
+    6981637428,
+    6981637429,
+    6981637430,
+    6981637431,
+    6981637432,
+    6981637433,
+    6981637434,
+    6981637435,
+    6981637424
+  ],
+  "geometry": [
+    { "lat": 30.7480650, "lon": -99.2307610 },
+    { "lat": 30.7480630, "lon": -99.2305540 },
+    { "lat": 30.7480920, "lon": -99.2305540 },
+    { "lat": 30.7480900, "lon": -99.2303610 },
+    { "lat": 30.7480200, "lon": -99.2303620 },
+    { "lat": 30.7480190, "lon": -99.2301850 },
+    { "lat": 30.7480830, "lon": -99.2301840 },
+    { "lat": 30.7480830, "lon": -99.2300880 },
+    { "lat": 30.7481540, "lon": -99.2300870 },
+    { "lat": 30.7481570, "lon": -99.2304330 },
+    { "lat": 30.7487100, "lon": -99.2304270 },
+    { "lat": 30.7487120, "lon": -99.2307540 },
+    { "lat": 30.7480650, "lon": -99.2307610 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003636,
+  "bounds": {
+    "minlat": 30.7482540,
+    "minlon": -99.2299170,
+    "maxlat": 30.7484050,
+    "maxlon": -99.2298430
+  },
+  "nodes": [
+    6981637436,
+    6981637437,
+    6981637438,
+    6981637439,
+    6981637436
+  ],
+  "geometry": [
+    { "lat": 30.7482550, "lon": -99.2299170 },
+    { "lat": 30.7482540, "lon": -99.2298440 },
+    { "lat": 30.7484040, "lon": -99.2298430 },
+    { "lat": 30.7484050, "lon": -99.2299150 },
+    { "lat": 30.7482550, "lon": -99.2299170 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003637,
+  "bounds": {
+    "minlat": 30.7474521,
+    "minlon": -99.2317316,
+    "maxlat": 30.7476590,
+    "maxlon": -99.2313136
+  },
+  "nodes": [
+    6981637440,
+    6981637441,
+    6981637442,
+    6981637443,
+    6981637444,
+    13639836997,
+    6981637445,
+    6981637446,
+    13639836998,
+    6981637447,
+    6981637440
+  ],
+  "geometry": [
+    { "lat": 30.7474571, "lon": -99.2316389 },
+    { "lat": 30.7474521, "lon": -99.2313179 },
+    { "lat": 30.7476535, "lon": -99.2313136 },
+    { "lat": 30.7476590, "lon": -99.2316648 },
+    { "lat": 30.7475493, "lon": -99.2316671 },
+    { "lat": 30.7475491, "lon": -99.2317065 },
+    { "lat": 30.7475489, "lon": -99.2317293 },
+    { "lat": 30.7474854, "lon": -99.2317316 },
+    { "lat": 30.7474855, "lon": -99.2317083 },
+    { "lat": 30.7474858, "lon": -99.2316382 },
+    { "lat": 30.7474571, "lon": -99.2316389 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "111",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Westmoreland Street",
+    "amenity": "bank",
+    "atm": "yes",
+    "building": "yes",
+    "building:levels": "3",
+    "drive_through": "yes",
+    "fax": "+1 325 347 6103",
+    "name": "Mason Bank",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+1 325 347 5911",
+    "website": "https://www.masonbank.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003638,
+  "bounds": {
+    "minlat": 30.7473640,
+    "minlon": -99.2311617,
+    "maxlat": 30.7475470,
+    "maxlon": -99.2309087
+  },
+  "nodes": [
+    6981637448,
+    6981637449,
+    6981637450,
+    6981637451,
+    6981637448
+  ],
+  "geometry": [
+    { "lat": 30.7475420, "lon": -99.2309087 },
+    { "lat": 30.7475470, "lon": -99.2311567 },
+    { "lat": 30.7473690, "lon": -99.2311617 },
+    { "lat": 30.7473640, "lon": -99.2309137 },
+    { "lat": 30.7475420, "lon": -99.2309087 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "105",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Westmoreland Street",
+    "building": "yes",
+    "building:levels": "1",
+    "fax": "+1 325 347 6320",
+    "name": "Mason County Title Company",
+    "office": "lawyer",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1 325 647 6328",
+    "website": "https://masoncountytitleco.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003648,
+  "bounds": {
+    "minlat": 30.7463100,
+    "minlon": -99.2340010,
+    "maxlat": 30.7464320,
+    "maxlon": -99.2336120
+  },
+  "nodes": [
+    6981637493,
+    6981637494,
+    6981637495,
+    6981637496,
+    6981637493
+  ],
+  "geometry": [
+    { "lat": 30.7463100, "lon": -99.2340010 },
+    { "lat": 30.7463100, "lon": -99.2336120 },
+    { "lat": 30.7464320, "lon": -99.2336120 },
+    { "lat": 30.7464320, "lon": -99.2340010 },
+    { "lat": 30.7463100, "lon": -99.2340010 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003649,
+  "bounds": {
+    "minlat": 30.7463010,
+    "minlon": -99.2341620,
+    "maxlat": 30.7464530,
+    "maxlon": -99.2340790
+  },
+  "nodes": [
+    6981637497,
+    6981637498,
+    6981637499,
+    6981637500,
+    6981637501,
+    6981637502,
+    6981637497
+  ],
+  "geometry": [
+    { "lat": 30.7463010, "lon": -99.2341620 },
+    { "lat": 30.7463010, "lon": -99.2340790 },
+    { "lat": 30.7464020, "lon": -99.2340790 },
+    { "lat": 30.7464020, "lon": -99.2341190 },
+    { "lat": 30.7464530, "lon": -99.2341190 },
+    { "lat": 30.7464530, "lon": -99.2341620 },
+    { "lat": 30.7463010, "lon": -99.2341620 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003650,
+  "bounds": {
+    "minlat": 30.7463380,
+    "minlon": -99.2342660,
+    "maxlat": 30.7464510,
+    "maxlon": -99.2341970
+  },
+  "nodes": [
+    6981637503,
+    6981637504,
+    6981637505,
+    6981637506,
+    6981637503
+  ],
+  "geometry": [
+    { "lat": 30.7464510, "lon": -99.2341970 },
+    { "lat": 30.7464510, "lon": -99.2342660 },
+    { "lat": 30.7463380, "lon": -99.2342660 },
+    { "lat": 30.7463380, "lon": -99.2341970 },
+    { "lat": 30.7464510, "lon": -99.2341970 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 746003652,
+  "bounds": {
+    "minlat": 30.7465850,
+    "minlon": -99.2343630,
+    "maxlat": 30.7466700,
+    "maxlon": -99.2340540
+  },
+  "nodes": [
+    6981637511,
+    6981637512,
+    6981637513,
+    6981637514,
+    6981637515,
+    6981637516,
+    6981637511
+  ],
+  "geometry": [
+    { "lat": 30.7466540, "lon": -99.2343630 },
+    { "lat": 30.7465850, "lon": -99.2343630 },
+    { "lat": 30.7465850, "lon": -99.2340540 },
+    { "lat": 30.7466700, "lon": -99.2340540 },
+    { "lat": 30.7466700, "lon": -99.2342960 },
+    { "lat": 30.7466540, "lon": -99.2342960 },
+    { "lat": 30.7466540, "lon": -99.2343630 }
+  ],
+  "tags": {
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 761354572,
+  "bounds": {
+    "minlat": 30.7481569,
+    "minlon": -99.2335168,
+    "maxlat": 30.7482368,
+    "maxlon": -99.2332280
+  },
+  "nodes": [
+    6981637293,
+    7113247966,
+    7113247962,
+    6981608778,
+    6981637293
+  ],
+  "geometry": [
+    { "lat": 30.7482368, "lon": -99.2335149 },
+    { "lat": 30.7481612, "lon": -99.2335168 },
+    { "lat": 30.7481569, "lon": -99.2332280 },
+    { "lat": 30.7482315, "lon": -99.2332282 },
+    { "lat": 30.7482368, "lon": -99.2335149 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:housenumber": "122",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Moody Street",
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Odeon Theate",
+    "screen": "1",
+    "wikidata": "Q42305146"
+  }
+},
+{
+  "type": "way",
+  "id": 761354573,
+  "bounds": {
+    "minlat": 30.7480814,
+    "minlon": -99.2335881,
+    "maxlat": 30.7481622,
+    "maxlon": -99.2332280
+  },
+  "nodes": [
+    7113247962,
+    7113247963,
+    7113247964,
+    7113247965,
+    7113247966,
+    7113247962
+  ],
+  "geometry": [
+    { "lat": 30.7481569, "lon": -99.2332280 },
+    { "lat": 30.7480814, "lon": -99.2332296 },
+    { "lat": 30.7480868, "lon": -99.2335881 },
+    { "lat": 30.7481622, "lon": -99.2335866 },
+    { "lat": 30.7481612, "lon": -99.2335168 },
+    { "lat": 30.7481569, "lon": -99.2332280 }
+  ],
+  "tags": {
+    "building": "retail"
+  }
+},
+{
+  "type": "way",
+  "id": 762366080,
+  "bounds": {
+    "minlat": 30.7484960,
+    "minlon": -99.2313410,
+    "maxlat": 30.7488188,
+    "maxlon": -99.2310414
+  },
+  "nodes": [
+    7123374833,
+    7123374832,
+    9467659624,
+    7123374831
+  ],
+  "geometry": [
+    { "lat": 30.7488188, "lon": -99.2313410 },
+    { "lat": 30.7487705, "lon": -99.2311752 },
+    { "lat": 30.7486799, "lon": -99.2310905 },
+    { "lat": 30.7484960, "lon": -99.2310414 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk_link",
+    "oneway": "yes",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903004,
+  "bounds": {
+    "minlat": 30.7479428,
+    "minlon": -99.2310600,
+    "maxlat": 30.7484960,
+    "maxlon": -99.2309747
+  },
+  "nodes": [
+    7123374831,
+    13639836966,
+    7123374830,
+    152053542
+  ],
+  "geometry": [
+    { "lat": 30.7484960, "lon": -99.2310414 },
+    { "lat": 30.7483321, "lon": -99.2310489 },
+    { "lat": 30.7480877, "lon": -99.2310600 },
+    { "lat": 30.7479428, "lon": -99.2309747 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "San Antonio Street",
+    "oneway": "yes",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903005,
+  "bounds": {
+    "minlat": 30.7489052,
+    "minlon": -99.2309073,
+    "maxlat": 30.7493811,
+    "maxlon": -99.2308047
+  },
+  "nodes": [
+    9467659648,
+    9467659629,
+    9467659628,
+    9467659626
+  ],
+  "geometry": [
+    { "lat": 30.7493811, "lon": -99.2308047 },
+    { "lat": 30.7493334, "lon": -99.2308398 },
+    { "lat": 30.7490476, "lon": -99.2308585 },
+    { "lat": 30.7489052, "lon": -99.2309073 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "North Live Oak Street",
+    "oneway": "yes",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903006,
+  "bounds": {
+    "minlat": 30.7488114,
+    "minlon": -99.2313410,
+    "maxlat": 30.7488188,
+    "maxlon": -99.2308305
+  },
+  "nodes": [
+    7123374833,
+    13639836987,
+    9467659627,
+    9467659631
+  ],
+  "geometry": [
+    { "lat": 30.7488188, "lon": -99.2313410 },
+    { "lat": 30.7488144, "lon": -99.2310352 },
+    { "lat": 30.7488130, "lon": -99.2309377 },
+    { "lat": 30.7488114, "lon": -99.2308305 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Austin Street",
+    "oneway": "yes",
+    "ref": "TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903007,
+  "bounds": {
+    "minlat": 30.7484960,
+    "minlon": -99.2310414,
+    "maxlat": 30.7488130,
+    "maxlon": -99.2309377
+  },
+  "nodes": [
+    9467659627,
+    9467659625,
+    13868288824,
+    7123374831
+  ],
+  "geometry": [
+    { "lat": 30.7488130, "lon": -99.2309377 },
+    { "lat": 30.7486661, "lon": -99.2309994 },
+    { "lat": 30.7486405, "lon": -99.2310057 },
+    { "lat": 30.7484960, "lon": -99.2310414 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "San Antonio Street",
+    "oneway": "yes",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903008,
+  "bounds": {
+    "minlat": 30.7488188,
+    "minlon": -99.2326516,
+    "maxlat": 30.7488298,
+    "maxlon": -99.2313410
+  },
+  "nodes": [
+    9467659633,
+    9467659623,
+    7123374833
+  ],
+  "geometry": [
+    { "lat": 30.7488298, "lon": -99.2326516 },
+    { "lat": 30.7488238, "lon": -99.2319413 },
+    { "lat": 30.7488188, "lon": -99.2313410 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Fort McKavitt Street",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "diagonal",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903009,
+  "bounds": {
+    "minlat": 30.7478067,
+    "minlon": -99.2321737,
+    "maxlat": 30.7478173,
+    "maxlon": -99.2309314
+  },
+  "nodes": [
+    9467659638,
+    13639836990,
+    13639836996,
+    13639836993,
+    13868288811,
+    9467659639
+  ],
+  "geometry": [
+    { "lat": 30.7478173, "lon": -99.2321737 },
+    { "lat": 30.7478140, "lon": -99.2317893 },
+    { "lat": 30.7478132, "lon": -99.2316983 },
+    { "lat": 30.7478095, "lon": -99.2312542 },
+    { "lat": 30.7478089, "lon": -99.2311805 },
+    { "lat": 30.7478067, "lon": -99.2309314 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "diagonal"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903010,
+  "bounds": {
+    "minlat": 30.7479528,
+    "minlon": -99.2329203,
+    "maxlat": 30.7479613,
+    "maxlon": -99.2321732
+  },
+  "nodes": [
+    152050882,
+    152045956
+  ],
+  "geometry": [
+    { "lat": 30.7479528, "lon": -99.2321732 },
+    { "lat": 30.7479613, "lon": -99.2329203 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes",
+    "parking:both": "lane",
+    "parking:both:orientation": "diagonal"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903011,
+  "bounds": {
+    "minlat": 30.7469657,
+    "minlon": -99.2331160,
+    "maxlat": 30.7488044,
+    "maxlon": -99.2330727
+  },
+  "nodes": [
+    9467659642,
+    9467659643,
+    152045952
+  ],
+  "geometry": [
+    { "lat": 30.7488044, "lon": -99.2330727 },
+    { "lat": 30.7479708, "lon": -99.2330977 },
+    { "lat": 30.7469657, "lon": -99.2331160 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes",
+    "parking:both": "lane",
+    "parking:both:orientation": "diagonal"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903012,
+  "bounds": {
+    "minlat": 30.7469657,
+    "minlon": -99.2331160,
+    "maxlat": 30.7478237,
+    "maxlon": -99.2329246
+  },
+  "nodes": [
+    152045952,
+    152045954,
+    9467659640
+  ],
+  "geometry": [
+    { "lat": 30.7469657, "lon": -99.2331160 },
+    { "lat": 30.7471844, "lon": -99.2329447 },
+    { "lat": 30.7478237, "lon": -99.2329246 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Moody",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903013,
+  "bounds": {
+    "minlat": 30.7479428,
+    "minlon": -99.2309747,
+    "maxlat": 30.7489026,
+    "maxlon": -99.2308015
+  },
+  "nodes": [
+    152053542,
+    1640197768,
+    13639836986,
+    9467659649,
+    9467659631,
+    151963776
+  ],
+  "geometry": [
+    { "lat": 30.7479428, "lon": -99.2309747 },
+    { "lat": 30.7481083, "lon": -99.2309185 },
+    { "lat": 30.7486911, "lon": -99.2308626 },
+    { "lat": 30.7487191, "lon": -99.2308599 },
+    { "lat": 30.7488114, "lon": -99.2308305 },
+    { "lat": 30.7489026, "lon": -99.2308015 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "San Antonio Street",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "diagonal",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903014,
+  "bounds": {
+    "minlat": 30.7489026,
+    "minlon": -99.2308047,
+    "maxlat": 30.7493811,
+    "maxlon": -99.2307834
+  },
+  "nodes": [
+    151963776,
+    9467659630,
+    9467659648
+  ],
+  "geometry": [
+    { "lat": 30.7489026, "lon": -99.2308015 },
+    { "lat": 30.7493415, "lon": -99.2307834 },
+    { "lat": 30.7493811, "lon": -99.2308047 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "North Live Oak Street",
+    "oneway": "yes",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1026903015,
+  "bounds": {
+    "minlat": 30.7488439,
+    "minlon": -99.2308015,
+    "maxlat": 30.7489026,
+    "maxlon": -99.2301750
+  },
+  "nodes": [
+    152055606,
+    9467659647,
+    13639836985,
+    151963776
+  ],
+  "geometry": [
+    { "lat": 30.7488439, "lon": -99.2301750 },
+    { "lat": 30.7488816, "lon": -99.2304240 },
+    { "lat": 30.7488971, "lon": -99.2307024 },
+    { "lat": 30.7489026, "lon": -99.2308015 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "primary",
+    "name": "Austin Street",
+    "oneway": "yes",
+    "ref": "TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "tiger:cfcc": "A31",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Austin",
+    "tiger:name_base_1": "State Highway 29",
+    "tiger:name_type": "St"
+  }
+},
+{
+  "type": "way",
+  "id": 1035237737,
+  "bounds": {
+    "minlat": 30.7488056,
+    "minlon": -99.2308305,
+    "maxlat": 30.7488439,
+    "maxlon": -99.2301750
+  },
+  "nodes": [
+    9467659631,
+    9467659632,
+    152055606
+  ],
+  "geometry": [
+    { "lat": 30.7488114, "lon": -99.2308305 },
+    { "lat": 30.7488056, "lon": -99.2304294 },
+    { "lat": 30.7488439, "lon": -99.2301750 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "primary",
+    "name": "Austin Street",
+    "oneway": "yes",
+    "ref": "TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "tiger:cfcc": "A31",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Austin",
+    "tiger:name_base_1": "State Highway 29",
+    "tiger:name_type": "St"
+  }
+},
+{
+  "type": "way",
+  "id": 1035237738,
+  "bounds": {
+    "minlat": 30.7488130,
+    "minlon": -99.2309377,
+    "maxlat": 30.7489052,
+    "maxlon": -99.2309073
+  },
+  "nodes": [
+    9467659626,
+    9467659627
+  ],
+  "geometry": [
+    { "lat": 30.7489052, "lon": -99.2309073 },
+    { "lat": 30.7488130, "lon": -99.2309377 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "North Live Oak Street",
+    "oneway": "yes",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1174441375,
+  "bounds": {
+    "minlat": 30.7493811,
+    "minlon": -99.2308047,
+    "maxlat": 30.7515922,
+    "maxlon": -99.2307249
+  },
+  "nodes": [
+    9467659648,
+    152045899,
+    152045904,
+    1641492848,
+    1641492849,
+    152045906
+  ],
+  "geometry": [
+    { "lat": 30.7493811, "lon": -99.2308047 },
+    { "lat": 30.7497736, "lon": -99.2307874 },
+    { "lat": 30.7505461, "lon": -99.2307823 },
+    { "lat": 30.7510971, "lon": -99.2307990 },
+    { "lat": 30.7513661, "lon": -99.2307686 },
+    { "lat": 30.7515922, "lon": -99.2307249 }
+  ],
+  "tags": {
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "North Live Oak Street",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1174441376,
+  "bounds": {
+    "minlat": 30.7515922,
+    "minlon": -99.2307249,
+    "maxlat": 30.7520138,
+    "maxlon": -99.2306271
+  },
+  "nodes": [
+    152045906,
+    152045910
+  ],
+  "geometry": [
+    { "lat": 30.7515922, "lon": -99.2307249 },
+    { "lat": 30.7520138, "lon": -99.2306271 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "North Live Oak Street",
+    "ref": "RM 386",
+    "source:hgv": "TxDOT’s Sign Guidelines and Applications Manual, Chapter 5, Section 6 Truck Routes https://onlinemanuals.txdot.gov/TxDOTOnlineManuals/TxDOTManuals/smk/truck_routes.htm",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1229995314,
+  "bounds": {
+    "minlat": 30.7482456,
+    "minlon": -99.2320715,
+    "maxlat": 30.7484161,
+    "maxlon": -99.2317941
+  },
+  "nodes": [
+    2652752998,
+    13639836961,
+    11406231525,
+    13639836959,
+    11406231526,
+    13639836957,
+    11406231527,
+    13639836963,
+    2652752998
+  ],
+  "geometry": [
+    { "lat": 30.7484161, "lon": -99.2320694 },
+    { "lat": 30.7484152, "lon": -99.2319418 },
+    { "lat": 30.7484135, "lon": -99.2317951 },
+    { "lat": 30.7483378, "lon": -99.2317941 },
+    { "lat": 30.7482456, "lon": -99.2317972 },
+    { "lat": 30.7482469, "lon": -99.2319355 },
+    { "lat": 30.7482482, "lon": -99.2320715 },
+    { "lat": 30.7483325, "lon": -99.2320704 },
+    { "lat": 30.7484161, "lon": -99.2320694 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:housenumber": "201",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Fort McKavitt Street",
+    "amenity": "courthouse",
+    "building": "government",
+    "building:levels": "3",
+    "name": "Mason County Courthouse",
+    "wikidata": "Q6783557",
+    "wikipedia": "en:Mason County Courthouse (Texas)"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891203,
+  "bounds": {
+    "minlat": 30.7468049,
+    "minlon": -99.2332276,
+    "maxlat": 30.7469657,
+    "maxlon": -99.2331160
+  },
+  "nodes": [
+    12577086178,
+    152045950,
+    152045952
+  ],
+  "geometry": [
+    { "lat": 30.7468049, "lon": -99.2332276 },
+    { "lat": 30.7468741, "lon": -99.2331855 },
+    { "lat": 30.7469657, "lon": -99.2331160 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Moody Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Moody",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891204,
+  "bounds": {
+    "minlat": 30.7466235,
+    "minlon": -99.2333374,
+    "maxlat": 30.7468049,
+    "maxlon": -99.2332276
+  },
+  "nodes": [
+    152045948,
+    12577086178
+  ],
+  "geometry": [
+    { "lat": 30.7466235, "lon": -99.2333374 },
+    { "lat": 30.7468049, "lon": -99.2332276 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "name": "Moody Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Moody",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891205,
+  "bounds": {
+    "minlat": 30.7468467,
+    "minlon": -99.2321737,
+    "maxlat": 30.7478173,
+    "maxlon": -99.2321734
+  },
+  "nodes": [
+    152050879,
+    9467659638
+  ],
+  "geometry": [
+    { "lat": 30.7468467, "lon": -99.2321734 },
+    { "lat": 30.7478173, "lon": -99.2321737 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Post Hill Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Post Hill",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891206,
+  "bounds": {
+    "minlat": 30.7467348,
+    "minlon": -99.2321734,
+    "maxlat": 30.7468467,
+    "maxlon": -99.2321693
+  },
+  "nodes": [
+    12577086179,
+    152050879
+  ],
+  "geometry": [
+    { "lat": 30.7467348, "lon": -99.2321693 },
+    { "lat": 30.7468467, "lon": -99.2321734 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "unclassified",
+    "layer": "1",
+    "name": "Post Hill Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Post Hill",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891207,
+  "bounds": {
+    "minlat": 30.7472213,
+    "minlon": -99.2306598,
+    "maxlat": 30.7474599,
+    "maxlon": -99.2306563
+  },
+  "nodes": [
+    12577086182,
+    13868288812,
+    13639836992,
+    152046364
+  ],
+  "geometry": [
+    { "lat": 30.7472213, "lon": -99.2306598 },
+    { "lat": 30.7472613, "lon": -99.2306592 },
+    { "lat": 30.7473013, "lon": -99.2306586 },
+    { "lat": 30.7474599, "lon": -99.2306563 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "South Liveoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Liveoak",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891208,
+  "bounds": {
+    "minlat": 30.7470939,
+    "minlon": -99.2306617,
+    "maxlat": 30.7472213,
+    "maxlon": -99.2306598
+  },
+  "nodes": [
+    12577086183,
+    12577086182
+  ],
+  "geometry": [
+    { "lat": 30.7470939, "lon": -99.2306617 },
+    { "lat": 30.7472213, "lon": -99.2306598 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "name": "South Liveoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Liveoak",
+    "tiger:name_direction_prefix": "S",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891209,
+  "bounds": {
+    "minlat": 30.7472159,
+    "minlon": -99.2309747,
+    "maxlat": 30.7479428,
+    "maxlon": -99.2303321
+  },
+  "nodes": [
+    12577086184,
+    12577086181,
+    152053539,
+    152046364,
+    1640197765,
+    9467659639,
+    152053542
+  ],
+  "geometry": [
+    { "lat": 30.7472159, "lon": -99.2303321 },
+    { "lat": 30.7472596, "lon": -99.2304093 },
+    { "lat": 30.7473254, "lon": -99.2304988 },
+    { "lat": 30.7474599, "lon": -99.2306563 },
+    { "lat": 30.7476290, "lon": -99.2308016 },
+    { "lat": 30.7478067, "lon": -99.2309314 },
+    { "lat": 30.7479428, "lon": -99.2309747 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "San Antonio Street",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891210,
+  "bounds": {
+    "minlat": 30.7470271,
+    "minlon": -99.2303321,
+    "maxlat": 30.7472159,
+    "maxlon": -99.2299869
+  },
+  "nodes": [
+    2652780031,
+    12577086184
+  ],
+  "geometry": [
+    { "lat": 30.7470271, "lon": -99.2299869 },
+    { "lat": 30.7472159, "lon": -99.2303321 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "San Antonio Street",
+    "ref": "US 87",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891211,
+  "bounds": {
+    "minlat": 30.7471240,
+    "minlon": -99.2291525,
+    "maxlat": 30.7486760,
+    "maxlon": -99.2290919
+  },
+  "nodes": [
+    12577086186,
+    13639836989,
+    152054333
+  ],
+  "geometry": [
+    { "lat": 30.7471240, "lon": -99.2291525 },
+    { "lat": 30.7485552, "lon": -99.2290966 },
+    { "lat": 30.7486760, "lon": -99.2290919 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Postoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Postoak",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358891212,
+  "bounds": {
+    "minlat": 30.7470012,
+    "minlon": -99.2291565,
+    "maxlat": 30.7471240,
+    "maxlon": -99.2291525
+  },
+  "nodes": [
+    12577086187,
+    12577086186
+  ],
+  "geometry": [
+    { "lat": 30.7470012, "lon": -99.2291565 },
+    { "lat": 30.7471240, "lon": -99.2291525 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "residential",
+    "layer": "1",
+    "name": "Postoak Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Postoak",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1388865936,
+  "bounds": {
+    "minlat": 30.7480262,
+    "minlon": -99.2324094,
+    "maxlat": 30.7481504,
+    "maxlon": -99.2322412
+  },
+  "nodes": [
+    12856337107,
+    12856337106,
+    12856337105,
+    12856337104,
+    12856337107
+  ],
+  "geometry": [
+    { "lat": 30.7480282, "lon": -99.2324094 },
+    { "lat": 30.7480262, "lon": -99.2322431 },
+    { "lat": 30.7481484, "lon": -99.2322412 },
+    { "lat": 30.7481504, "lon": -99.2324074 },
+    { "lat": 30.7480282, "lon": -99.2324094 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "210",
+    "addr:postcode": "76856",
+    "addr:street": "Westmoreland Street",
+    "amenity": "police",
+    "building": "public",
+    "building:colour": "#e6ab83",
+    "building:levels": "2",
+    "building:material": "brick",
+    "name": "Mason County Sheriff's Office",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1 325 347 5252",
+    "roof:colour": "#b6916f",
+    "roof:levels": "1",
+    "roof:material": "metal",
+    "roof:shape": "gabled",
+    "source": "microsoft/BuildingFootprints;local_knowledge",
+    "website": "https://www.co.mason.tx.us/page/mason.Sheriff"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874561,
+  "bounds": {
+    "minlat": 30.7470603,
+    "minlon": -99.2320932,
+    "maxlat": 30.7472481,
+    "maxlon": -99.2319765
+  },
+  "nodes": [
+    12856412309,
+    12856412308,
+    12856412307,
+    12856412306,
+    12856412305,
+    12856412304,
+    12856412309
+  ],
+  "geometry": [
+    { "lat": 30.7470603, "lon": -99.2319788 },
+    { "lat": 30.7472470, "lon": -99.2319765 },
+    { "lat": 30.7472481, "lon": -99.2320918 },
+    { "lat": 30.7471374, "lon": -99.2320932 },
+    { "lat": 30.7471374, "lon": -99.2320851 },
+    { "lat": 30.7470613, "lon": -99.2320861 },
+    { "lat": 30.7470603, "lon": -99.2319788 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874562,
+  "bounds": {
+    "minlat": 30.7474516,
+    "minlon": -99.2319753,
+    "maxlat": 30.7476653,
+    "maxlon": -99.2318467
+  },
+  "nodes": [
+    12856412315,
+    12856412314,
+    12856412313,
+    12856412312,
+    12856412311,
+    12856412310,
+    12856412315
+  ],
+  "geometry": [
+    { "lat": 30.7476653, "lon": -99.2318493 },
+    { "lat": 30.7476636, "lon": -99.2319753 },
+    { "lat": 30.7474516, "lon": -99.2319715 },
+    { "lat": 30.7474522, "lon": -99.2319232 },
+    { "lat": 30.7475191, "lon": -99.2319244 },
+    { "lat": 30.7475201, "lon": -99.2318467 },
+    { "lat": 30.7476653, "lon": -99.2318493 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "117",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Westmoreland Street",
+    "building": "yes",
+    "building:levels": "2",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874563,
+  "bounds": {
+    "minlat": 30.7467515,
+    "minlon": -99.2327023,
+    "maxlat": 30.7468959,
+    "maxlon": -99.2324427
+  },
+  "nodes": [
+    12856412319,
+    12856412318,
+    12856412317,
+    12856412316,
+    12856412319
+  ],
+  "geometry": [
+    { "lat": 30.7467806, "lon": -99.2324427 },
+    { "lat": 30.7468959, "lon": -99.2324616 },
+    { "lat": 30.7468668, "lon": -99.2327023 },
+    { "lat": 30.7467515, "lon": -99.2326834 },
+    { "lat": 30.7467806, "lon": -99.2324427 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874564,
+  "bounds": {
+    "minlat": 30.7473807,
+    "minlon": -99.2324026,
+    "maxlat": 30.7474681,
+    "maxlon": -99.2322482
+  },
+  "nodes": [
+    12856412323,
+    12856412322,
+    12856412321,
+    12856412320,
+    12856412323
+  ],
+  "geometry": [
+    { "lat": 30.7473807, "lon": -99.2324011 },
+    { "lat": 30.7473828, "lon": -99.2322482 },
+    { "lat": 30.7474681, "lon": -99.2322498 },
+    { "lat": 30.7474660, "lon": -99.2324026 },
+    { "lat": 30.7473807, "lon": -99.2324011 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874565,
+  "bounds": {
+    "minlat": 30.7471545,
+    "minlon": -99.2324099,
+    "maxlat": 30.7473567,
+    "maxlon": -99.2323124
+  },
+  "nodes": [
+    12856412327,
+    12856412326,
+    12856412325,
+    12856412324,
+    12856412327
+  ],
+  "geometry": [
+    { "lat": 30.7471545, "lon": -99.2324049 },
+    { "lat": 30.7471562, "lon": -99.2323124 },
+    { "lat": 30.7473567, "lon": -99.2323173 },
+    { "lat": 30.7473550, "lon": -99.2324099 },
+    { "lat": 30.7471545, "lon": -99.2324049 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "208",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Post Hill Street",
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874566,
+  "bounds": {
+    "minlat": 30.7471600,
+    "minlon": -99.2326879,
+    "maxlat": 30.7473329,
+    "maxlon": -99.2325237
+  },
+  "nodes": [
+    12856412331,
+    12856412330,
+    12856412329,
+    12856412328,
+    12856412331
+  ],
+  "geometry": [
+    { "lat": 30.7473305, "lon": -99.2325237 },
+    { "lat": 30.7473329, "lon": -99.2326846 },
+    { "lat": 30.7471623, "lon": -99.2326879 },
+    { "lat": 30.7471600, "lon": -99.2325271 },
+    { "lat": 30.7473305, "lon": -99.2325237 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "211",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Moody Street",
+    "amenity": "pharmacy",
+    "building": "yes",
+    "email": "scriptshoppemason@gmail.com",
+    "fax": "+1 325 347 5228",
+    "healthcare": "pharmacy",
+    "name": "Script Shoppe",
+    "opening_hours": "Mo-Fr 08:30-17:30",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1 325 347 6248",
+    "source": "microsoft/BuildingFootprints",
+    "website": "https://www.scriptshopperx.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874567,
+  "bounds": {
+    "minlat": 30.7473686,
+    "minlon": -99.2321214,
+    "maxlat": 30.7474185,
+    "maxlon": -99.2320685
+  },
+  "nodes": [
+    12856412335,
+    12856412334,
+    12856412333,
+    12856412332,
+    12856412335
+  ],
+  "geometry": [
+    { "lat": 30.7474185, "lon": -99.2320705 },
+    { "lat": 30.7474170, "lon": -99.2321214 },
+    { "lat": 30.7473686, "lon": -99.2321194 },
+    { "lat": 30.7473702, "lon": -99.2320685 },
+    { "lat": 30.7474185, "lon": -99.2320705 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874568,
+  "bounds": {
+    "minlat": 30.7474425,
+    "minlon": -99.2321188,
+    "maxlat": 30.7475662,
+    "maxlon": -99.2320144
+  },
+  "nodes": [
+    12856412339,
+    12856412338,
+    12856412337,
+    12856412336,
+    12856412339
+  ],
+  "geometry": [
+    { "lat": 30.7475662, "lon": -99.2320169 },
+    { "lat": 30.7475646, "lon": -99.2321188 },
+    { "lat": 30.7474425, "lon": -99.2321163 },
+    { "lat": 30.7474441, "lon": -99.2320144 },
+    { "lat": 30.7475662, "lon": -99.2320169 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "125",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Westmoreland Street",
+    "amenity": "prison",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Mason County Jail",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874569,
+  "bounds": {
+    "minlat": 30.7469427,
+    "minlon": -99.2325335,
+    "maxlat": 30.7470129,
+    "maxlon": -99.2324161
+  },
+  "nodes": [
+    12856412343,
+    12856412342,
+    12856412341,
+    12856412340,
+    12856412343
+  ],
+  "geometry": [
+    { "lat": 30.7469990, "lon": -99.2324161 },
+    { "lat": 30.7470129, "lon": -99.2325236 },
+    { "lat": 30.7469565, "lon": -99.2325335 },
+    { "lat": 30.7469427, "lon": -99.2324259 },
+    { "lat": 30.7469990, "lon": -99.2324161 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874570,
+  "bounds": {
+    "minlat": 30.7474716,
+    "minlon": -99.2324102,
+    "maxlat": 30.7477094,
+    "maxlon": -99.2322237
+  },
+  "nodes": [
+    12856412349,
+    12856412348,
+    12856412347,
+    12856412346,
+    12856412345,
+    12856412344,
+    12856412349
+  ],
+  "geometry": [
+    { "lat": 30.7474720, "lon": -99.2324102 },
+    { "lat": 30.7474716, "lon": -99.2323124 },
+    { "lat": 30.7475154, "lon": -99.2323121 },
+    { "lat": 30.7475150, "lon": -99.2322249 },
+    { "lat": 30.7477086, "lon": -99.2322237 },
+    { "lat": 30.7477094, "lon": -99.2324088 },
+    { "lat": 30.7474720, "lon": -99.2324102 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874571,
+  "bounds": {
+    "minlat": 30.7475316,
+    "minlon": -99.2326036,
+    "maxlat": 30.7476443,
+    "maxlon": -99.2324263
+  },
+  "nodes": [
+    12856412355,
+    12856412354,
+    12856412353,
+    12856412352,
+    12856412351,
+    12856412350,
+    12856412355
+  ],
+  "geometry": [
+    { "lat": 30.7475316, "lon": -99.2325017 },
+    { "lat": 30.7475800, "lon": -99.2325004 },
+    { "lat": 30.7475786, "lon": -99.2324280 },
+    { "lat": 30.7476408, "lon": -99.2324263 },
+    { "lat": 30.7476443, "lon": -99.2326006 },
+    { "lat": 30.7475337, "lon": -99.2326036 },
+    { "lat": 30.7475316, "lon": -99.2325017 }
+  ],
+  "tags": {
+    "addr:city": "Mason",
+    "addr:country": "US",
+    "addr:housenumber": "215",
+    "addr:postcode": "76856",
+    "addr:state": "TX",
+    "addr:street": "Westmoreland Street",
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Cadence Bank",
+    "brand:wikidata": "Q4854138",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Cadence Bank",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+1 325 347 5347",
+    "source": "microsoft/BuildingFootprints",
+    "website": "https://cadencebank.com/find-a-location/cadence-mason-branch",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1388874572,
+  "bounds": {
+    "minlat": 30.7483438,
+    "minlon": -99.2316945,
+    "maxlat": 30.7483980,
+    "maxlon": -99.2316147
+  },
+  "nodes": [
+    12856412359,
+    12856412358,
+    12856412357,
+    12856412356,
+    12856412359
+  ],
+  "geometry": [
+    { "lat": 30.7483461, "lon": -99.2316945 },
+    { "lat": 30.7483438, "lon": -99.2316168 },
+    { "lat": 30.7483957, "lon": -99.2316147 },
+    { "lat": 30.7483980, "lon": -99.2316924 },
+    { "lat": 30.7483461, "lon": -99.2316945 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "yes",
+    "building:levels": "1",
+    "drinking_water": "yes",
+    "fee": "no",
+    "female": "yes",
+    "male": "yes",
+    "source": "microsoft/BuildingFootprints",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833685,
+  "bounds": {
+    "minlat": 30.7479509,
+    "minlon": -99.2319431,
+    "maxlat": 30.7482469,
+    "maxlon": -99.2319355
+  },
+  "nodes": [
+    13639836957,
+    13639836967,
+    13639836958
+  ],
+  "geometry": [
+    { "lat": 30.7482469, "lon": -99.2319355 },
+    { "lat": 30.7480218, "lon": -99.2319407 },
+    { "lat": 30.7479509, "lon": -99.2319431 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833686,
+  "bounds": {
+    "minlat": 30.7483322,
+    "minlon": -99.2317941,
+    "maxlat": 30.7483378,
+    "maxlon": -99.2311789
+  },
+  "nodes": [
+    13639836959,
+    13639836960
+  ],
+  "geometry": [
+    { "lat": 30.7483378, "lon": -99.2317941 },
+    { "lat": 30.7483322, "lon": -99.2311789 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833687,
+  "bounds": {
+    "minlat": 30.7484152,
+    "minlon": -99.2319418,
+    "maxlat": 30.7486860,
+    "maxlon": -99.2319391
+  },
+  "nodes": [
+    13639836961,
+    13639836962
+  ],
+  "geometry": [
+    { "lat": 30.7484152, "lon": -99.2319418 },
+    { "lat": 30.7486860, "lon": -99.2319391 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833688,
+  "bounds": {
+    "minlat": 30.7483325,
+    "minlon": -99.2329110,
+    "maxlat": 30.7483438,
+    "maxlon": -99.2320704
+  },
+  "nodes": [
+    13639836963,
+    13639836964,
+    13639836965
+  ],
+  "geometry": [
+    { "lat": 30.7483325, "lon": -99.2320704 },
+    { "lat": 30.7483421, "lon": -99.2327790 },
+    { "lat": 30.7483438, "lon": -99.2329110 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833689,
+  "bounds": {
+    "minlat": 30.7486860,
+    "minlon": -99.2319413,
+    "maxlat": 30.7488238,
+    "maxlon": -99.2319391
+  },
+  "nodes": [
+    13639836962,
+    9467659623
+  ],
+  "geometry": [
+    { "lat": 30.7486860, "lon": -99.2319391 },
+    { "lat": 30.7488238, "lon": -99.2319413 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833690,
+  "bounds": {
+    "minlat": 30.7483321,
+    "minlon": -99.2311789,
+    "maxlat": 30.7483322,
+    "maxlon": -99.2310489
+  },
+  "nodes": [
+    13639836960,
+    13639836966
+  ],
+  "geometry": [
+    { "lat": 30.7483322, "lon": -99.2311789 },
+    { "lat": 30.7483321, "lon": -99.2310489 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833691,
+  "bounds": {
+    "minlat": 30.7488642,
+    "minlon": -99.2336340,
+    "maxlat": 30.7493839,
+    "maxlon": -99.2328984
+  },
+  "nodes": [
+    151963784,
+    9467659637,
+    1640197773,
+    9467659636,
+    9467659635,
+    9467659634
+  ],
+  "geometry": [
+    { "lat": 30.7493839, "lon": -99.2336340 },
+    { "lat": 30.7492631, "lon": -99.2335126 },
+    { "lat": 30.7490087, "lon": -99.2331737 },
+    { "lat": 30.7489519, "lon": -99.2330968 },
+    { "lat": 30.7488902, "lon": -99.2329820 },
+    { "lat": 30.7488642, "lon": -99.2328984 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Fort McKavitt Street",
+    "oneway": "yes",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833692,
+  "bounds": {
+    "minlat": 30.7489717,
+    "minlon": -99.2336340,
+    "maxlat": 30.7493839,
+    "maxlon": -99.2328958
+  },
+  "nodes": [
+    151963782,
+    9467659641,
+    577203466,
+    9467659645,
+    151963784
+  ],
+  "geometry": [
+    { "lat": 30.7489717, "lon": -99.2328958 },
+    { "lat": 30.7490291, "lon": -99.2330271 },
+    { "lat": 30.7491015, "lon": -99.2331321 },
+    { "lat": 30.7493173, "lon": -99.2334616 },
+    { "lat": 30.7493839, "lon": -99.2336340 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Fort McKavitt Street",
+    "oneway": "yes",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833693,
+  "bounds": {
+    "minlat": 30.7479613,
+    "minlon": -99.2330977,
+    "maxlat": 30.7479708,
+    "maxlon": -99.2329203
+  },
+  "nodes": [
+    152045956,
+    9467659643
+  ],
+  "geometry": [
+    { "lat": 30.7479613, "lon": -99.2329203 },
+    { "lat": 30.7479708, "lon": -99.2330977 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Westmoreland",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833694,
+  "bounds": {
+    "minlat": 30.7479613,
+    "minlon": -99.2329203,
+    "maxlat": 30.7488642,
+    "maxlon": -99.2328984
+  },
+  "nodes": [
+    152045956,
+    13639836965,
+    13639836988,
+    9467659634
+  ],
+  "geometry": [
+    { "lat": 30.7479613, "lon": -99.2329203 },
+    { "lat": 30.7483438, "lon": -99.2329110 },
+    { "lat": 30.7487127, "lon": -99.2329021 },
+    { "lat": 30.7488642, "lon": -99.2328984 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes",
+    "parking:left": "lane",
+    "parking:left:orientation": "diagonal",
+    "parking:right": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833695,
+  "bounds": {
+    "minlat": 30.7488298,
+    "minlon": -99.2328984,
+    "maxlat": 30.7488642,
+    "maxlon": -99.2326516
+  },
+  "nodes": [
+    9467659634,
+    9467659633
+  ],
+  "geometry": [
+    { "lat": 30.7488642, "lon": -99.2328984 },
+    { "lat": 30.7488298, "lon": -99.2326516 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "hgv:national_network": "yes",
+    "highway": "trunk",
+    "name": "Fort McKavitt Street",
+    "oneway": "yes",
+    "ref": "US 87;TX 29",
+    "source:hgv:national_network": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-658;https://hepgis-usdot.hub.arcgis.com/apps/usdot::national-network-conventional-combination-trucks-map",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833696,
+  "bounds": {
+    "minlat": 30.7488642,
+    "minlon": -99.2328984,
+    "maxlat": 30.7489717,
+    "maxlon": -99.2328958
+  },
+  "nodes": [
+    9467659634,
+    151963782
+  ],
+  "geometry": [
+    { "lat": 30.7488642, "lon": -99.2328984 },
+    { "lat": 30.7489717, "lon": -99.2328958 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833697,
+  "bounds": {
+    "minlat": 30.7479428,
+    "minlon": -99.2319431,
+    "maxlat": 30.7479509,
+    "maxlon": -99.2309747
+  },
+  "nodes": [
+    152053542,
+    13639836958
+  ],
+  "geometry": [
+    { "lat": 30.7479428, "lon": -99.2309747 },
+    { "lat": 30.7479509, "lon": -99.2319431 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes",
+    "parking:both": "lane",
+    "parking:both:orientation": "diagonal"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833698,
+  "bounds": {
+    "minlat": 30.7479509,
+    "minlon": -99.2321732,
+    "maxlat": 30.7479528,
+    "maxlon": -99.2319431
+  },
+  "nodes": [
+    13639836958,
+    152050882
+  ],
+  "geometry": [
+    { "lat": 30.7479509, "lon": -99.2319431 },
+    { "lat": 30.7479528, "lon": -99.2321732 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833699,
+  "bounds": {
+    "minlat": 30.7488044,
+    "minlon": -99.2330727,
+    "maxlat": 30.7489717,
+    "maxlon": -99.2328958
+  },
+  "nodes": [
+    151963782,
+    9467659635,
+    9467659642
+  ],
+  "geometry": [
+    { "lat": 30.7489717, "lon": -99.2328958 },
+    { "lat": 30.7488902, "lon": -99.2329820 },
+    { "lat": 30.7488044, "lon": -99.2330727 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833700,
+  "bounds": {
+    "minlat": 30.7478173,
+    "minlon": -99.2329246,
+    "maxlat": 30.7478237,
+    "maxlon": -99.2321737
+  },
+  "nodes": [
+    9467659640,
+    9467659638
+  ],
+  "geometry": [
+    { "lat": 30.7478237, "lon": -99.2329246 },
+    { "lat": 30.7478173, "lon": -99.2321737 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes",
+    "parking:both": "lane",
+    "parking:both:orientation": "diagonal"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833701,
+  "bounds": {
+    "minlat": 30.7478173,
+    "minlon": -99.2321737,
+    "maxlat": 30.7479528,
+    "maxlon": -99.2321732
+  },
+  "nodes": [
+    9467659638,
+    152050882
+  ],
+  "geometry": [
+    { "lat": 30.7478173, "lon": -99.2321737 },
+    { "lat": 30.7479528, "lon": -99.2321732 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Post Hill Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Post Hill",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833702,
+  "bounds": {
+    "minlat": 30.7478237,
+    "minlon": -99.2329246,
+    "maxlat": 30.7479613,
+    "maxlon": -99.2329203
+  },
+  "nodes": [
+    9467659640,
+    152045956
+  ],
+  "geometry": [
+    { "lat": 30.7478237, "lon": -99.2329246 },
+    { "lat": 30.7479613, "lon": -99.2329203 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Moody Street",
+    "oneway": "yes",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Moody",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1487833703,
+  "bounds": {
+    "minlat": 30.7478237,
+    "minlon": -99.2330977,
+    "maxlat": 30.7479708,
+    "maxlon": -99.2329246
+  },
+  "nodes": [
+    9467659643,
+    9467659640
+  ],
+  "geometry": [
+    { "lat": 30.7479708, "lon": -99.2330977 },
+    { "lat": 30.7478237, "lon": -99.2329246 }
+  ],
+  "tags": {
+    "highway": "unclassified",
+    "name": "Westmoreland Street",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 15346884,
+  "bounds": {
+    "minlat": 30.7471654,
+    "minlon": -99.2249644,
+    "maxlat": 30.7479368,
+    "maxlon": -99.2249535
+  },
+  "nodes": [
+    152041366,
+    6059292623,
+    152041368
+  ],
+  "geometry": [
+    { "lat": 30.7479368, "lon": -99.2249535 },
+    { "lat": 30.7472062, "lon": -99.2249638 },
+    { "lat": 30.7471654, "lon": -99.2249644 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Willow Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Willow",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 15347963,
+  "bounds": {
+    "minlat": 30.7519282,
+    "minlon": -99.2279500,
+    "maxlat": 30.7519835,
+    "maxlon": -99.2267054
+  },
+  "nodes": [
+    152041984,
+    152050554
+  ],
+  "geometry": [
+    { "lat": 30.7519835, "lon": -99.2279500 },
+    { "lat": 30.7519282, "lon": -99.2267054 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Robinson",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Robinson",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186203507",
+    "tiger:upload_uuid": "bulk_upload.pl-7c2c3222-6850-49d7-a4ca-e3394bcbfdd3",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15348491,
+  "bounds": {
+    "minlat": 30.7475905,
+    "minlon": -99.2270075,
+    "maxlat": 30.7480406,
+    "maxlon": -99.2258310
+  },
+  "nodes": [
+    152054906,
+    152054908,
+    152054910,
+    152054913,
+    152054916,
+    152054918
+  ],
+  "geometry": [
+    { "lat": 30.7479693, "lon": -99.2258310 },
+    { "lat": 30.7476435, "lon": -99.2258770 },
+    { "lat": 30.7475905, "lon": -99.2259842 },
+    { "lat": 30.7477226, "lon": -99.2269515 },
+    { "lat": 30.7477738, "lon": -99.2270075 },
+    { "lat": 30.7480406, "lon": -99.2269948 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Fuchsia Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Fuschsia",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no",
+    "tiger:zip_left": "76856"
+  }
+},
+{
+  "type": "way",
+  "id": 15347710,
+  "bounds": {
+    "minlat": 30.7534292,
+    "minlon": -99.2364294,
+    "maxlat": 30.7556564,
+    "maxlon": -99.2352215
+  },
+  "nodes": [
+    152043728,
+    152048393,
+    2652752931,
+    2652752933,
+    152048395,
+    152048397
+  ],
+  "geometry": [
+    { "lat": 30.7534292, "lon": -99.2364294 },
+    { "lat": 30.7534672, "lon": -99.2358325 },
+    { "lat": 30.7542175, "lon": -99.2355225 },
+    { "lat": 30.7545746, "lon": -99.2353893 },
+    { "lat": 30.7550368, "lon": -99.2352919 },
+    { "lat": 30.7556564, "lon": -99.2352215 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Millard Street",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Millard",
+    "tiger:name_type": "St",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1153602442,
+  "bounds": {
+    "minlat": 30.7529450,
+    "minlon": -99.2309747,
+    "maxlat": 30.7532887,
+    "maxlon": -99.2304564
+  },
+  "nodes": [
+    152045890,
+    152045914
+  ],
+  "geometry": [
+    { "lat": 30.7529450, "lon": -99.2309747 },
+    { "lat": 30.7532887, "lon": -99.2304564 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Broad Street",
+    "tiger:county": "Mason, TX"
+  }
+},
+{
+  "type": "way",
+  "id": 15347958,
+  "bounds": {
+    "minlat": 30.7539193,
+    "minlon": -99.2311005,
+    "maxlat": 30.7541697,
+    "maxlon": -99.2266016
+  },
+  "nodes": [
+    152050534,
+    152041986,
+    152042071,
+    152045917,
+    152045892
+  ],
+  "geometry": [
+    { "lat": 30.7539193, "lon": -99.2266016 },
+    { "lat": 30.7539855, "lon": -99.2277903 },
+    { "lat": 30.7540583, "lon": -99.2290987 },
+    { "lat": 30.7541309, "lon": -99.2304045 },
+    { "lat": 30.7541697, "lon": -99.2311005 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Mesquite",
+    "tiger:cfcc": "A41",
+    "tiger:county": "Mason, TX",
+    "tiger:name_base": "Mesquite",
+    "tiger:reviewed": "no",
+    "tiger:separated": "no",
+    "tiger:source": "tiger_import_dch_v0.6_20070830",
+    "tiger:tlid": "186197161:186197163:186197165:186197159",
+    "tiger:upload_uuid": "bulk_upload.pl-7c2c3222-6850-49d7-a4ca-e3394bcbfdd3",
+    "tiger:zip_left": "76856",
+    "tiger:zip_right": "76856"
+  }
+},
+{
+  "type": "node",
+  "id": 151600813,
+  "lat": 30.7571215,
+  "lon": -99.2500557,
+  "tags": {
+    "ele": "490",
+    "gnis:feature_id": "1380037",
+    "name": "Koocksville",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 151374268,
+  "lat": 30.7484761,
+  "lon": -99.2319324,
+  "tags": {
+    "capital": "6",
+    "ele": "469",
+    "gnis:feature_id": "1362252",
+    "name": "Mason",
+    "place": "town",
+    "population": "2228",
+    "wikidata": "Q982490",
+    "wikipedia": "en:Mason, Texas"
+  }
+},
+{
+  "type": "area",
+  "id": 3600148838,
+  "tags": {
+    "ISO3166-1": "US",
+    "ISO3166-1:alpha2": "US",
+    "ISO3166-1:alpha3": "USA",
+    "ISO3166-1:numeric": "840",
+    "abbr_name:en": "U.S.A",
+    "admin_level": "2",
+    "alt_name:be": "Злучаныя Штаты;Штаты",
+    "alt_name:br": "Stadoù-Unanet",
+    "alt_name:en": "America",
+    "alt_name:es": "Estados Unidos",
+    "alt_name:es": "Estados Unidos;EUA",
+    "alt_name:fr": "États-Unis",
+    "alt_name:hu": "Amerika",
+    "alt_name:ja": "米国",
+    "alt_name:ja-Hira": "べいこく",
+    "alt_name:ja-Latn": "Beikoku",
+    "alt_name:ko": "아메리카",
+    "alt_name:pdc": "Yuneided Schtaets vun Amerika",
+    "alt_name:vi": "Hoa Kì;Mĩ;Hợp chúng quốc Hoa Kì",
+    "alt_official_name:en": "The United States of America",
+    "alt_short_name:en": "US",
+    "alt_short_name:en": "US;USA",
+    "alt_short_name:es": "EUA",
+    "alt_short_name:pl": "St. Zj.",
+    "border_type": "national",
+    "boundary": "administrative",
+    "default_language": "en",
+    "driving_side": "right",
+    "flag": "File:Flag of the United States (DDD-F-416E specifications).svg",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg",
+    "flag:wikidata": "Q42537",
+    "int_name": "United States of America",
+    "int_name:ko": "아메리카합중국",
+    "name": "United States",
+    "name": "United States of America",
+    "name:ab": "Америка Еиду Аштатқәа",
+    "name:ace": "Amirika Carékat",
+    "name:af": "Verenigde State van Amerika",
+    "name:als": "Vereinigte Schtaate vo Amerika",
+    "name:am": "የተባበሩት የአሜሪካ ግዛቶች",
+    "name:an": "Estatos Unitos d'America",
+    "name:anc": "Ἡνωμέναι Πολιτείαι τῆς Νεοικουμένης",
+    "name:ang": "Geānlǣtan Rīcu American",
+    "name:ar": "الولايات المتّحدة الأمريكيّة",
+    "name:arc": "ܐܘܚܕܢܐ ܡܚܝܕܐ",
+    "name:arz": "امريكا",
+    "name:as": "মাৰ্কিন যুক্তৰাষ্ট্ৰ",
+    "name:ast": "Estaos Xuníos d'América",
+    "name:av": "Америкалъул Цолъарал Штатал",
+    "name:ay": "Istadus Unidus",
+    "name:az": "Amerika Birləşmiş Ştatları",
+    "name:az-Arab": "آمریکا بیرلشمیش ایالتلری",
+    "name:azb": "آمریکا بیرلشمیش ایالتلری",
+    "name:ba": "Америка Ҡушма Штаттары",
+    "name:bar": "Vaeinigtn Staatn vo Amerika",
+    "name:bat-smg": "JAV",
+    "name:bcl": "Estados Unidos",
+    "name:be": "Злучаныя Штаты Амерыкі",
+    "name:be-tarask": "Злучаныя Штаты Амэрыкі",
+    "name:bg": "Съединени американски щати",
+    "name:bi": "Yunaeted Stet blong Amerika",
+    "name:bm": "Amerika ka Kelenyalen Jamanaw",
+    "name:bn": "মার্কিন যুক্তরাষ্ট্র",
+    "name:bo": "ཨ་མེ་རི་ཁ་རྒྱལ་ཕྲན་མཉམ་འབྲེལ་རྒྱལ་ཁབ།",
+    "name:bpy": "তিলপারাষ্ট্র",
+    "name:br": "Stadoù-Unanet Amerika",
+    "name:bs": "Sjedinjene Američke Države",
+    "name:bxr": "Американ Нэгэдэһэн Улас",
+    "name:ca": "Estats Units d'Amèrica",
+    "name:cbk-zam": "Estados Unidos de America",
+    "name:cdo": "Mī-lé-giĕng Hăk-cé̤ṳng-guók",
+    "name:ce": "Iамерка пачхьалк",
+    "name:ceb": "Estados Unidos sa Amerika",
+    "name:chr": "ᏌᏊ ᎢᏳᎾᎵᏍᏔᏅ ᏍᎦᏚᎩ",
+    "name:chy": "United States",
+    "name:ckb": "ویلایەتە یەکگرتووەکانی ئەمریکا",
+    "name:cnr": "Śedinjene Američke Države",
+    "name:cnr-Cyrl": "С́едињене Америчке Државе",
+    "name:co": "Stati Uniti d'America",
+    "name:crh": "Amerika Qoşma Ştatları",
+    "name:cs": "Spojené státy americké",
+    "name:csb": "Zjednóné Kraje Americzi",
+    "name:cu": "Амєрика́ньскꙑ Ѥдьнѥнꙑ́ Дрьжа́вꙑ",
+    "name:cv": "Америкăри Пĕрлешӳллĕ Штатсем",
+    "name:cy": "Unol Daleithiau America",
+    "name:cy": "Yr Unol Daleithiau",
+    "name:da": "Amerikas Forenede Stater",
+    "name:dak": "Isaƞṭaƞka Ṭamaḳoc̣e",
+    "name:de": "Vereinigte Staaten von Amerika",
+    "name:din": "Amatnhom Pawut",
+    "name:diq": "Dewletê Amerikayê Yewbiyayey",
+    "name:dsb": "Zjadnośone staty Ameriki",
+    "name:dv": "އެމެރިކާ",
+    "name:dz": "ཡུ་ནའིཊེཊ་སི་ཊེས",
+    "name:ee": "United States",
+    "name:el": "Ηνωμένες Πολιτείες της Αμερικής",
+    "name:eml": "Stat Unî",
+    "name:en": "United States",
+    "name:eo": "Usono",
+    "name:es": "Estados Unidos de América",
+    "name:et": "Ameerika Ühendriigid",
+    "name:eu": "Ameriketako Estatu Batuak",
+    "name:ext": "Estaus Uñíus d'América",
+    "name:fa": "ایالات متحده آمریکا",
+    "name:ff": "Dowlaaji Dentuɗi",
+    "name:fi": "Amerikan yhdysvallat",
+    "name:fo": "Sambandsríkið Amerika",
+    "name:fr": "États-Unis d'Amérique",
+    "name:frp": "Ètats-Unis d’Amèrica",
+    "name:frr": "Feriind Stoote foon Ameerika",
+    "name:fur": "Stâts Unîts di Americhe",
+    "name:fy": "Feriene Steaten fan Amearika",
+    "name:ga": "Stáit Aontaithe Mheiriceá",
+    "name:gag": "Amerika Birleşik Devletläri",
+    "name:gan": "美國",
+    "name:gd": "Na Stàitean Aonaichte",
+    "name:gl": "Estados Unidos de América",
+    "name:glk": "امریکا",
+    "name:gn": "Tetã peteĩ reko Amérikagua",
+    "name:grc": "Ἡνωμέναι Πολιτεῖαι τῆς Ἀμερικῆς",
+    "name:gu": "સંયુક્ત રાજ્ય અમેરિકા",
+    "name:gv": "Steatyn Unnaneysit America",
+    "name:ha": "kunkiyar taraiyar Amurika",
+    "name:hak": "Mî-li-kiên Ha̍p-chung-koet",
+    "name:haw": "ʻAmelika Hui Pū ʻia",
+    "name:he": "ארצות הברית",
+    "name:hi": "संयुक्त राज्य अमेरिका",
+    "name:hif": "United States",
+    "name:hr": "Sjedinjene Američke Države",
+    "name:hsb": "Zjednoćene staty Ameriki",
+    "name:ht": "Etazini",
+    "name:hu": "Amerikai Egyesült Államok",
+    "name:hu": "Egyesült Államok",
+    "name:hy": "Ամերիկայի Միացյալ Նահանգներ",
+    "name:ia": "Statos Unite de America",
+    "name:id": "Amerika Serikat",
+    "name:ie": "Unit States de America",
+    "name:ig": "Njikota Obodo Amerika",
+    "name:ik": "United States of America",
+    "name:ilo": "stados Unidos iti Amerika",
+    "name:io": "Unionita Stati di Amerika",
+    "name:is": "Bandaríki Norður-Ameríku",
+    "name:it": "Stati Uniti d'America",
+    "name:iu": "ᐊᒥᐊᓕᑲ",
+    "name:ja": "アメリカ合衆国",
+    "name:ja-Hira": "あめりかがっしゅうこく",
+    "name:ja-Latn": "Amerika Gasshūkoku",
+    "name:jbo": ".iunaited.steits.",
+    "name:jv": "Amérika Sarékat",
+    "name:ka": "ამერიკის შეერთებული შტატები",
+    "name:kaa": "Amerika Qurama Shtatları",
+    "name:kab": "Iwunak Yedduklen",
+    "name:kbd": "Америкэ Штат Зэгуэт",
+    "name:ki": "United States",
+    "name:kk": "Америка Құрама Штаттары",
+    "name:kk-Arab": "امەرىيكا قۇراما شتاتتارى",
+    "name:kl": "Naalagaaffeqatigiit",
+    "name:km": "សហរដ្ឋអាមេរិក",
+    "name:kn": "ಅಮೇರಿಕ ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ",
+    "name:ko": "미국",
+    "name:koi": "Америкаись Ӧтлаасьӧм Штаттэз",
+    "name:krc": "Американы Бирлешген Штатлары",
+    "name:ks": "ریاست ہائے متحدہ",
+    "name:ksh": "Vereenichde Staate van Amerika",
+    "name:ku": "Dewletên Yekbûyî yên Amerîkayê",
+    "name:kv": "Америкаса Ӧтувтӧм Штатъяс",
+    "name:kw": "Statys Unys Amerika",
+    "name:ky": "Америка Кошмо Штаттары",
+    "name:la": "Civitates Foederatae Americae",
+    "name:lad": "Estatos Unitos d'Amerika",
+    "name:lb": "Vereenegt Staate vun Amerika",
+    "name:lbe": "Американал ЦачӀунхьу Штатру",
+    "name:lez": "Америкадин Садхьанвай Штатар",
+    "name:lg": "Amereka",
+    "name:li": "Vereinegde State van Amerika",
+    "name:lij": "Stati Unïi d'America",
+    "name:lkt": "Mílahaŋska-Tȟamákȟočhe",
+    "name:lld": "Stac Unii",
+    "name:lmo": "Stat Ünì d'America",
+    "name:ln": "Lisangá lya Ameríka",
+    "name:lo": "ສະຫະລັດອາເມລິກາ",
+    "name:lt": "Jungtinės Amerikos Valstijos",
+    "name:ltg": "Amerikys Saškierstuos Vaļsteibys",
+    "name:lv": "Amerikas Savienotās Valstis",
+    "name:lzh": "美利堅合眾國",
+    "name:map-bms": "Amerika Serikat",
+    "name:mdf": "Америконь Аймакнень Соткссна",
+    "name:mg": "Etazonia",
+    "name:mhr": "Америкысе Ушымо Штатвлак",
+    "name:mi": "Amerika",
+    "name:mia": "mihši-maalhsonki",
+    "name:min": "Amerika Sarikat",
+    "name:mk": "Соединети Американски Држави",
+    "name:ml": "അമേരിക്കന് ഐക്യനാടുകള്",
+    "name:mn": "Америкийн Нэгдсэн Улс",
+    "name:mo": "Стателе Уните але Америчий",
+    "name:mr": "अमेरिकेची संयुक्त संस्थाने",
+    "name:mrj": "Америкын Ушымы Штатвлӓжӹ",
+    "name:ms": "Amerika Syarikat",
+    "name:mt": "Stati Uniti tal-Amerika",
+    "name:mwl": "Stados Ounidos de la América",
+    "name:my": "အမေရိကန်ပြည်ထောင်စု",
+    "name:myv": "Американь Вейтьсэндявкс Штаттнэ",
+    "name:mzn": "متحده ایالات آمریکا",
+    "name:na": "Eben Merika",
+    "name:nah": "Tlacetilīlli Tlahtohcāyōtl Ixachitlān",
+    "name:nan": "America Ha̍p-chiòng-kok",
+    "name:nap": "State Aunite d'Amereca",
+    "name:nds": "Verenigten Staten vun Amerika",
+    "name:nds-nl": "Verienigde Staoten van Amerika",
+    "name:ne": "संयुक्त राज्य अमेरिका",
+    "name:new": "संयुक्त राज्य अमेरिका",
+    "name:nl": "Verenigde Staten",
+    "name:nn": "USA",
+    "name:no": "Amerikas forente stater",
+    "name:nov": "Unionati States de Amerika",
+    "name:nrm": "Êtats Unnis d'Améthique",
+    "name:nso": "United States of America",
+    "name:nv": "Wááshindoon Bikéyah Ałhidadiidzooígíí",
+    "name:oc": "Estats Units d'America",
+    "name:om": "USA",
+    "name:or": "ଯୁକ୍ତରାଷ୍ଟ୍ର ଆମେରିକା",
+    "name:os": "Америкæйы Иугонд Штаттæ",
+    "name:pa": "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+    "name:pag": "Estados Unidos",
+    "name:pam": "United States ning America",
+    "name:pap": "Estadonan Uni di Merka",
+    "name:pcd": "États-Unis Anmérikes",
+    "name:pdc": "Vereenichde Schtaate vun Amerikaa",
+    "name:pdc": "Vereinichde Schtaade vun Amerikaa",
+    "name:pfl": "Verainischde Schdaade vun Ameriga",
+    "name:pih": "Yunitid Staits",
+    "name:pl": "Stany Zjednoczone",
+    "name:pms": "Stat Unì d'América",
+    "name:pnb": "امریکہ",
+    "name:ps": "د امریکا متحده آیالاتونه",
+    "name:pt": "Estados Unidos da América",
+    "name:qu": "Hukllachasqa Amirika Suyukuna",
+    "name:rm": "Stadis Unids da l'America",
+    "name:rn": "Leta Zunze Ubumwe za Amerika",
+    "name:ro": "Statele Unite ale Americii",
+    "name:roa-tara": "Statère Aunìte d'Americhe",
+    "name:ru": "Соединённые Штаты Америки",
+    "name:rue": "Споєны Штаты Америцькы",
+    "name:rw": "Leta Zunze Ubumwe z’Amerika",
+    "name:sa": "संयुक्तानि राज्यानि",
+    "name:sah": "Америка Холбоһуктаах Штаттара",
+    "name:sc": "Istados Unidos de America",
+    "name:scn": "Stati Uniti",
+    "name:sco": "Unitit States o Americae",
+    "name:sd": "آمريڪا",
+    "name:se": "Amerihká ovttastuvvan stáhtat",
+    "name:sg": "ÂKödörö-ôko tî Amerîka",
+    "name:sh": "Sjedinjene Američke Države",
+    "name:si": "අ'මෙරිකාවේ එක්සත් රාජ්යයන්",
+    "name:sk": "Spojené štáty americké",
+    "name:sl": "Združene države Amerike",
+    "name:sm": "Iunaite Sitete o Amerika",
+    "name:smn": "Amerik ovtâstum staatah",
+    "name:smn": "Amerik ovtâstumstaatah",
+    "name:sms": "Ameriikk õhttõõvvâmvääʹld",
+    "name:sn": "United States of America",
+    "name:so": "Mareykanka",
+    "name:sq": "Shtetet e Bashkuara të Amerikës",
+    "name:sr": "Сједињене Америчке Државе",
+    "name:sr-Latn": "Sjedinjene Američke Države",
+    "name:srn": "Kondre Makandrameki",
+    "name:ss": "IMelika",
+    "name:stq": "Fereende Stoaten fon Amerikoa",
+    "name:su": "Amérika Sarikat",
+    "name:sv": "USA",
+    "name:sw": "Marekani",
+    "name:sw": "Muungano wa Madola ya Amerika",
+    "name:syc": "ܐܘܚܕܢܐ ܡܚܝܕܐ",
+    "name:szl": "Zjednoczōne Sztaty Ameryki",
+    "name:ta": "ஐக்கிய அமெரிக்கா",
+    "name:te": "అమెరికా సంయుక్త రాష్ట్రాలు",
+    "name:tet": "Estadu Naklibur Sira Amérika Nian",
+    "name:tg": "Иёлоти Муттаҳидаи Амрико",
+    "name:th": "สหรัฐอเมริกา",
+    "name:tk": "Amerikanyň Birleşen Ştatlary",
+    "name:tl": "Estados Unidos",
+    "name:tn": "USA",
+    "name:to": "Puleʻanga Fakataha 'o 'Amelika",
+    "name:tok": "ma Mewika",
+    "name:tpi": "Yunaitet Stet bilong Amerika",
+    "name:tr": "Amerika Birleşik Devletleri",
+    "name:ts": "United States",
+    "name:tt": "Америка Кушма Штатлары",
+    "name:tw": "USA",
+    "name:ty": "Fenua Marite",
+    "name:tzl": "Estats Viensiçeschti d'America",
+    "name:udm": "Америкалэн Огазеяськем Штатъёсыз",
+    "name:ug": "ئامېرىكا قوشما شتاتلىرى",
+    "name:uk": "Сполучені Штати Америки",
+    "name:ur": "ریاست ہائے متحدہ",
+    "name:uz": "Amerika Qoʻshma Shtatlari",
+    "name:vec": "Stati Unìi de la Mèrica",
+    "name:vep": "Amerikan Ühtenzoittud Valdkundad",
+    "name:vi": "Hoa Kỳ",
+    "name:vls": "Verênigde Stoaten van Amerika",
+    "name:vo": "Lamerikän",
+    "name:vro": "Ameeriga Ütisriigiq",
+    "name:wa": "Estats Unis d' Amerike",
+    "name:war": "Estados Unidos",
+    "name:wo": "Diwaan-yu-Bennoo yu Aamerig",
+    "name:wuu": "美国",
+    "name:xal": "Америкин Ниицәтә Орн Нутгуд",
+    "name:xh": "IYunayithedi Steyitsi",
+    "name:xmf": "ამერიკაშ აკოართაფილი შტატეფი",
+    "name:yi": "פאראייניקטע שטאטן פון אמעריקע",
+    "name:yo": "Àwọn Ìpínlẹ̀ Aṣọ̀kan Amẹ́ríkà",
+    "name:yue": "美利堅合眾國",
+    "name:yue": "美國",
+    "name:za": "Meijgoz",
+    "name:zea": "Vereênigde Staeten",
+    "name:zh": "美利坚合众国",
+    "name:zh": "美利坚合众国 / 美利堅合眾國",
+    "name:zh": "美利坚合众国/美利堅合眾國",
+    "name:zh": "美国;美國",
+    "name:zh-Hans": "美利坚合众国",
+    "name:zh-Hans": "美国",
+    "name:zh-Hant": "美利堅合眾國",
+    "name:zh-Hant": "美國",
+    "name:zu": "IMelika",
+    "not:official_name:vi": "Hợp chủng quốc Hoa Kỳ;Hợp chúng quốc Hoa Kì;Hợp chủng quốc Hoa Kỳ;Hợp chủng quốc Hoa Kì",
+    "official_name": "United States of America",
+    "official_name:ar": "الوِلَايَات المُتَّحِدَة الأَمرِيكِيَّة",
+    "official_name:arc": "ܐܬܪܘܬܐ ܡܚܝܕܐ ܕܐܡܪܝܟܐ",
+    "official_name:chr": "ᏌᏊᎢᏳᎾᎵᏍᏔᏅᏍᎦᏚᎩ ᎾᎿ ᎠᎺᏰᏟ",
+    "official_name:cs": "Spojené státy americké",
+    "official_name:cy": "Unol Daleithiau America",
+    "official_name:de": "Vereinigte Staaten von Amerika",
+    "official_name:din": "Pawuut Matiic ke Amerïka",
+    "official_name:en": "United States of America",
+    "official_name:eo": "Unuiĝintaj Ŝtatoj de Ameriko",
+    "official_name:es": "Estados Unidos de América",
+    "official_name:grc": "Ἡνωμέναι Πολιτεῖαι τῆς Ἀμερικῆς",
+    "official_name:hu": "Amerikai Egyesült Államok",
+    "official_name:kk-Arab": "امەرىيكا قۇراما شتاتتارى",
+    "official_name:ko": "미합중국",
+    "official_name:ks": "ریاست ہائے متحدہ",
+    "official_name:nl": "Verenigde Staten van Amerika",
+    "official_name:pl": "Stany Zjednoczone Ameryki",
+    "official_name:ps": "د امریکا متحده آیالاتونه",
+    "official_name:sv": "Amerikas Förenta Stater",
+    "official_name:syc": "ܐܬܪܘܬܐ ܡܚܝܕܐ ܕܐܡܪܝܟܐ",
+    "official_name:ug": "ئامېرىكا قوشما شىتاتلىرى",
+    "official_name:ur": "ریاست ہائے متحدہ",
+    "official_name:vi": "Hợp chúng quốc Hoa Kỳ;Hợp chúng quốc Hoa Kì;Hợp chủng quốc Hoa Kỳ;Hợp chủng quốc Hoa Kì",
+    "official_name:yue": "美利堅合眾國",
+    "official_name:zh": "美利坚合众国 / 美利堅合眾國",
+    "official_name:zh": "美利坚合众国;美利堅合眾國",
+    "official_name:zh-Hans": "美利坚合众国",
+    "official_name:zh-Hant": "美利堅合眾國",
+    "old_name:ar": "الولايات المتحدة الأمريكية الشمالية",
+    "old_name:de": "Vereinigte Staaten von Nordamerika",
+    "old_name:en": "United States of North America",
+    "old_name:eo": "Unuiĝintaj Ŝtatoj de Nordameriko",
+    "old_name:es": "Estados Unidos de Norteamérica",
+    "old_name:ko": "북아메리카합중국",
+    "old_name:pl": "Stany Zjednoczone Ameryki Północnej",
+    "old_name:ru": "Северо-Американские Соединённые Штаты",
+    "old_name:vi": "Mỹ Lợi Kiên;Ma Ly Căn;Nhã Di Lý",
+    "old_short_name:ru": "САСШ",
+    "population": "331449281",
+    "population:date": "2020",
+    "short_name": "U.S.",
+    "short_name": "U.S.A.",
+    "short_name": "USA",
+    "short_name:az": "ABŞ",
+    "short_name:be": "ЗША",
+    "short_name:bg": "САЩ",
+    "short_name:br": "SUA",
+    "short_name:chr": "ᎠᎹᏰᏟ",
+    "short_name:cnr": "ŚAD",
+    "short_name:cnr-Cyrl": "С́АД",
+    "short_name:cs": "Spojené státy",
+    "short_name:cy": "UDA",
+    "short_name:da": "Forenede Stater",
+    "short_name:en": "U.S.",
+    "short_name:en": "U.S.A.",
+    "short_name:en": "USA",
+    "short_name:es": "EE.UU.",
+    "short_name:fr": "É.-U.",
+    "short_name:hu": "AEÁ",
+    "short_name:ko": "미국",
+    "short_name:mo": "СУА",
+    "short_name:nl": "VS",
+    "short_name:pl": "USA",
+    "short_name:ru": "США",
+    "short_name:sr": "САД",
+    "short_name:sr-Latn": "SAD",
+    "short_name:tr": "ABD",
+    "short_name:uk": "США",
+    "short_name:vi": "Mỹ",
+    "short_name:zh": "美国",
+    "short_name:zh": "美国 / 美國",
+    "short_name:zh": "美国/美國",
+    "short_name:zh": "美国;美國",
+    "short_name:zh-Hans": "美国",
+    "short_name:zh-Hant": "美國",
+    "short_official_name": "U.S.A.",
+    "short_official_name:en": "U.S.A.",
+    "source:population": "census.gov",
+    "type": "boundary",
+    "wikidata": "Q30",
+    "wikimedia_commons": "Category:United States",
+    "wikipedia": "en:United States"
+  }
+}
+
+  ]
+}

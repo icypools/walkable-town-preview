@@ -1,0 +1,64 @@
+{
+  "manifest_version": 3,
+  "name": "Walkable Town Preview",
+  "version": "0.9.14",
+  "description": "On Google Maps and Street View, shows how a town center or suburban core could become a walkable 3\u20136 story mixed-use neighborhood.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "https://overpass-api.de/*",
+    "https://overpass.private.coffee/*",
+    "https://maps.mail.ru/*",
+    "https://overpass.osm.jp/*",
+    "https://overpass.kumi.systems/*",
+    "https://s3.amazonaws.com/elevation-tiles-prod/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/maps*",
+        "https://www.google.ca/maps*",
+        "https://maps.google.com/*",
+        "https://maps.google.ca/*"
+      ],
+      "js": [
+        "src/geo.js",
+        "src/blocks.js",
+        "src/city.js",
+        "src/analyze.js",
+        "src/styles.js",
+        "src/streetview.js",
+        "dist/scene3d.js",
+        "src/content.js"
+      ],
+      "css": [
+        "src/overlay.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "textures/*",
+        "models/*"
+      ],
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.ca/*",
+        "https://maps.google.com/*",
+        "https://maps.google.ca/*"
+      ]
+    }
+  ]
+}
