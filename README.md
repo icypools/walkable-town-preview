@@ -5,7 +5,7 @@ become a walkable neighborhood: 3–6 story mixed-use buildings, a mix of housin
 a car-free main street, and calmer, bike-friendly streets.
 
 
-![Stevens Creek Blvd in Cupertino, redrawn as a walkable main street](docs/showcase/02-cupertino-after.jpg)
+![Rice Boulevard in Houston's Rice Village, redrawn as a walkable main street](docs/showcase/02-houston-proposal-with-panel.jpg)
 
 ## Use cases
 
@@ -15,17 +15,22 @@ a car-free main street, and calmer, bike-friendly streets.
 - **Try densities and styles:** from gentle infill to city density, in a dozen architectural styles.
 - **Map overview:** on the map, the panel draws the proposed core, its blocks and its housing mix.
 
-## Gallery
+## Gallery: a walkthrough in Rice Village, Houston
 
 | | |
 |---|---|
-| ![](docs/showcase/01-cupertino-today.jpg) | **01** Today's Street View in Cupertino |
-| ![](docs/showcase/02-cupertino-after.jpg) | **02** The proposal at Medium density |
-| ![](docs/showcase/03-style-paris.jpg) | **03** Haussmann Paris style |
-| ![](docs/showcase/04-density-gentle.jpg) | **04** Gentle density |
-| ![](docs/showcase/05-density-highrise.jpg) | **05** High-rise density |
-| ![](docs/showcase/06-style-saucerpunk.jpg) | **06** Joke style: Retro-Rocket Saucerpunk |
-| ![](docs/showcase/07-plan-view.jpg) | **07** Map view with the selection circle and plan legend |
+| ![](docs/showcase/00-houston-pick-area-circle.jpg) | **1.** Pick an area on the map with the orange circle (Rice Village, Houston) |
+| ![](docs/showcase/09-houston-plan-view-map.jpg) | **2.** The plan drawn on the map, with numbers and a legend |
+| ![](docs/showcase/01-houston-rice-village-today.jpg) | **3.** Rice Boulevard in Street View today, a strip of shops behind parking |
+| ![](docs/showcase/02-houston-proposal-with-panel.jpg) | **4.** The same spot redrawn, with the panel's summary (about 9,300 new homes, 22.6 acres of parking rebuilt) |
+| ![](docs/showcase/03-houston-main-street-mixed.jpg) | **5.** Shops below and homes above, street trees, mixed styles |
+| ![](docs/showcase/04-houston-style-spanish-colonial.jpg) | **6.** The same street in Spanish Colonial |
+| ![](docs/showcase/05-houston-style-paris.jpg) | **7.** The same street as Haussmann Paris |
+| ![](docs/showcase/06-houston-density-gentle.jpg) | **8.** Gentle density, 2 stories, most houses kept |
+| ![](docs/showcase/07-houston-density-high-rise.jpg) | **9.** High-rise density, towers up to 31 stories, subway entrances |
+| ![](docs/showcase/08-houston-joke-style-saucerpunk.jpg) | **10.** The joke style: Retro-Rocket Saucerpunk |
+| ![](docs/showcase/10-houston-empty-lot-today.jpg) | **11.** An empty lot and parking on Chaucer Dr today |
+| ![](docs/showcase/11-houston-lot-becomes-shop-street.jpg) | **12.** The same spot as a shop street with parking and trees |
 
 Screenshots include Google Street View imagery and map data (c) Google, shown for illustration. This project is not affiliated with Google.
 
