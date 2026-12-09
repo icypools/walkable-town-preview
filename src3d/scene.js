@@ -165,6 +165,46 @@ function along(line, step, start, fn) {
   return s;
 }
 
+// Divided roads: OpenStreetMap draws each direction of a boulevard as its own one-way street, and drawn as two
+// ordinary streets they looked like two two-way roads side by side. Pair them up: each carriageway becomes the
+// outer half of one boulevard centred between the two, one-way, with a grass median down the middle.
+// Sets s.half (the side of the moved line the carriageway is on), s.gap (how far the line moved) and s.mate.
+function pairCarriageways(list) {
+  const ow = list.filter((s) => s.oneway && s.kind !== 'pedestrian' && s.line.length > 1);
+  const found = [];
+  for (const s of ow) {
+    const mates = ow.filter((o) => o !== s && o.id !== s.id && (s.name ? o.name === s.name : !o.name && o.highway === s.highway));
+    if (!mates.length) continue;
+    let n = 0; const hits = [];
+    along(s.line, 8, 4, (p, t, nn) => {
+      n++;
+      let best = null;
+      for (const o of mates) for (let i = 1; i < o.line.length; i++) {
+        const a = o.line[i - 1], b = o.line[i], d2 = segDist2(p, a, b);
+        if (!best || d2 < best.d2) best = { d2, a, b, o };
+      }
+      if (!best) return;
+      const d = Math.sqrt(best.d2); if (d < 5 || d > 45) return;
+      const L = Math.hypot(best.b.x - best.a.x, best.b.y - best.a.y) || 1;
+      const dot = ((best.b.x - best.a.x) * t.x + (best.b.y - best.a.y) * t.y) / L * s.oneway * best.o.oneway;
+      if (dot > -0.7) return; // a partner runs the other way
+      const mx = (best.a.x + best.b.x) / 2 - p.x, my = (best.a.y + best.b.y) / 2 - p.y;
+      hits.push({ d, side: Math.sign(mx * nn.x + my * nn.y) || 1, mate: best.o });
+    });
+    if (!n || hits.length < Math.max(1, n * 0.5)) continue;
+    const ds = hits.map((h) => h.d).sort((a, b) => a - b), side = Math.sign(hits.reduce((a, h) => a + h.side, 0)) || 1;
+    found.push([s, ds[ds.length >> 1] / 2, side, hits[0].mate]);
+  }
+  for (const [s, gap, side, mate] of found) {
+    s.gap = gap; s.half = -side; s.mate = mate.id;
+    s.line = s.line.map((p, i) => { // move the line toward the partner by half the distance between them
+      const a = s.line[Math.max(0, i - 1)], b = s.line[Math.min(s.line.length - 1, i + 1)], L = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+      return { x: p.x + (b.y - a.y) / L * gap * side, y: p.y - (b.x - a.x) / L * gap * side };
+    });
+  }
+  return found.length;
+}
+
 // Street cross-sections after the redesign: half width of the paved carriageway, and whether it gets
 // painted bike lanes. GUESS numbers from NACTO-style narrow lanes (3.0-3.1 m) with 2 m bike lanes.
 function section(kind, hw, halfRow, r = 0.5) {
@@ -173,7 +213,8 @@ function section(kind, hw, halfRow, r = 0.5) {
   // Several designs per street type, picked per street; each falls back to a narrower one if the right-of-way is tight.
   // Offsets are from the centre line outward: [turn lane] travel lanes, parking, buffer, curbside bike lane.
   let opts;
-  if (kind === 'complete_street') opts = r < 0.4
+  if (kind === 'boulevard_half') opts = [{ center: 'double', lanes: r, park: 2.3, bike: 1.8, buffer: 0.9 }, { center: 'double', lanes: r, bike: 1.8, buffer: 0.6 }]; // r = lanes here
+  else if (kind === 'complete_street') opts = r < 0.4
     ? [{ turn: 1.65, lanes: 1, park: 2.3 }, { center: 'double', lanes: 1, park: 2.3 }]                                   // road diet: centre turn lane + parking
     : r < 0.75 ? [{ center: 'double', lanes: 1, park: 2.3, bike: 1.8, buffer: 0.9 }, { center: 'double', lanes: 1, bike: 1.8, buffer: 0.6 }] // parking-protected bike lanes
       : [{ center: 'double', lanes: 2, park: 2.3 }, { center: 'double', lanes: 2 }];                                     // busy arterial, 2 lanes + parking
@@ -325,7 +366,7 @@ export function create(canvas) {
 
     const root = new THREE.Group();
     const mats = new Map();               // key -> { mat, geos: [] }
-    const add = (k, makeMat, g) => { if (!mats.has(k)) mats.set(k, { mat: makeMat(), geos: [] }); mats.get(k).geos.push(g); };
+    const add = (k, makeMat, g) => { if (!mats.has(k)) { const m = makeMat(); m.userData.own = true; mats.set(k, { mat: m, geos: [] }); } mats.get(k).geos.push(g); };
     const colored = [];                    // vertex-colored details (cornices, balconies, awnings...)
     const col = (g, c) => colored.push(paint(g, c));
     const cullables = [];
@@ -340,7 +381,7 @@ export function create(canvas) {
     const fadeTex = (() => {
       const c = document.createElement('canvas'); c.width = 256; c.height = 1; const g = c.getContext('2d');
       const gr = g.createLinearGradient(0, 0, 256, 0); gr.addColorStop(0, '#fff'); gr.addColorStop(0.82, '#fff'); gr.addColorStop(1, '#000');
-      g.fillStyle = gr; g.fillRect(0, 0, 256, 1); const t = new THREE.CanvasTexture(c); t.channel = 1; return t;
+      g.fillStyle = gr; g.fillRect(0, 0, 256, 1); const t = new THREE.CanvasTexture(c); t.channel = 1; t.userData.own = true; return t;
     })();
     const FADE_R = R + 45;
     let fadeR = FADE_R;
@@ -375,6 +416,8 @@ export function create(canvas) {
     }
 
     const streets = P.streets.map((s) => Object.assign({}, s, { line: toXY(s.latlon) }));
+    const divided = pairCarriageways(streets);
+    const rowOf = (s) => (HALF_ROW[s.highway] || 8) + (s.gap || 0);
     const pedLines = streets.filter((s) => s.kind === 'pedestrian').map((s) => s.line);
     const nearPed = (p) => pedLines.some((l) => l.some((q, i) => i && segDist2(p, l[i - 1], q) < 9));
     // intersections: OSM nodes shared by several streets
@@ -382,20 +425,75 @@ export function create(canvas) {
     for (const s of streets) if (s.kind !== 'pedestrian') s.latlon.forEach((q, i) => { const k = q.lat.toFixed(7) + ',' + q.lon.toFixed(7); nodeCount.set(k, (nodeCount.get(k) || 0) + (i === 0 || i === s.latlon.length - 1 ? 1 : 2)); });
     const inters = [];
     for (const [k, n] of nodeCount) if (n >= 3) { const [la, lo] = k.split(',').map(Number); inters.push(local.toXY(la, lo)); }
+    // a divided road's line was moved to the middle of the boulevard: its crossings move with it
+    for (const s of streets) if (s.gap) s.latlon.forEach((q, i) => { if ((nodeCount.get(q.lat.toFixed(7) + ',' + q.lon.toFixed(7)) || 0) >= 3) inters.push(s.line[i]); });
     const nearInter = (p, d) => inters.some((q) => (q.x - p.x) ** 2 + (q.y - p.y) ** 2 < d * d);
+    // Junctions: crossing points within 24 m of each other are one junction (OSM maps a crossing of two
+    // boulevards, or a crossing with turn lanes, as several nodes). Inside a junction no lane paint, bike-lane
+    // paint, median or crosswalk is drawn; crosswalks and stop bars go once on each approach, just outside it.
+    const junctions = [];
+    { const left = inters.slice();
+      while (left.length) {
+        const grp = [left.pop()];
+        for (let k = 0; k < grp.length; k++) for (let i = left.length - 1; i >= 0; i--) if (Math.hypot(left[i].x - grp[k].x, left[i].y - grp[k].y) < 24) grp.push(left.splice(i, 1)[0]);
+        const c = { x: grp.reduce((a, q) => a + q.x, 0) / grp.length, y: grp.reduce((a, q) => a + q.y, 0) / grp.length };
+        const spread = Math.max(...grp.map((q) => Math.hypot(q.x - c.x, q.y - c.y)));
+        junctions.push({ x: c.x, y: c.y, r: grp.length > 1 ? spread + 5 : 0 }); // r for one node: set per street below
+      } }
+    const inJunction = (p, pad = 0) => junctions.some((j) => (j.x - p.x) ** 2 + (j.y - p.y) ** 2 < (j.r + pad) ** 2);
+    // splits a line into the pieces outside every junction (resampled every 1.5 m so the cut is clean)
+    const outsideJunctions = (line) => {
+      const out = []; let cur = [];
+      for (let i = 1; i < line.length; i++) {
+        const a = line[i - 1], b = line[i], n = Math.max(1, Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / 1.5));
+        for (let k = i === 1 ? 0 : 1; k <= n; k++) {
+          const q = { x: a.x + (b.x - a.x) * k / n, y: a.y + (b.y - a.y) * k / n };
+          if (inJunction(q)) { if (cur.length > 1) out.push(cur); cur = []; } else cur.push(q);
+        }
+      }
+      if (cur.length > 1) out.push(cur);
+      return out;
+    };
     const inCore = (p, pad = 0) => (p.x - C.x) ** 2 + (p.y - C.y) ** 2 < (R + pad) ** 2;
 
     const blds = (city ? city.buildings : []);
     const existing = (P.existing || []).map((e) => Object.assign({}, e, { pts: ccw(toXY(e.latlon)) }));
     const insideBuilding = polyGrid([...blds.map((b) => b.pts), ...existing.map((e) => e.pts)]);
 
-    const decal = new THREE.MeshStandardMaterial({ map: bikeDecal(), transparent: true, depthWrite: false, roughness: 0.7 }); decal.userData.order = 8;
+    const decal = new THREE.MeshStandardMaterial({ map: bikeDecal(), transparent: true, depthWrite: false, roughness: 0.7 }); decal.userData.order = 8; decal.userData.own = true; decal.map.userData.own = true;
     const decals = [];
 
     const secMemo = new Map();
-    const secOf = (s) => { if (!secMemo.has(s)) secMemo.set(s, section(s.kind, s.highway, HALF_ROW[s.highway] || 8, rnd(s.name || s.id || (s.line[0].x | 0) + ',' + (s.line[0].y | 0), s.highway, 'design', seed))); return secMemo.get(s); };
+    const secOf = (s) => {
+      if (secMemo.has(s)) return secMemo.get(s);
+      const r = rnd(s.name || s.id || (s.line[0].x | 0) + ',' + (s.line[0].y | 0), s.highway, 'design', seed);
+      let sec;
+      if (!s.gap) sec = section(s.kind, s.highway, HALF_ROW[s.highway] || 8, r);
+      else { // one half of a divided road: grass median out to m, then the travel lanes (all one way), parking, bike lane
+        // The outer curb stays where today's curb is (so the sidewalk and the Street View camera, which drives in
+        // today's lanes, stay on the same ground); fewer lanes after the redesign widen the grass median instead.
+        // today's lanes (capped: pieces next to a crossing count their turn lanes, which made the curb jump)
+        const lanes = Math.min(4, s.lanes || (/^(primary|trunk|motorway|secondary)/.test(s.highway) ? 2 : 1));
+        const curb = s.gap + lanes * 1.7 + 0.3;
+        // a busy boulevard keeps 2 lanes each way (1 when it has 2 or fewer today), plus parking and a protected bike lane
+        sec = Object.assign({}, s.kind === 'keep_road' ? section('keep_road', s.highway, rowOf(s) - 0.9, r) : section('boulevard_half', s.highway, rowOf(s) - 0.9, lanes >= 3 ? 2 : 1));
+        const W = sec.cart - sec.t0, m = Math.min(Math.max(0.9, curb - W), rowOf(s) - 2.5 - W);
+        const dm = m - sec.t0;
+        for (const k of ['t0', 'travel', 'pk0', 'pk1', 'bike0', 'cart']) if (typeof sec[k] === 'number') sec[k] += dm;
+        Object.assign(sec, { center: 'median', turn: false, median: m });
+      }
+      secMemo.set(s, sec); return sec;
+    };
+    for (const j of junctions) { // a junction reaches past the curbs of the streets that meet in it
+      let cart = 0;
+      for (const st of streets) if (st.kind !== 'pedestrian' && st.line.some((q, i) => i && segDist2(j, st.line[i - 1], q) < (j.r + 1) ** 2)) cart = Math.max(cart, secOf(st).cart);
+      j.r = Math.max(j.r, cart + 1.5, 6);
+    }
     const drawStreets = (list, zone) => { for (const s of list) {
-      const hr = HALF_ROW[s.highway] || 8, sec = secOf(s);
+      const hr = rowOf(s), sec = secOf(s);
+      // a divided road's carriageway draws only its own half; the other half is its partner's
+      const SIDES = s.half ? [s.half] : [1, -1], sideOr = (v) => s.half || v;
+      const band = (ln, a, b) => (!s.half ? ribbon(ln, -b, b, 0, 1) : s.half > 0 ? ribbon(ln, a, b, 0, 1) : ribbon(ln, -b, -a, 0, 1));
       // split the line where it runs inside the car-free stretch (drawn with the pedestrian street instead)
       const runs = [];
       if (s.kind === 'pedestrian') runs.push(s.line);
@@ -409,60 +507,70 @@ export function create(canvas) {
       }
       for (const line of runs) {
         if (s.kind === 'pedestrian') { ground('brickpave', 3, ribbon(line, -hr, hr, 0, 1)); continue; }
-        ground('concrete', 2, ribbon(line, -hr, hr, 0, 1));                         // sidewalks + planting strip
-        ground('asphalt', 4, ribbon(line, -sec.cart, sec.cart, 0, 1));            // narrowed carriageway
+        const curbMat = () => { const m = new THREE.MeshStandardMaterial({ color: 0xbdb7ab, roughness: 0.8, alphaMap: fadeTex, transparent: true, depthWrite: false }); m.userData.order = 5; return m; };
+        if (s.half) { // the median: grass inside a curb (cross streets drawn over it make the breaks)
+          for (const ml of outsideJunctions(line)) {
+            const g = band(ml, 0, sec.t0 - 0.25); worldUV(g, 1); add('g:medgrass', groundMat('grass', 1.5), fadeUV(g));
+            add('curb', curbMat, fadeUV(band(ml, sec.t0 - 0.25, sec.t0)));
+          }
+        }
+        ground('concrete', 2, band(line, sec.median || 0, hr));                     // sidewalks + planting strip
+        ground('asphalt', 4, band(line, sec.median || 0, sec.cart));               // narrowed carriageway
         // curb
-        add('curb', () => { const m = new THREE.MeshStandardMaterial({ color: 0xbdb7ab, roughness: 0.8, alphaMap: fadeTex, transparent: true, depthWrite: false }); m.userData.order = 5; return m; },
-          fadeUV(ribbon(line, sec.cart, sec.cart + 0.25, 0, 1)));
-        add('curb', null, fadeUV(ribbon(line, -sec.cart - 0.25, -sec.cart, 0, 1)));
+        const mruns = outsideJunctions(line); // lane paint, curbs and the median stop at junctions
+        for (const ml of mruns) for (const side of SIDES) add('curb', curbMat, fadeUV(side > 0 ? ribbon(ml, sec.cart, sec.cart + 0.25, 0, 1) : ribbon(ml, -sec.cart - 0.25, -sec.cart, 0, 1)));
         const line2 = (o, w, dash, gap, mat = 'paint', mk = paintMat(6)) => { // a painted line at lateral offset o
-          if (!dash) { add(mat, mk, fadeUV(ribbon(line, o - w / 2, o + w / 2, 0, 1))); return; }
+          if (!dash) { for (const ml of mruns) add(mat, mk, fadeUV(ribbon(ml, o - w / 2, o + w / 2, 0, 1))); return; }
           along(line, dash + gap, 0, (p, t) => {
-            if (nearInter(p, 11)) return;
+            if (nearInter(p, 11) || inJunction({ x: p.x + t.y * o, y: p.y - t.x * o }, 0.5)) return;
             const g = new THREE.PlaneGeometry(w, dash).rotateX(-Math.PI / 2).rotateY(Math.atan2(t.y, t.x) - Math.PI / 2).translate(p.x + t.y * o, 0, -(p.y - t.x * o));
             add(mat, mk, fadeUV(g.toNonIndexed()));
           });
         };
         const ang = (t) => Math.atan2(t.y, t.x);
         if (sec.bike) {
-          ground('greenlane', 5, ribbon(line, sec.bike0, sec.cart - 0.05, 0, 1));
-          ground('greenlane', 5, ribbon(line, -sec.cart + 0.05, -sec.bike0, 0, 1));
-          for (const side of [1, -1]) { line2(side * (sec.bike0 - 0.08), 0.15); if (sec.buffer > 0.3) line2(side * (sec.pk1 + 0.08), 0.12); }
+          for (const ml of mruns) for (const side of SIDES) ground('greenlane', 5, side > 0 ? ribbon(ml, sec.bike0, sec.cart - 0.05, 0, 1) : ribbon(ml, -sec.cart + 0.05, -sec.bike0, 0, 1));
+          for (const side of SIDES) { line2(side * (sec.bike0 - 0.08), 0.15); if (sec.buffer > 0.3) line2(side * (sec.pk1 + 0.08), 0.12); }
           if (sec.buffer > 0.4) along(line, 3, 1, (p, t, n) => { // diagonal hatching in the buffer
-            if (nearInter(p, 12)) return;
-            for (const side of [1, -1]) {
+            if (inJunction(p, 2) || nearInter(p, 12)) return;
+            for (const side of SIDES) {
               const c0 = sec.pk1 + sec.buffer / 2, cx = p.x + n.x * c0 * side, cy = p.y + n.y * c0 * side;
               const g = new THREE.PlaneGeometry(0.15, sec.buffer * 1.3).rotateX(-Math.PI / 2).rotateY(ang(t) + 0.6).translate(cx, 0, -cy);
               add('paint', null, fadeUV(g.toNonIndexed()));
             }
           });
           along(line, 28, 8, (p, t, n) => {
-            if (nearInter(p, 10) || !zone(p, 30)) return;
-            for (const side of [1, -1]) {
+            if (inJunction(p, 2) || nearInter(p, 10) || !zone(p, 30)) return;
+            for (const side of SIDES) {
               const off = (sec.cart - sec.bikeW / 2) * side, x = p.x + n.x * off, y = p.y + n.y * off;
               decals.push({ x, y, rot: Math.atan2(-t.x * side, t.y * side) });
             }
           });
           if (sec.park) along(line, 9, 4, (p, t, n) => { // flexible delineator posts between parking and the bike lane
-            if (nearInter(p, 12) || !zone(p, 10)) return;
-            for (const side of [1, -1]) { const o = (sec.pk1 + sec.buffer / 2) * side; put('post', p.x + n.x * o, p.y + n.y * o, 0); }
+            if (inJunction(p, 2) || nearInter(p, 12) || !zone(p, 10)) return;
+            for (const side of SIDES) { const o = (sec.pk1 + sec.buffer / 2) * side; put('post', p.x + n.x * o, p.y + n.y * o, 0); }
           });
         }
         if (sec.sharrow) along(line, 30, 12, (p, t, n) => {
-          if (nearInter(p, 10) || !zone(p, 20)) return;
+          if (inJunction(p, 2) || nearInter(p, 10) || !zone(p, 20)) return;
           const o = sec.t0 + sec.lane * 0.55;
-          for (const side of [1, -1]) decals.push({ x: p.x + n.x * o * side, y: p.y + n.y * o * side, rot: Math.atan2(-t.x * side, t.y * side) });
+          for (const side of SIDES) decals.push({ x: p.x + n.x * o * side, y: p.y + n.y * o * side, rot: Math.atan2(-t.x * side, t.y * side) });
         });
         // lane lines: centre line (double yellow, dashed yellow or a two-way turn lane), white lane dividers
         if (sec.center === 'double') for (const o of [-0.12, 0.12]) line2(o, 0.11, 0, 0, 'yellow', yellowMat);
         if (sec.center === 'dash') line2(0, 0.11, 3, 6, 'yellow', yellowMat);
-        if (sec.center === 'turn') for (const side of [1, -1]) { line2(side * sec.t0, 0.11, 0, 0, 'yellow', yellowMat); line2(side * (sec.t0 - 0.25), 0.11, 3, 6, 'yellow', yellowMat); }
-        if (sec.lanes > 1) for (const side of [1, -1]) for (let k = 1; k < sec.lanes; k++) line2(side * (sec.t0 + sec.lane * k), 0.11, 3, 9);
+        if (sec.center === 'median') for (const side of SIDES) line2(side * (sec.t0 + 0.2), 0.11, 2.9, 0.1, 'yellow', yellowMat); // solid, but stops at crossings
+        if (s.half && s.id < s.mate && sec.t0 >= 1.3) along(line, 11, 5 + rnd(s.name, 'mt') * 5, (p, t, n) => { // trees down the median
+          if (!zone(p, 10) || nearInter(p, 16)) return;
+          put('tree' + Math.floor(rnd(p.x | 0, p.y | 0, 'mv') * 5), p.x, p.y, rnd(p.x, p.y) * 6.28, Math.min(1, 0.6 + sec.t0 * 0.12));
+        });
+        if (sec.center === 'turn') for (const side of SIDES) { line2(side * sec.t0, 0.11, 0, 0, 'yellow', yellowMat); line2(side * (sec.t0 - 0.25), 0.11, 3, 6, 'yellow', yellowMat); }
+        if (sec.lanes > 1) for (const side of SIDES) for (let k = 1; k < sec.lanes; k++) line2(side * (sec.t0 + sec.lane * k), 0.11, 3, 9);
         // on-street parking: edge line, stall ticks, parked cars, pay stations
-        for (const side of sec.parkSides) {
+        for (const side of sec.parkSides.filter((q) => SIDES.includes(q))) {
           line2(side * (sec.pk0 + 0.06), 0.1);
           along(line, 6.4, 3, (p, t, n, d) => {
-            if (nearInter(p, 13) || !zone(p, 5)) return;
+            if (inJunction(p, 2) || nearInter(p, 13) || !zone(p, 5)) return;
             const o0 = sec.pk0 * side, o1 = sec.pk1 * side;
             const g = new THREE.PlaneGeometry(0.1, Math.abs(o1 - o0) * 0.45).rotateX(-Math.PI / 2).rotateY(ang(t)).translate(p.x + n.x * (o0 + (o1 - o0) * 0.22), 0, -(p.y + n.y * (o0 + (o1 - o0) * 0.22)));
             add('paint', paintMat(6), fadeUV(g.toNonIndexed()));
@@ -473,25 +581,25 @@ export function create(canvas) {
             }
           });
           along(line, 48, 20 + rnd(s.name, 'ps') * 20, (p, t, n) => {
-            if (nearInter(p, 12) || !zone(p, 10)) return;
+            if (inJunction(p, 2) || nearInter(p, 12) || !zone(p, 10)) return;
             const o = (sec.cart + 0.55) * side, x = p.x + n.x * o, y = p.y + n.y * o;
             if (!insideBuilding({ x, y })) put('payStation', x, y, ang(t) + (side > 0 ? -Math.PI / 2 : Math.PI / 2));
           });
         }
         // curbside furniture: hydrants, trash and recycling, bus shelters on the bigger streets
         along(line, 85, 30 + rnd(s.name, 'hy') * 30, (p, t, n, d) => {
-          if (nearInter(p, 8) || !zone(p, 10)) return;
-          const side = rnd(d, 'hs') < 0.5 ? 1 : -1, o = (sec.cart + 0.5) * side, x = p.x + n.x * o, y = p.y + n.y * o;
+          if (inJunction(p, 2) || nearInter(p, 8) || !zone(p, 10)) return;
+          const side = sideOr(rnd(d, 'hs') < 0.5 ? 1 : -1), o = (sec.cart + 0.5) * side, x = p.x + n.x * o, y = p.y + n.y * o;
           if (!insideBuilding({ x, y })) put('hydrant', x, y, ang(t));
         });
         along(line, s.kind === 'slow_street' ? 90 : 42, 15 + rnd(s.name, 'tc') * 12, (p, t, n, d) => {
           if (!zone(p, 10)) return;
-          const side = Math.round(d / 42) % 2 ? 1 : -1, o = (sec.cart + 0.7) * side, x = p.x + n.x * o, y = p.y + n.y * o;
+          const side = sideOr(Math.round(d / 42) % 2 ? 1 : -1), o = (sec.cart + 0.7) * side, x = p.x + n.x * o, y = p.y + n.y * o;
           if (!insideBuilding({ x, y }, 1)) put('trashcan', x, y, ang(t) + (side > 0 ? Math.PI : 0));
         });
         if (s.kind === 'complete_street' && hr - sec.cart > (DEN >= 6 ? 2.6 : 3.2)) along(line, DEN >= 6 ? 200 : 260, 60 + rnd(s.name, 'bus') * 80, (p, t, n, d) => {
-          if (nearInter(p, 15) || !zone(p, 10)) return;
-          const side = rnd(d, 'bs') < 0.5 ? 1 : -1, o = (sec.cart + Math.min(1.8, hr - sec.cart - 0.9)) * side, x = p.x + n.x * o, y = p.y + n.y * o;
+          if (inJunction(p, 2) || nearInter(p, 15) || !zone(p, 10)) return;
+          const side = sideOr(rnd(d, 'bs') < 0.5 ? 1 : -1), o = (sec.cart + Math.min(1.8, hr - sec.cart - 0.9)) * side, x = p.x + n.x * o, y = p.y + n.y * o;
           if (insideBuilding({ x, y }, 2)) return;
           put('shelter', x, y, ang(t) + (side > 0 ? Math.PI : 0));
           // city densities: a bus pulled in at about half the stops, and more people waiting
@@ -509,7 +617,7 @@ export function create(canvas) {
         const strip = Math.min(hr - 1.2, sec.cart + 1.5);
         along(line, 9, 4 + rnd(s.name, seed) * 4, (p, t, n, d) => {
           if (!zone(p, 10) || nearInter(p, 13)) return;
-          for (const side of [1, -1]) {
+          for (const side of SIDES) {
             const x = p.x + n.x * strip * side, y = p.y + n.y * strip * side;
             if (insideBuilding({ x, y }) || hr - sec.cart < 2.2) continue;
             put('tree' + Math.floor(rnd(x | 0, y | 0, 'tv') * 5), x, y, rnd(x, y) * 6.28, 0.8 + rnd(y, x) * 0.35);
@@ -519,14 +627,14 @@ export function create(canvas) {
         });
         along(line, 26, 13, (p, t, n, d) => {
           if (!zone(p, 10) || nearInter(p, 6)) return;
-          const side = Math.round(d / 26) % 2 ? 1 : -1, off = (sec.cart + 0.6) * side;
+          const side = sideOr(Math.round(d / 26) % 2 ? 1 : -1), off = (sec.cart + 0.6) * side;
           const x = p.x + n.x * off, y = p.y + n.y * off;
           if (!insideBuilding({ x, y })) put('lamp', x, y, Math.atan2(-n.y * side, -n.x * side));
         });
         const busy = s.kind === 'main_street' ? 16 : s.kind === 'complete_street' ? 9 : 3.5;
         along(line, 100 / busy, rnd(s.name, 'p0', seed) * 6, (p, t, n, d) => {
           if (!zone(p, -5)) return;
-          const side = rnd(d, s.name, 'ps') < 0.5 ? 1 : -1;
+          const side = sideOr(rnd(d, s.name, 'ps') < 0.5 ? 1 : -1);
           const off = (sec.cart + 1.2 + rnd(d, 'po', seed) * Math.max(0.3, hr - sec.cart - 2)) * side;
           const x = p.x + n.x * off + t.x * rnd(d, 'pj') * 4, y = p.y + n.y * off + t.y * rnd(d, 'pj') * 4;
           if (insideBuilding({ x, y })) return;
@@ -536,12 +644,12 @@ export function create(canvas) {
         });
         if (sec.bike || sec.sharrow) along(line, sec.bike ? 55 : 140, 20 + rnd(s.name, 'cy') * 30, (p, t, n, d) => {
           if (!zone(p, -10) || nearInter(p, 8)) return;
-          const side = rnd(d, 'cs') < 0.5 ? 1 : -1, off = (sec.bike ? sec.cart - sec.bikeW / 2 : 1.4) * side;
+          const side = sideOr(rnd(d, 'cs') < 0.5 ? 1 : -1), off = (sec.bike ? sec.cart - sec.bikeW / 2 : 1.4) * side;
           put('cyclist' + Math.floor(rnd(d, 'cv') * 6), p.x + n.x * off, p.y + n.y * off, Math.atan2(t.x * side, -t.y * side));
         });
         if (s.kind === 'main_street' || s.kind === 'complete_street') along(line, 31, 17, (p, t, n, d) => {
           if (!zone(p, -10) || nearInter(p, 12)) return;
-          const side = Math.round(d / 31) % 2 ? -1 : 1, off = (hr - 1.4) * side, x = p.x + n.x * off, y = p.y + n.y * off;
+          const side = sideOr(Math.round(d / 31) % 2 ? -1 : 1), off = (hr - 1.4) * side, x = p.x + n.x * off, y = p.y + n.y * off;
           if (!insideBuilding({ x, y })) put(rnd(d, 'bk') < 0.5 ? 'bikeRack' : 'bench', x, y, Math.atan2(t.y, t.x));
         });
       }
@@ -577,12 +685,13 @@ export function create(canvas) {
         let best = null;
         for (const s of bigs) for (let i = 1; i < s.line.length; i++) { const d2 = segDist2(q, s.line[i - 1], s.line[i]); if (d2 < 4 && (!best || d2 < best.d2)) best = { s, a: s.line[i - 1], b: s.line[i], d2 }; }
         if (!best) continue;
-        const hr = HALF_ROW[best.s.highway] || 8, sec = secOf(best.s), walk = hr - sec.cart;
+        const hr = rowOf(best.s), sec = secOf(best.s), walk = hr - sec.cart;
         if (walk < 2.8) continue;
         const L = Math.hypot(best.b.x - best.a.x, best.b.y - best.a.y) || 1, t = { x: (best.b.x - best.a.x) / L, y: (best.b.y - best.a.y) / L }, n = { x: t.y, y: -t.x };
         let placed = 0;
         for (const [dir, side] of [[1, 1], [-1, -1], [1, -1], [-1, 1]]) {
           if (placed >= 2) break;
+          if (best.s.half && side !== best.s.half) continue;
           const o = sec.cart + Math.min(walk - 1.3, Math.max(1.6, walk * 0.45)), along = 13 * dir;
           const x = q.x + t.x * along + n.x * o * side, y = q.y + t.y * along + n.y * o * side;
           // stairs run along the street, away from the corner, so they don't block the crosswalk
@@ -614,30 +723,43 @@ export function create(canvas) {
         }
         if (cur.length > 1) appr.push(Object.assign({}, a, { line: cur }));
       }
+      pairCarriageways(appr);
       fadeR = APPR;
       drawStreets(appr, (p, pad = 0) => { const d = Math.hypot(p.x - C.x, p.y - C.y); return d > d0 && d < APPR - 50 + Math.min(0, pad); });
       fadeR = FADE_R;
     }
-    // crosswalks at intersections: zebra stripes across each approach, 7 m out from the node
-    for (const s of streets) {
-      if (s.kind === 'pedestrian') continue;
-      const sec = secOf(s), L = s.line;
-      for (let i = 0; i < L.length; i++) for (const j of [i - 1, i + 1]) {
-        if (j < 0 || j >= L.length) continue;
-        const a = L[i];
-        if (!nearInter(a, 0.5) || !inCore(a, 10)) continue;
-        const b = L[j], d = Math.hypot(b.x - a.x, b.y - a.y); if (d < 12) continue;
-        const t = { x: (b.x - a.x) / d, y: (b.y - a.y) / d }, n = { x: t.y, y: -t.x }, c = { x: a.x + t.x * 9, y: a.y + t.y * 9 };
-        if (nearPed(c)) continue;
-        for (let o = -sec.cart + 0.4; o < sec.cart - 0.3; o += 1.1) {
-          const g = new THREE.PlaneGeometry(0.55, 3).rotateX(-Math.PI / 2).rotateY(Math.atan2(t.y, t.x) - Math.PI / 2).translate(c.x + n.x * o, 0, -(c.y + n.y * o));
-          add('paint', paintMat(6), fadeUV(g.toNonIndexed()));
-        }
-        const g = new THREE.PlaneGeometry(0.4, sec.cart).rotateX(-Math.PI / 2).rotateY(Math.atan2(t.y, t.x)).translate(c.x + t.x * 2.6 - n.x * sec.cart / 2, 0, -(c.y + t.y * 2.6 - n.y * sec.cart / 2));
-        add('paint', paintMat(6), fadeUV(g.toNonIndexed())); // stop bar for traffic arriving on this side
-        if (s.kind === 'slow_street') { // all-way stop on the quiet streets: sign on the right of arriving traffic
-          const x = c.x + t.x * 2.2 - n.x * (sec.cart + 0.7), y = c.y + t.y * 2.2 - n.y * (sec.cart + 0.7);
-          if (!insideBuilding({ x, y })) put('stopSign', x, y, Math.atan2(t.y, t.x));
+    const inOtherRoad = (p, own) => streets.some((st) => st !== own && st.kind !== 'pedestrian' && !(own.mate && st.id === own.mate) && st.line.some((q, i) => {
+      if (!i) return false; const a = st.line[i - 1], sc = secOf(st), d2 = segDist2(p, a, q);
+      if (d2 > (sc.cart - 0.5) ** 2 || d2 < (sc.median || 0) ** 2) return false;
+      return !st.half || Math.sign((p.x - a.x) * (q.y - a.y) - (p.y - a.y) * (q.x - a.x)) === st.half;
+    }));
+    // crosswalks: one on each street where it leaves a junction, just outside it, with a stop bar behind it
+    for (const j of junctions) {
+      if (!inCore(j, 10)) continue;
+      for (const s of streets) {
+        if (s.kind === 'pedestrian') continue;
+        const sec = secOf(s), L = s.line, R = j.r + 1.6;
+        for (let i = 1; i < L.length; i++) {
+          let a = L[i - 1], b = L[i];
+          const da = Math.hypot(a.x - j.x, a.y - j.y), db = Math.hypot(b.x - j.x, b.y - j.y);
+          if ((da < R) === (db < R)) continue; // the segment doesn't cross the junction's edge
+          if (da > db) [a, b] = [b, a]; // a inside, b outside: t points away from the junction
+          const d = Math.hypot(b.x - a.x, b.y - a.y), t = { x: (b.x - a.x) / d, y: (b.y - a.y) / d }, n = { x: t.y, y: -t.x };
+          // where the segment meets the circle of radius R
+          const fx = a.x - j.x, fy = a.y - j.y, B = fx * t.x + fy * t.y, u = -B + Math.sqrt(Math.max(0, B * B - (fx * fx + fy * fy - R * R)));
+          const c = { x: a.x + t.x * u, y: a.y + t.y * u };
+          if (u > d + 0.01 || nearPed(c) || inOtherRoad(c, s) || inJunction(c, -0.5)) continue;
+          for (let o = s.half ? sec.t0 + 0.4 : -sec.cart + 0.4; o < sec.cart - 0.3; o += 1.1) {
+            const g = new THREE.PlaneGeometry(0.55, 3).rotateX(-Math.PI / 2).rotateY(Math.atan2(t.y, t.x) - Math.PI / 2).translate(c.x + n.x * o * (s.half || 1), 0, -(c.y + n.y * o * (s.half || 1)));
+            add('paint', paintMat(6), fadeUV(g.toNonIndexed()));
+          }
+          if (s.half > 0) continue; // a one-way half: traffic only leaves the junction on this side
+          const b0 = s.half ? sec.t0 : 0, g = new THREE.PlaneGeometry(0.4, sec.cart - b0).rotateX(-Math.PI / 2).rotateY(Math.atan2(t.y, t.x)).translate(c.x + t.x * 2.6 - n.x * (sec.cart + b0) / 2, 0, -(c.y + t.y * 2.6 - n.y * (sec.cart + b0) / 2));
+          add('paint', paintMat(6), fadeUV(g.toNonIndexed())); // stop bar for traffic arriving on this side
+          if (s.kind === 'slow_street') { // all-way stop on the quiet streets: sign on the right of arriving traffic
+            const x = c.x + t.x * 2.2 - n.x * (sec.cart + 0.7), y = c.y + t.y * 2.2 - n.y * (sec.cart + 0.7);
+            if (!insideBuilding({ x, y })) put('stopSign', x, y, Math.atan2(t.y, t.x));
+          }
         }
       }
     }
@@ -676,7 +798,7 @@ export function create(canvas) {
     fadeR = R + 290;
     // Footways mapped along a street are sidewalks the street redesign already draws (straight, at the curb);
     // drawing the OSM line too gave a second, wobbly strip across the parking lane. Keep only the parts away from streets.
-    const inRow = (q) => streets.some((st) => st.kind !== 'pedestrian' && st.line.some((p2, i) => i && segDist2(q, st.line[i - 1], p2) < ((HALF_ROW[st.highway] || 8) + 1.5) ** 2));
+    const inRow = (q) => streets.some((st) => st.kind !== 'pedestrian' && st.line.some((p2, i) => i && segDist2(q, st.line[i - 1], p2) < (rowOf(st) + 1.5) ** 2));
     for (const pa of realPaths) {
       const mid = pa.line[Math.floor(pa.line.length / 2)];
       const inPark = realParks.some((pk) => inPoly(mid, pk.pts));
@@ -783,7 +905,7 @@ export function create(canvas) {
     // ----- open lawns: scatter shade trees (and the odd bench) where a big lot or courtyard would otherwise be bare grass -----
     {
       const segs = new Map(), CELL = 25;
-      for (const st of streets) { const hr = (HALF_ROW[st.highway] || 8) + 4; for (let i = 1; i < st.line.length; i++) {
+      for (const st of streets) { const hr = rowOf(st) + 4; for (let i = 1; i < st.line.length; i++) {
         const a = st.line[i - 1], b = st.line[i];
         for (let gx = Math.floor((Math.min(a.x, b.x) - hr) / CELL); gx <= Math.floor((Math.max(a.x, b.x) + hr) / CELL); gx++)
           for (let gy = Math.floor((Math.min(a.y, b.y) - hr) / CELL); gy <= Math.floor((Math.max(a.y, b.y) + hr) / CELL); gy++) {
@@ -867,14 +989,15 @@ export function create(canvas) {
     // Safety net: nothing that belongs on a sidewalk, lawn or plaza may stand in a carriageway (where cars drive or park).
     const inRoad = (() => {
       const CELL = 30, grid = new Map();
-      for (const st of streets) { if (st.kind === 'pedestrian') continue; const sc = secOf(st), w = sc.cart + 0.4, wt = (sc.travel || sc.cart) * 0.9; for (let i = 1; i < st.line.length; i++) {
+      for (const st of streets) { if (st.kind === 'pedestrian') continue; const sc = secOf(st), w = sc.cart + 0.4, wt = (sc.travel || sc.cart) * 0.9, m0 = sc.median ? sc.median - 0.3 : 0, hf = st.half || 0; for (let i = 1; i < st.line.length; i++) {
         const a = st.line[i - 1], b = st.line[i];
         for (let gx = Math.floor((Math.min(a.x, b.x) - w) / CELL); gx <= Math.floor((Math.max(a.x, b.x) + w) / CELL); gx++)
           for (let gy = Math.floor((Math.min(a.y, b.y) - w) / CELL); gy <= Math.floor((Math.max(a.y, b.y) + w) / CELL); gy++) {
-            const k = gx + ',' + gy; if (!grid.has(k)) grid.set(k, []); grid.get(k).push([a, b, w, wt]);
+            const k = gx + ',' + gy; if (!grid.has(k)) grid.set(k, []); grid.get(k).push([a, b, w, wt, m0, hf]);
           }
       } }
-      return (q, lanes) => (grid.get(Math.floor(q.x / CELL) + ',' + Math.floor(q.y / CELL)) || []).some(([a, b, w, wt]) => segDist2(q, a, b) < (lanes ? wt * wt : w * w));
+      return (q, lanes) => (grid.get(Math.floor(q.x / CELL) + ',' + Math.floor(q.y / CELL)) || []).some(([a, b, w, wt, m0, hf]) => { const d2 = segDist2(q, a, b); if (!(d2 < (lanes ? wt * wt : w * w) && d2 >= m0 * m0)) return false;
+        return !hf || Math.sign((q.x - a.x) * (b.y - a.y) - (q.y - a.y) * (b.x - a.x)) === hf; }); // a divided road's half covers only its own side
     })();
     const roadDrops = {};
     for (const [k, list] of inst) if (/^(tree|bench|planter|cafe|flowers|fountain|picnic|gazebo|playground|lamp|bikeRack|hydrant|trashcan|payStation|shelter|subway|car)/.test(k)) {
@@ -926,7 +1049,7 @@ export function create(canvas) {
       }
     }
     root.userData.cullables = cullables;
-    root.userData.stats = { roadDrops, towers: blds.filter((b) => b.tower).length, stations: transit.stations, buses: (inst.get('bus') || []).length, shelters: (inst.get('shelter') || []).length, subwayEntrances: (inst.get('subway') || []).length, buildings: blds.length, kept: keptBlds.length, glb: ['car', 'bus', 'person'].reduce((o, t) => { o[t] = [...inst].filter(([k]) => k.startsWith('gl' + t)).reduce((n, [, l]) => n + l.length, 0); return o; }, {}), meshes: root.children.length, instances: [...inst.values()].reduce((s, l) => s + l.length, 0) };
+    root.userData.stats = { roadDrops, divided, towers: blds.filter((b) => b.tower).length, stations: transit.stations, buses: (inst.get('bus') || []).length, shelters: (inst.get('shelter') || []).length, subwayEntrances: (inst.get('subway') || []).length, buildings: blds.length, kept: keptBlds.length, glb: ['car', 'bus', 'person'].reduce((o, t) => { o[t] = [...inst].filter(([k]) => k.startsWith('gl' + t)).reduce((n, [, l]) => n + l.length, 0); return o; }, {}), meshes: root.children.length, instances: [...inst.values()].reduce((s, l) => s + l.length, 0) };
     // lay everything on the ground: merged meshes vertex by vertex, instances by their base point
     const done = new Set(), I4 = new THREE.Matrix4(), mm = new THREE.Matrix4();
     let nm = 0, ni = 0, skipped = 0;
@@ -1018,8 +1141,35 @@ export function create(canvas) {
     return swaps.length;
   }
 
+  // Frees a world completely before the next one is built. Freeing only the GPU copies left the old world's
+  // vertex arrays alive (the level-of-detail and near-camera caches still pointed at it), so after a High-rise
+  // build and a few restyles the next build ran out of memory and the view froze on the old scene.
   function dispose(obj) {
-    obj.traverse((o) => { if (o.geometry && !o.isInstancedMesh) o.geometry.dispose(); });
+    const shared = new Set(); // model geometry (cars, people, furniture) is reused by every build: keep it
+    const scan = (v, depth) => {
+      if (!v || typeof v !== 'object' || depth > 4) return;
+      if (v.isBufferGeometry) { shared.add(v); if (v.userData.lo) shared.add(v.userData.lo); return; }
+      if (v.isMaterial || v.isTexture || v.isObject3D) return;
+      for (const x of Array.isArray(v) ? v : Object.values(v)) scan(x, depth + 1);
+    };
+    scan(GLB, 0); scan(models(), 0);
+    const geos = new Set(), mats = new Set();
+    obj.traverse((o) => {
+      if (o.isInstancedMesh) o.dispose(); // its per-copy matrix and colour buffers
+      if (!o.isMesh) return;
+      if (!o.isInstancedMesh) for (const g of [o.geometry, o.userData.hi, o.userData.lod]) if (g && g.isBufferGeometry) geos.add(g);
+      if (o.isInstancedMesh && o.userData.lod && o.userData.lod.isBufferGeometry) geos.add(o.userData.lod); // per-build far boxes (shared ones are skipped below)
+      for (const m of [].concat(o.material || [])) if (m.userData.own) mats.add(m);
+    });
+    for (const g of geos) {
+      if (shared.has(g)) continue;
+      g.dispose();
+      for (const k of Object.keys(g.attributes)) g.deleteAttribute(k); // let go of the vertex arrays too
+      g.setIndex(null);
+    }
+    for (const m of mats) { for (const t of [m.map, m.alphaMap]) if (t && t.userData && t.userData.own) t.dispose(); m.dispose(); }
+    obj.clear();
+    obj.userData = {};
   }
 
   const NEAR_HIDE = 7; // meters
@@ -1059,14 +1209,22 @@ export function create(canvas) {
     renderer, scene, camera,
     ready: Promise.all([photosReady, modelsReady]).then(([n]) => n),
     onchange: null,
+    lastError: null, // 'memory' when the last build ran out of memory
     setProposal(result, opts = {}) {
       lastArgs = [result, opts];
       const k = result && result.verdict === 'candidate' ? JSON.stringify([result.center, result.tier.radius, result.tier.density, opts.style, opts.seed, result.proposal.city && result.proposal.city.buildings.length, opts.terrain ? [opts.terrain.x0, opts.terrain.y0, opts.terrain.nx] : 0]) : '';
       if (k === key) return world && world.userData.stats;
       key = k;
       if (world) { scene.remove(world); dispose(world); world = null; }
+      lastLod = lastCull = null; renderer.renderLists.dispose(); // nothing may still point at the old world
+      api.lastError = null;
       if (!k) return null;
-      world = build(result, opts);
+      try { world = build(result, opts); }
+      catch (e) { // out of memory (or a bug): show nothing rather than a frozen old scene, and say so in the panel
+        world = null; api.lastError = /allocation|memory/i.test(String(e && e.message)) ? 'memory' : 'error';
+        console.warn('[walkable] build failed', e);
+        return null;
+      }
       scene.add(world);
       // compile every material's shader now, not the first time it turns into view (that showed as a hitch mid-turn)
       try { renderer.compile(scene, camera); } catch (_) {}

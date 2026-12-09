@@ -90,9 +90,9 @@ function windowModel(st, d) {
   const add = (g, c) => parts.push(colorize(g, c));
   if (d.win.top === 'round') {
     const r = Math.min(w, h) / 2;
-    add(new THREE.TorusGeometry(r, 0.09, 8, 28).translate(0, r, 0.06), frameC);
-    add(new THREE.TorusGeometry(r + 0.12, 0.04, 6, 28).translate(0, r, 0.02), mix(frameC, '#000', 0.3));
-    glassParts.push(new THREE.CircleGeometry(r - 0.02, 28).translate(0, r, 0.02));
+    add(new THREE.TorusGeometry(r, 0.09, 6, 20).translate(0, r, 0.06), frameC);
+    add(new THREE.TorusGeometry(r + 0.12, 0.04, 4, 20).translate(0, r, 0.02), mix(frameC, '#000', 0.3));
+    glassParts.push(new THREE.CircleGeometry(r - 0.02, 20).translate(0, r, 0.02));
     return { frame: mergeList(parts), glass: paneUV(mergeList(glassParts.map((g) => g.toNonIndexed()))), h: 2 * r };
   }
   const arch = d.win.top === 'arch', rise = arch ? w / 2 : 0, hs = h - rise; // straight part height
@@ -550,20 +550,20 @@ export function buildBuildings(blds, STYLES, MIX, opts) {
       for (let k = 0; k < discs; k++) {
         const e = E[Math.floor(r('de', k) * E.length)], u = e.L * (0.25 + r('du', k) * 0.5), z = g0 + r('dz', k) * Math.max(1, H - g0 - 1), Rd = 2.2 + r('dr', k) * 2.5;
         const p = { x: e.a.x + e.t.x * u + e.n.x * Rd * 0.55, y: e.a.y + e.t.y * u + e.n.y * Rd * 0.55 };
-        metalAdd(new THREE.SphereGeometry(Rd, 28, 10).scale(1, 0.16, 1).translate(p.x, z, -p.y), '#c9d1da');
-        metalAdd(new THREE.SphereGeometry(Rd * 0.42, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2).translate(p.x, z + Rd * 0.1, -p.y), '#9fd8ff');
-        for (let q = 0; q < 12; q++) { const a = (q / 12) * Math.PI * 2; glow.push(colorize(new THREE.SphereGeometry(0.12, 6, 4).translate(p.x + Math.cos(a) * Rd * 0.98, z, -(p.y + Math.sin(a) * Rd * 0.98)), q % 2 ? '#7ef9ff' : '#ff9a3c')); }
+        metalAdd(new THREE.SphereGeometry(Rd, 22, 6).scale(1, 0.16, 1).translate(p.x, z, -p.y), '#c9d1da');
+        metalAdd(new THREE.SphereGeometry(Rd * 0.42, 16, 5, 0, Math.PI * 2, 0, Math.PI / 2).translate(p.x, z + Rd * 0.1, -p.y), '#9fd8ff');
+        for (let q = 0; q < 10; q++) { const a = (q / 10) * Math.PI * 2; glow.push(colorize(new THREE.SphereGeometry(0.12, 4, 3).translate(p.x + Math.cos(a) * Rd * 0.98, z, -(p.y + Math.sin(a) * Rd * 0.98)), q % 2 ? '#7ef9ff' : '#ff9a3c')); }
       }
       const needles = r('tw') < 0.35 ? 2 : 1;
       for (let k = 0; k < needles; k++) {
         const hN = 14 + r('nh', k) * 26, off = needles > 1 ? (k ? 1 : -1) * Rr * 0.5 : 0, px = c.x + front.t.x * off, py = c.y + front.t.y * off;
-        metalAdd(new THREE.ConeGeometry(Rr * 0.45, hN, 16).translate(px, H + hN / 2, -py), '#e8ecf0');
-        const pts3 = []; for (let q = 0; q <= 80; q++) { const t = q / 80, a = t * Math.PI * 9, rr = Rr * 0.65 * (1 - t) + 0.15; pts3.push(new THREE.Vector3(px + Math.cos(a) * rr, H + t * hN, -py + Math.sin(a) * rr)); }
-        metalAdd(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts3), 160, 0.12, 6, false).toNonIndexed(), '#ff5a36');
-        glow.push(colorize(new THREE.SphereGeometry(0.5, 12, 8).translate(px, H + hN + 0.3, -py), '#7ef9ff'));
-        metalAdd(new THREE.TorusGeometry(Rr * 0.9, 0.1, 6, 32).rotateX(Math.PI / 2 + 0.2).translate(px, H + hN * 0.55, -py), '#c9d1da');
+        metalAdd(new THREE.ConeGeometry(Rr * 0.45, hN, 12).translate(px, H + hN / 2, -py), '#e8ecf0');
+        const pts3 = []; for (let q = 0; q <= 60; q++) { const t = q / 60, a = t * Math.PI * 9, rr = Rr * 0.65 * (1 - t) + 0.15; pts3.push(new THREE.Vector3(px + Math.cos(a) * rr, H + t * hN, -py + Math.sin(a) * rr)); }
+        metalAdd(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts3), 72, 0.12, 4, false).toNonIndexed(), '#ff5a36');
+        glow.push(colorize(new THREE.SphereGeometry(0.5, 8, 6).translate(px, H + hN + 0.3, -py), '#7ef9ff'));
+        metalAdd(new THREE.TorusGeometry(Rr * 0.9, 0.1, 4, 24).rotateX(Math.PI / 2 + 0.2).translate(px, H + hN * 0.55, -py), '#c9d1da');
       }
-      metalAdd(new THREE.SphereGeometry(Rr, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2).scale(1, 0.35, 1).translate(c.x, H + parapet, -c.y), '#dfe4ea');
+      metalAdd(new THREE.SphereGeometry(Rr, 18, 5, 0, Math.PI * 2, 0, Math.PI / 2).scale(1, 0.35, 1).translate(c.x, H + parapet, -c.y), '#dfe4ea');
     }
     if (d.joke === 'blob') {
       const c = centroid(pts), pods = 2 + Math.floor(r('np') * 4), pastel = ['#9be3c5', '#c7a6f2', '#f2a6d4', '#a6d8f2', '#f7e08a'];

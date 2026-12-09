@@ -6,7 +6,7 @@
     "build": "node build.mjs",
     "test": "node test/run.js && node test/content-smoke.js && node test/camera3d.mjs",
     "render": "node test/render3d.js && node test/integration.js",
-    "check": "node test/holes.js && node test/release.js && node test/smooth.js && node test/align.js && node test/models.js && node test/perf.js && node test/seethrough.js"
+    "check": "node test/divided.js && node test/memory.js && node test/holes.js && node test/release.js && node test/smooth.js && node test/align.js && node test/models.js && node test/perf.js && node test/seethrough.js"
   },
   "dependencies": {
     "n8ao": "^1.10.3",

@@ -200,7 +200,11 @@
         s3canvas.style.display = '';
         embedScene();
         s.setVisible(!!show);
-        if (show) s.setProposal(r, { style: settings.style, seed: settings.seed, terrain: state.terrain });
+        if (show) {
+          const hadErr = s.lastError;
+          s.setProposal(r, { style: settings.style, seed: settings.seed, terrain: state.terrain });
+          if (s.lastError !== hadErr) renderPanel(); // say so if this town didn't fit in the tab's memory
+        }
         // Sharp when still, lighter while the view moves (turning, gliding, walking): far fewer pixels to shade per
         // frame, and the full-resolution frame follows a moment after the motion stops.
         // One camera for the frame: walking, a live drag, or the follower easing toward where Google is (or is about to be).
@@ -807,6 +811,9 @@
           (s.townSquare ? '<li>A new town square</li>' : '') +
           (r.proposal.pedestrianStreet ? `<li>Car-free stretch of <b>${esc(r.proposal.pedestrianStreet)}</b></li>` : '') +
           '</ul><p class="wn-muted wn-small">Rough estimates from OpenStreetMap; illustrative, not a plan.</p>';
+        if (inSV && s3 && s3.lastError) body += s3.lastError === 'memory'
+          ? '<p class="wn-bad">This tab ran out of memory drawing the town. Reload the page, or pick a lower Density.</p>'
+          : '<p class="wn-bad">Something went wrong drawing the town. Reload the page to try again.</p>';
         if (inSV) {
           const d = geo.distM(r.center, view);
           if (d > r.tier.radius + 50) body += `<p class="wn-small">This spot is outside the walkable core (${Math.round(d)} m from its center), so little changes here. Walk toward the center to see more.</p>`;

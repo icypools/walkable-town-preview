@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Walkable Town Preview",
-  "version": "0.9.14",
+  "version": "0.9.16",
   "description": "On Google Maps and Street View, shows how a town center or suburban core could become a walkable 3\u20136 story mixed-use neighborhood.",
   "permissions": [
     "storage",

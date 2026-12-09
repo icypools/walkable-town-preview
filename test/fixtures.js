@@ -18,6 +18,11 @@ function maker(lat0, lon0) {
       els.push({ type: 'way', id: id(), tags: { highway, name }, geometry: points.map(([x, y]) => g(x, y)),
         nodes: points.map(([x, y]) => 1e6 + Math.round(x + 5000) * 10000 + Math.round(y + 5000)) });
     },
+    // a street with extra tags (oneway, lanes), sharing node ids with the grid streets like street() does
+    streetT(points, tags) {
+      els.push({ type: 'way', id: id(), tags, geometry: points.map(([x, y]) => g(x, y)),
+        nodes: points.map(([x, y]) => 1e6 + Math.round(x + 5000) * 10000 + Math.round(y + 5000)) });
+    },
     way(points, tags) { els.push({ type: 'way', id: id(), tags, geometry: points.map(([x, y]) => g(x, y)), nodes: points.map(() => id()) }); },
     country(code) { els.push({ type: 'area', id: id(), tags: { 'ISO3166-1': code, admin_level: '2' } }); },
     done() { return { elements: els }; },
@@ -66,12 +71,17 @@ function parkTown() {
 }
 
 /** Cupertino-style suburban core: arterials, strip malls with big parking lots, offices, many shops. */
-function suburbanCore() {
+function suburbanCore(divided) {
   const m = maker(37.3230, -122.0322);
   m.country('US');
   m.node(-300, 200, { place: 'city', name: 'Suburbia', population: '60000' });
-  m.street([[-1000, 0], [0, 0], [1000, 0]], 'primary', 'Big Creek Boulevard');
-  m.street([[0, -1000], [0, 0], [0, 1000]], 'primary', 'De Anza Boulevard');
+  if (!divided) m.street([[-1000, 0], [0, 0], [1000, 0]], 'primary', 'Big Creek Boulevard');
+  else { // like Stevens Creek Blvd: each direction its own one-way way, 18 m apart, eastbound on the south side
+    m.streetT([[-1000, -9], [0, -9], [1000, -9]], { highway: 'primary', name: 'Big Creek Boulevard', oneway: 'yes', lanes: '3' });
+    m.streetT([[1000, 9], [0, 9], [-1000, 9]], { highway: 'primary', name: 'Big Creek Boulevard', oneway: 'yes', lanes: '3' });
+  }
+  if (divided) m.street([[0, -1000], [0, -9], [0, 9], [0, 1000]], 'primary', 'De Anza Boulevard');
+  else m.street([[0, -1000], [0, 0], [0, 1000]], 'primary', 'De Anza Boulevard');
   for (let v = -900; v <= 900; v += 200) if (v) {
     m.street([[v, 150], [v, 900 * Math.sign(v)]], 'residential', 'Cul ' + v);
   }
@@ -125,6 +135,7 @@ function europe() {
   return d;
 }
 
-module.exports = { parkTown, smallTown, suburbanCore, rural, europe, denseCity,
-  views: { smallTown: { lat: 30.7488, lon: -99.2306 }, suburbanCore: { lat: 37.3230, lon: -122.0322 },
+const boulevard = () => suburbanCore(true);
+module.exports = { parkTown, smallTown, suburbanCore, boulevard, rural, europe, denseCity,
+  views: { smallTown: { lat: 30.7488, lon: -99.2306 }, suburbanCore: { lat: 37.3230, lon: -122.0322 }, boulevard: { lat: 37.3230, lon: -122.0322 },
     rural: { lat: 30.55, lon: -99.0 }, denseCity: { lat: 40.6782, lon: -73.9442 }, europe: { lat: 30.7488, lon: -99.2306 } } };

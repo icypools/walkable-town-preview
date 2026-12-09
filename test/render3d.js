@@ -4,9 +4,10 @@ const { analyze } = require('../src/analyze.js');
 const F = require('./fixtures.js');
 const geo = require('../src/geo.js');
 const which = process.argv[2] || 'smallTown';
-const data = F[which]();
-const view = F.views[which] || (/^(smallTown|parkTown)$/.test(which) ? { lat: 30.7488, lon: -99.2306 } : { lat: 37.3230, lon: -122.0322 });
-const r = analyze(data, view, { seed: 1, density: +(process.env.DENSITY || 3) });
+// OSM=test/osm/cupertino.json VIEW=lat,lon [R=450]: a real town (saved OpenStreetMap data) instead of a fixture
+const data = process.env.OSM ? JSON.parse(fs.readFileSync(process.env.OSM, 'utf8')) : F[which]();
+const view = process.env.VIEW ? (([lat, lon]) => ({ lat, lon }))(process.env.VIEW.split(',').map(Number)) : F.views[which] || (/^(smallTown|parkTown)$/.test(which) ? { lat: 30.7488, lon: -99.2306 } : { lat: 37.3230, lon: -122.0322 });
+const r = analyze(data, view, Object.assign({ seed: 1, density: +(process.env.DENSITY || 3) }, process.env.OSM ? { area: { radius: +(process.env.R || 450) }, force: true } : {}));
 const L = geo.makeLocal(view.lat, view.lon);
 const shots = (process.argv[3] ? JSON.parse(process.argv[3]) : [
   { x: -120, y: 2, heading: 90, pitch: 0, fov: 90, style: 'mixed' },

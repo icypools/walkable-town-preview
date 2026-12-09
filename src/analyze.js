@@ -86,7 +86,7 @@
       } else if (t.highway && /^(footway|path|cycleway|steps)$/.test(t.highway)) {
         out.paths.push({ kind: t.highway, pts });
       } else if (t.highway && el.nodes) {
-        out.streets.push({ id: el.id, pts, nodes: el.nodes, highway: t.highway, name: t.name || '' });
+        out.streets.push({ id: el.id, pts, nodes: el.nodes, highway: t.highway, name: t.name || '', oneway: /^(yes|1|true|-1)$/.test(t.oneway || '') ? (t.oneway === '-1' ? -1 : 1) : 0, lanes: +t.lanes || 0 });
       }
     }
     return out;
@@ -387,8 +387,8 @@
       if (!cls) continue;
       let kind = cls === 'keep' ? 'keep_road' : cls === 'complete' ? 'complete_street' : 'slow_street';
       if (isMain(s)) kind = 'main_street';
-      for (const run of clipToCircle(s.pts, c, R * 1.05)) streets.push({ kind, id: s.id, name: s.name, highway: s.highway, latlon: ll(run) });
-      for (const run of clipToCircle(s.pts, c, R + 290)) approaches.push({ kind, id: s.id, name: s.name, highway: s.highway, latlon: ll(run) });
+      for (const run of clipToCircle(s.pts, c, R * 1.05)) streets.push({ kind, id: s.id, name: s.name, highway: s.highway, oneway: s.oneway, lanes: s.lanes, latlon: ll(run) });
+      for (const run of clipToCircle(s.pts, c, R + 290)) approaches.push({ kind, id: s.id, name: s.name, highway: s.highway, oneway: s.oneway, lanes: s.lanes, latlon: ll(run) });
       if (isMain(s) && s.highway !== 'primary') {
         for (const run of clipToCircle(s.pts, c, PED_R)) {
           streets.push({ kind: 'pedestrian', name: s.name, highway: s.highway, latlon: ll(run) });
