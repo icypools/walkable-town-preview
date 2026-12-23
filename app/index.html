@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Liveable City</title>
+    <meta
+      name="claude:search"
+      content="An interactive 3D city viewer. It takes a real town center or suburban core from open map data and shows it today and redesigned as a walkable neighborhood with shops, homes, trees, squares and pedestrian streets. You can fly over it, walk along the streets, switch architecture styles, density and time of day. Also known as a walkable neighborhood visualizer, urban planning simulator or street view for a proposed plan."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="See a real town center rebuilt as a walkable neighborhood." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view" aria-label="3D view of the neighborhood. Drag to look around, scroll to zoom, double-click a street to walk there." tabindex="0"></canvas>
+
+    <div id="names" aria-hidden="true"></div>
+
+    <aside id="panel">
+      <header id="sign">
+        <h1 id="place">Liveable City</h1>
+        <p id="kind">Real places, rebuilt for walking</p>
+        <button id="fold" type="button" aria-expanded="true" aria-controls="body"><span>Hide options</span></button>
+      </header>
+      <div id="body">
+        <form id="search">
+          <label for="q">Add a place: town, address or Google Maps link</label>
+          <div><input id="q" type="search" autocomplete="off" placeholder="Boise, ID" enterkeyhint="go" role="combobox" aria-expanded="false" aria-controls="hits" /><button type="submit">Go</button></div>
+          <ul id="hits" hidden></ul>
+        </form>
+        <p id="preview-note" hidden>This preview holds five saved places and cannot load new ones. The full app opens any town or address in the US or Canada.</p>
+        <nav id="examples" aria-label="Places"></nav>
+        <dl id="stats"></dl>
+        <div class="field">
+          <label for="style">Architecture</label
+          ><select id="style"></select>
+        </div>
+        <fieldset id="density"><legend>Amount of change</legend></fieldset>
+        <p id="change-note"></p>
+        <fieldset id="time"><legend>Time of day</legend></fieldset>
+        <label id="names-row" class="switch"><input id="names-on" type="checkbox" role="switch" /><i></i><span>Street and building names</span></label>
+        <label id="stay-row" class="switch"><input id="stay-on" type="checkbox" role="switch" /><i></i><span>Mark buildings that stay</span></label>
+        <div class="field">
+          <label for="quality">Detail</label
+          ><select id="quality">
+            <option value="auto">Automatic</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Light</option>
+          </select>
+        </div>
+        <footer>
+          <button id="here" type="button">Plan the area in view</button><button id="snap" type="button">Save picture</button
+          ><button id="about" type="button">Sources and credits</button>
+        </footer>
+      </div>
+    </aside>
+
+    <div id="dock">
+      <p id="where" hidden></p>
+      <p id="hint" role="status"></p>
+      <div>
+        <div id="mode" role="radiogroup" aria-label="Version shown">
+          <button type="button" role="radio" data-m="today">Today</button><button type="button" role="radio" data-m="plan">Walkable</button>
+        </div>
+        <div id="views">
+          <button id="walk" type="button">Walk the street</button><button id="tour" type="button">Take the tour</button
+          ><button id="up" type="button">View from above</button>
+        </div>
+      </div>
+    </div>
+    <button id="go" type="button" hidden>Hold to walk</button>
+
+    <div id="cover" role="status">
+      <div>
+        <b id="cover-t">Loading Liveable City</b><i><span id="bar"></span></i>
+        <p id="cover-p">Getting the building parts ready</p>
+        <button id="cover-b" type="button" hidden>Close</button>
+      </div>
+    </div>
+
+    <dialog id="credits">
+      <h2>Sources and credits</h2>
+      <p>
+        Homes, people, shops and parking counts are estimates worked out from open map data. People are counted at 1.9 per apartment, 2.4 per townhouse or small multi-family home and 2.6 per house, the averages in the 2020 US home survey. Existing buildings follow their mapped shape and height; most have no recorded color, so walls and windows are a best guess. The walkable version is an idea, not an approved plan. Shop names on new buildings are
+        made up.
+      </p>
+      <h3>Map and terrain data</h3>
+      <p>
+        <a href="https://overturemaps.org" rel="noreferrer">Overture Maps Foundation</a>, ©
+        <a href="https://www.openstreetmap.org/copyright" rel="noreferrer">OpenStreetMap contributors</a> (ODbL), with data from Microsoft, Esri, Meta,
+        Foursquare and others. Heights: <a href="https://registry.opendata.aws/terrain-tiles/" rel="noreferrer">Terrain Tiles on AWS</a> (USGS 3DEP, SRTM,
+        CDEM). Town list: <a href="https://www.geonames.org" rel="noreferrer">GeoNames</a> (CC BY 4.0). Address search: Nominatim and Photon.
+      </p>
+      <h3>Models</h3>
+      <p>Building parts and street furniture were modeled for this app in Blender. Trees were grown with EZ-Tree by Daniel Greenheck (MIT).</p>
+      <ul id="models"></ul>
+      <p>
+        These models are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> and were simplified, compressed
+        and posed for this app. Taxi by Quaternius (CC0).
+      </p>
+      <h3>Textures and code</h3>
+      <p>
+        Photo textures from <a href="https://polyhaven.com" rel="noreferrer">Poly Haven</a> (CC0). Drawn with three.js and N8AO. Lettering: Overpass, by Delve
+        Fonts (OFL).
+      </p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

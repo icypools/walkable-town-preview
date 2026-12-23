@@ -1,5 +1,11 @@
 # Walkable Town Preview (prototype)
 
+## Web app: Liveable City
+
+**<https://icypools.github.io/walkable-town-preview/>**
+
+Type any town or address in the US or Canada and see its center in 3D, today and rebuilt for walking. Nothing to install. The source is in [`app/`](app/). The Chrome extension described below is the earlier version.
+
 A Chrome extension that, on Google Maps and in Street View, shows how a town center or suburban core could
 become a walkable neighborhood: 3–6 story mixed-use buildings, a mix of housing types, a town square,
 a car-free main street, and calmer, bike-friendly streets.
